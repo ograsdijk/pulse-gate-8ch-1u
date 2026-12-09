@@ -1,0 +1,77 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-26T15:20:49",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/9c499d06-b375-590c-ab5c-825f9fdc03ab",
+            "violations": []
+        },
+        {
+            "path": "/CH0/",
+            "uuid_path": "/9c499d06-b375-590c-ab5c-825f9fdc03ab/ef2f19fb-084f-5b3a-94b7-ef760023910c",
+            "violations": []
+        },
+        {
+            "path": "/CH1/",
+            "uuid_path": "/9c499d06-b375-590c-ab5c-825f9fdc03ab/591003b5-dd9f-5383-9b69-e0048b7c973a",
+            "violations": []
+        },
+        {
+            "path": "/CH2/",
+            "uuid_path": "/9c499d06-b375-590c-ab5c-825f9fdc03ab/decd3bbf-a03e-5164-968a-7d860d500555",
+            "violations": []
+        },
+        {
+            "path": "/CH3/",
+            "uuid_path": "/9c499d06-b375-590c-ab5c-825f9fdc03ab/26fde281-82ea-52d2-a63d-bd068df8f2be",
+            "violations": []
+        },
+        {
+            "path": "/CH4/",
+            "uuid_path": "/9c499d06-b375-590c-ab5c-825f9fdc03ab/beedf672-f626-5fb7-a078-022bf06f221a",
+            "violations": []
+        },
+        {
+            "path": "/CH5/",
+            "uuid_path": "/9c499d06-b375-590c-ab5c-825f9fdc03ab/5c604794-4048-571f-96c4-c6f61ce8726c",
+            "violations": []
+        },
+        {
+            "path": "/CH6/",
+            "uuid_path": "/9c499d06-b375-590c-ab5c-825f9fdc03ab/6fb7c1e7-9121-5c4e-86f3-7eacf5cdcc63",
+            "violations": []
+        },
+        {
+            "path": "/CH7/",
+            "uuid_path": "/9c499d06-b375-590c-ab5c-825f9fdc03ab/c6c9aadd-804d-5530-953f-95765f8b348d",
+            "violations": []
+        }
+    ],
+    "source": "pulse_gate_8ch_1u.kicad_sch"
+}

@@ -1,0 +1,4474 @@
+===== p1 =====
+ISOW7721 Two-Channel Digital Isolator With Integrated Low-Emissions, Low-Noise 
+DC-DC Converter
+1 Features
+•
+100Mbps data rate
+•
+Integrated DC-DC converter with low-emissions, 
+low-noise
+–
+Emissions optimized to meet CISPR 32 and EN 
+55032 Class B with >5dB margin on 2 layer 
+board
+–
+Low frequency power converter at 25MHz 
+enabling low noise performance
+–
+Low output ripple: 24mV
+•
+High efficiency output power
+–
+Efficiency at max load: 46%
+–
+Up to 0.55W output power
+–
+VISOOUT accuracy of ± 5%
+–
+5V to 5V: Max available load current = 110mA
+–
+5V to 3.3V: Max available load current = 140mA
+–
+3.3V to 3.3V: Max available load current = 
+60mA
+•
+Support for multi-ISOW7721 chain to increase 
+system power output to > 1W and > 200mA
+•
+Independent power supply for channel isolator & 
+power converter
+–
+Logic supply (VIO): 1.71V to 5.5V
+–
+Power converter supply (VDD): 3V to 5.5V
+•
+Robust electromagnetic compatibility (EMC)
+–
+System-level ESD, EFT, and surge immunity
+–
+±8kV IEC 61000-4-2 contact discharge 
+protection across isolation barrier
+•
+High CMTI: 100kV/µs (typical)
+•
+Safety Related Certifications:
+–
+VDE reinforced insulation per DIN EN IEC 
+60747-17 (VDE 0884-17)
+–
+UL 1577 component recognition program
+–
+IEC 62368-1, IEC 61010-1, IEC 60601-1 and 
+GB 4943.1 certifications
+•
+Extended temperature range: –40°C to +125°C
+•
+20-pin wide body SOIC package
+2 Applications
+•
+Factory automation
+•
+Motor control
+•
+Grid infrastructure
+•
+Medical equipment
+•
+Test and measurement
+Device Information
+PART 
+NUMBER
+PACKAGE(1)
+PACKAGE 
+SIZE(2)
+BODY 
+SIZE(NOM)
+ISOW7721
+ISOW7721F
+DFM (20)
+12.83mm × 
+10.30mm
+12.83mm × 
+7.50mm
+(1)
+For more information, see Mechanical, Packaging, and 
+Orderable Information.
+(2)
+The package size (length × width) is a nominal value and 
+includes pins, where applicable.
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+An IMPORTANT NOTICE at the end of this data sheet addresses availability, warranty, changes, use in safety-critical applications, 
+intellectual property matters and other important disclaimers. PRODUCTION DATA.
+===== p2 =====
+3 Description
+The ISOW7721 device is a galvanically-isolated dual-channel digital isolator with an integrated high-efficiency 
+power converter with low emissions. The integrated DC-DC converter provides up to 550mW of isolated power, 
+eliminating the need for a separate isolated power supply in space-constrained isolation designs. If additional 
+power is needed, the ISOW7721 supports multi-device chaining, increasing the integrated power output to > 1W 
+using two devices in a system.
+The high-efficiency of the power converter allows for operation at a wide operating ambient temperature range 
+of –40°C to +125°C. This device provides improved emissions performance, allowing for simplified board design 
+and has provisions for ferrite beads to further attenuate emissions. The ISOW7721 has been designed with 
+enhanced protection features in mind, including soft-start to limit inrush current, over-voltage and under-voltage 
+lock out, overload and short-circuit protection, and thermal shutdown.
+The ISOW7721 provide high electromagnetic immunity while isolating CMOS or LVCMOS digital I/Os. The 
+signal-isolation channel has a logic input and output buffer separated by a double capacitive silicon dioxide 
+(SiO2) insulation barrier, whereas, power isolation uses on-chip transformers separated by thin film polymer as 
+insulating material. The ISOW7721 has 1 forward channel and 1 reverse channel. If the input signal is lost, the 
+default output is high for the ISOW7721 device without the F suffix and low for the ISOW7721F with the F suffix. 
+The ISOW7721 can operate from a single supply voltage of 3V to 5.5V by connecting VIO and V DD together 
+on a PCB. If lower logic levels are required, these devices support 1.71V to 5.5V logic supply (VIO) that can be 
+independent from the power converter supply (VDD) of 3V to 5.5V. VISOIN and VISOOUT need to be connected on 
+board with either a ferrite bead or fed through a LDO.
+These devices help prevent noise currents on data buses, such as UART, RS-485, RS-232, and CAN, or other 
+circuits from entering the local ground and interfering with or damaging sensitive circuitry. Through remarkable 
+chip design and layout techniques, electromagnetic compatibility of the device has been significantly enhanced 
+to ease system-level ESD, EFT, surge and emissions compliance. The device is available in a 20-pin SOIC 
+wide-body (SOIC-WB) DFM package.
+Tx
+Rx
+Rx
+Tx
+INA
+VIO
+GND1
+GND2
+VISOIN
+DC-DC
+Primary
+DC-DC 
+Secondary
+CC
+EN
+VISOOUT
+GND2
+GND1
+OUTB
+OUTA
+INB
+VSEL
+GISOIN
+EN_IO1
+EN_IO2
+GNDIO
+LF
+VDD
+ISOW7721 Simplified Schematic
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+2
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p3 =====
+Table of Contents
+1 Features............................................................................1
+2 Applications.....................................................................1
+3 Description.......................................................................2
+4 Pin Configuration and Functions...................................4
+5 Specifications.................................................................. 6
+5.1 Absolute Maximum Ratings........................................ 6
+5.2 ESD Ratings............................................................... 6
+5.3 Recommended Operating Conditions.........................7
+5.4 Thermal Information....................................................8
+5.5 Power Ratings.............................................................8
+5.6 Insulation Specifications............................................. 9
+5.7 Safety-Related Certifications.................................... 10
+5.8 Safety Limiting Values...............................................10
+5.9 Electrical Characteristics - Power Converter.............11
+5.10 Supply Current Characteristics - Power 
+Converter.....................................................................12
+5.11 Electrical Characteristics Channel Isolator - 
+VIO, VISOIN = 5-V..........................................................13
+5.12 Supply Current Characteristics Channel 
+Isolator - VIO, VISOIN = 5-V...........................................13
+5.13 Electrical Characteristics Channel Isolator - 
+VIO, VISOIN = 3.3-V.......................................................14
+5.14 Supply Current Characteristics Channel 
+Isolator - VIO, VISOIN = 3.3-V........................................14
+5.15 Electrical Characteristics Channel Isolator - 
+VIO, VISOIN = 2.5-V.......................................................15
+5.16 Supply Current Characteristics Channel 
+Isolator - VIO, VISOIN = 2.5-V........................................15
+5.17 Electrical Characteristics Channel Isolator - 
+VIO, VISOIN = 1.8-V.......................................................16
+5.18 Supply Current Characteristics Channel 
+Isolator - VIO, VISOIN = 1.8-V........................................16
+5.19 Switching Characteristics - 5-V Supply...................17
+5.20 Switching Characteristics - 3.3-V Supply................18
+5.21 Switching Characteristics - 2.5-V Supply................19
+5.22 Switching Characteristics - 1.8-V Supply................20
+5.23 Insulation Characteristics Curves........................... 21
+5.24 Typical Characteristics............................................22
+6 Parameter Measurement Information..........................27
+7 Detailed Description......................................................29
+7.1 Overview...................................................................29
+7.2 Functional Block Diagram.........................................30
+7.3 Feature Description...................................................31
+7.4 Device Functional Modes..........................................35
+8 Application and Implementation..................................37
+8.1 Application Information............................................. 37
+8.2 Typical Application.................................................... 37
+8.3 Power Supply Recommendations.............................40
+8.4 Layout....................................................................... 40
+9 Revision History............................................................ 42
+10 Device and Documentation Support..........................43
+10.1 Device Support....................................................... 43
+10.2 Documentation Support.......................................... 43
+10.3 Receiving Notification of Documentation Updates..43
+10.4 Support Resources................................................. 43
+10.5 Trademarks.............................................................43
+10.6 Electrostatic Discharge Caution..............................43
+10.7 Glossary..................................................................43
+11 Mechanical, Packaging, and Orderable 
+Information.................................................................... 44
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+3
+Product Folder Links: ISOW7721
+===== p4 =====
+4 Pin Configuration and Functions
+EN
+VIO
+INA
+OUTB
+EN_IO1
+GNDIO
+LF
+CC
+VDD
+GND1
+VISOIN
+OUTA
+INB
+EN_IO2
+NC
+GISOIN
+NC
+VSEL
+VISOOUT
+GND2
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+19
+18
+17
+16
+15
+14
+13
+12
+11
+I S O L A T I O N
+Figure 4-1. ISOW7721 DFM Package 20-Pin SOIC Top View
+Table 4-1. Pin Functions
+PIN
+TYPE(1)
+DESCRIPTION
+NAME
+NO.
+ISOW7721
+EN_IO1
+4
+I
+Output Enable 1: When EN_IO1 is high or open then the channel output pin on side 1 is enabled. 
+When EN_IO1 is low then the channel output pin on side 1 is in a high impedance state and the 
+transmitter of the channel input pin on side 1 is disabled.
+EN_IO2
+17
+I
+Output Enable 2: When EN_IO2 is high or open then the channel output pin on side 2 is enabled. 
+When EN_IO2 is low then the channel output pin on side 2 is in a high impedance state and the 
+transmitter of the channel input pin on side 2 is disabled.
+GNDIO
+6
+—
+Ground connection for VIO. GND1 and GNDIO need to be shorted on board.
+GISOIN
+15
+—
+Ground connection for VISOIN. GND2 and GISOIN pins can be shorted on board or connected 
+through a ferrite bead. See the Layout Section for more information.
+GND1
+10
+—
+Ground connection for VDD. GND1 and GNDIO needs to be shorted on board.
+GND2
+11
+—
+Ground connection for VISOOUT. GND2 and GISOIN pins can be shorted on board or connected 
+through a ferrite bead. See the Layout Section for more information.
+INA
+2
+I
+Input channel A
+INB
+18
+I
+Input channel B
+CC
+8
+I/O
+Multiple device primary/secondary synchronization pin.
+When LF is set to GND1, CC is an output used to sync to an additional ISOW7721. When LF is set 
+to VDD, CC is an input. Connect the CC pin of the primary device to all the secondary devices. Leave 
+CC floating if unused.
+See Multi-Device Chaining for Increased Power Output for more information.
+LF
+7
+I
+Multiple device primary/secondary control logic.
+Connect the LF to GND1 when used as the primary device or to VDD if used as the secondary device. 
+Tie LF to GND1 if used as a standalone device when not chaining the power converters.
+See Multi-Device Chaining for Increased Power Output for more information.
+OUTA
+19
+O
+Output channel A
+OUTB
+3
+O
+Output channel B
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+4
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p5 =====
+Table 4-1. Pin Functions (continued)
+PIN
+TYPE(1)
+DESCRIPTION
+NAME
+NO.
+ISOW7721
+EN
+5
+I/O
+Power converter enable input pin: enables and disables the integrated DC-DC power converter. 
+Connect directly to microcontroller or through a series current limiting resistor to use as an enable 
+input pin. DC-DC power converter is enabled when EN is high to the VIO voltage level and disabled 
+when low at GND1 voltage level.
+See Section 7.3.3 for more information
+VSEL
+13
+I
+VISOOUT selection pin. VISOOUT = 5V when VSEL shorted to VISOOUT. VISOOUT = 3.3V, when VSEL 
+shorted to GND2. For more information see the Device Functional Modes.
+VIO
+1
+—
+Side 1 logic supply.
+VDD
+9
+—
+Side 1 DC-DC converter power supply.
+VISOIN
+20
+—
+Side 2 supply voltage for isolation channels. VISOIN and VISOOUT pins can be shorted on board or 
+connected through a ferrite bead. See Application and Implementation for more information.
+VISOOUT
+12
+—
+Isolated power converter output voltage. VISOIN and VISOOUT pins can be shorted on board or 
+connected through a ferrite bead. See Application and Implementation for more information.
+(1)
+I = Input; O = Output; I/O = Input or Output
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+5
+Product Folder Links: ISOW7721
+===== p6 =====
+5 Specifications
+5.1 Absolute Maximum Ratings
+over operating free-air temperature range (unless otherwise noted)(1) (2)
+MIN
+MAX
+UNIT
+VDD
+Power converter supply voltage
+–0.5
+6
+V
+VISOIN
+Isolated supply voltage, input supply for secondary side isolation channels
+–0.5
+6
+V
+VISOOUT
+Isolated supply voltage, Power converter output
+VSEL shorted to GND2
+–0.5
+4
+V
+VISOOUT
+Isolated supply voltage, Power converter output
+VSEL shorted to VISOOUT
+–0.5
+6
+V
+VIO
+Primary side logic supply voltage
+–0.5
+6
+V
+VLF
+Voltage at LF
+-0.5
+6
+V
+V
+Voltage at INx, OUTx, EN_IOx(3)
+–0.5
+VSI + 0.5
+V
+Voltage at EN/FLT
+–0.5
+VSI + 0.5
+V
+Voltage at VSEL
+–0.5
+VISOOUT + 0.5
+V
+IO
+Maximum output current through data channels
+–15
+15
+mA
+TJ
+Junction temperature
+–40
+150
+°C
+Tstg
+Storage temperature
+–65
+150
+°C
+(1)
+Operation outside the Absolute Maximum Ratings may cause permanent device damage. Absolute Maximum Ratings do not imply 
+functional operation of the device at these or any other conditions beyond those listed under Recommended Operating Conditions. 
+If used outside the Recommended Operating Conditions but within the Absolute Maximum Ratings, the device may not be fully 
+functional, and this may affect device reliability, functionality, performance, and shorten the device lifetime.
+(2)
+VDD, VISOIN VISOOUT, and VIO are with respect to the local ground pin (GND1 or GND2). All voltage values except differential I/O bus 
+voltages are peak voltage values.
+(3)
+VSI = input side supply; Cannot exceed 6 V.
+5.2 ESD Ratings
+VALUE
+UNIT
+V(ESD)
+Electrostatic 
+discharge
+Human-body model (HBM), per AEC Q100-002(1)
+HBM ESD Classification Level 2
+±3000
+V
+Charged-device model (CDM), per AEC Q100-011
+CDM ESD Classification Level C6
+±1500
+Contact discharge per IEC 61000-4-2(2)
+Isolation barrier withstand test
+±8000
+(1)
+AEC Q100-002 indicates that HBM stressing shall be in accordance with the ANSI/ESDA/JEDEC JS-001 specification.
+(2)
+IEC ESD strike is applied across the barrier with all pins on each side tied together creating a two-terminal device.
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+6
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p7 =====
+5.3 Recommended Operating Conditions
+Over recommended operating conditions, typical values are at VDD = VIO = 3.3 V and TA =25°C, GND1 = GNDIO, GND2 = 
+GISOIN (unless otherwise noted)
+MIN
+NOM
+MAX
+UNIT
+Power Converter
+VDD
+Power converter supply 
+voltage
+3.3 V operation
+2.97
+3.3
+3.63
+V
+5 V operation
+4.5
+5
+5.5
+V
+VDD(UVLO+)
+Positive threshold when 
+power converter supply is 
+rising
+Positive threshold when power 
+converter supply is rising
+2.7
+2.95
+V
+VDD(UVLO-)
+Positive threshold when 
+power converter supply is 
+falling
+Positive threshold when power 
+converter supply is falling
+2.40
+2.55
+V
+VDD(HYS)
+Power converter supply 
+voltage hysteresis
+Power converter supply voltage 
+hysteresis
+0.15
+V
+Channel Isolation
+VIO, VISOIN  (3)
+Channel logic supply voltage
+1.8 V operation
+1.71
+1.89
+V
+2.5 V, 3.3 V, and 5 V operation
+2.25
+5.5
+V
+VIO(UVLO+)
+Rising threshold of logic supply voltage
+1.55
+1.7
+V
+VIO(UVLO-)
+Falling threshold of logic supply voltage
+1.0
+1.41
+V
+VIO(HYS)
+Logic supply voltage hysteresis
+75
+mV
+IOH
+High level output current(1)
+VISOIN = 5 V
+–4
+mA
+VISOIN = 3.3 V
+–2
+mA
+VISOIN = 2.5 V
+–1
+mA
+VISOIN = 1.8 V
+–1
+mA
+IOL
+Low level output current(1)
+VISOIN = 5 V
+4
+mA
+VISOIN = 3.3 V
+2
+mA
+VISOIN = 2.5 V
+1
+mA
+VISOIN = 1.8 V
+1
+mA
+VIH
+High-level input voltage(2)
+0.7 × VSI
+VSI
+V
+VIL
+Low-level input voltage
+0
+0.3 × VSI
+V
+DR
+Data rate
+100
+Mbps
+tPWRUP
+Channel isolator ready after 
+power up or EN/FLT high
+VISOIN > VIO(UVLO+)
+5
+ms
+TA
+Ambient temperature
+–40
+125
+°C
+(1)
+This current is for data output channel.
+(2)
+VSI = input side supply; VSO = output side supply
+(3)
+The channel outputs are in undetermined state when 1.89 V < VSI < 2.25 V and 1.05 V < VSI < 1.71 V
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+7
+Product Folder Links: ISOW7721
+===== p8 =====
+5.4 Thermal Information
+THERMAL METRIC(1)
+ISOW7721
+UNIT
+DFM (SOIC)
+20 PINS
+RθJA 
+Junction-to-ambient thermal resistance
+68.5
+°C/W
+RθJC(top)
+Junction-to-case (top) thermal resistance
+24.6
+°C/W
+RθJB
+Junction-to-board thermal resistance
+53.7
+°C/W
+ΨJT
+Junction-to-top characterization parameter
+17.1
+°C/W
+ΨJB
+Junction-to-board characterization parameter
+50.9
+°C/W
+RθJC(bot)
+Junction-to-case (bottom) thermal resistance
+—
+°C/W
+(1)
+For more information about traditional and new thermal metrics, see the Semiconductor and IC Package Thermal Metrics.
+5.5 Power Ratings
+PARAMETER
+TEST CONDITIONS
+MIN
+TYP
+MAX
+UNIT
+PD
+Maximum power dissipation (both sides) VDD = 5.5 V, VIO = 5.5 V, VISOOUT = 
+5V, IISOOUT = 110 mA, TJ = 150°C, TA ≤ 
+80°C, CL = 15 pF, input a 50-MHz 50% 
+duty-cycle square wave
+1.48
+W
+PD1
+Maximum power dissipation (side-1)
+0.74
+W
+PD2
+Maximum power dissipation (side-2)
+0.74
+W
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+8
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p9 =====
+5.6 Insulation Specifications
+PARAMETER
+TEST CONDITIONS
+VALUE
+UNIT
+GENERAL
+CLR
+External clearance(1)
+Shortest terminal-to-terminal distance through air
+>8
+mm
+CPG
+External creepage(1)
+Shortest terminal-to-terminal distance across the 
+package surface
+>8
+mm
+DTI
+Distance through the insulation
+Minimum internal gap (internal clearance – capacitive 
+signal isolation)
+> 17
+µm
+Minimum internal gap (internal clearance – 
+transformer power isolation)
+>120
+CTI
+Comparative tracking index
+DIN EN 60112 (VDE 0303-11); IEC 60112
+>600
+V
+Material group
+According to IEC 60664-1
+I
+Overvoltage category per IEC 60664-1
+Rated mains voltage ≤ 300VRMS
+I-IV
+Rated mains voltage ≤ 600VRMS
+I-IV
+Rated mains voltage ≤ 1000VRMS
+I-III
+DIN EN IEC 60747-17 (VDE 0884-17)(2)
+VIORM
+Maximum repetitive peak isolation 
+voltage
+AC voltage (bipolar)
+1500
+VPK
+VIOWM
+Maximum working isolation voltage
+AC voltage; Time dependent dielectric breakdown 
+(TDDB) Test
+1000
+VRMS
+DC voltage
+1500
+VDC
+VIOTM
+Maximum transient isolation voltage
+VTEST = VIOTM; t = 60s (qualification);
+VTEST = 1.2 × VIOTM; t = 1s (100% production)
+7071
+VPK
+VIOSM
+Maximum surge isolation voltage(3)
+Test method per IEC 62368-1, 1.2/50 µs waveform
+10000
+VPK
+qpd
+Apparent charge(4)
+Method a, after input/output safety test subgroup 2/3, 
+Vini = VIOTM, tini = 60s, Vpd(m) = 1.2 × VIORM, tm = 10s
+≤5
+pC
+Method a, after environmental tests subgroup 1, Vini = 
+VIOTM, tini = 60s, Vpd(m) = 1.6 × VIORM, tm = 10s
+≤5
+At routine test (100% production),
+Vini = 1.2 × VIOTM, tini = 1s,
+Method b1: Vpd(m) = 1.875 × VIORM, tm = 1s, or
+Method b2: Vpd(m) = Vini, tm = tini
+≤5
+CIO
+Barrier capacitance, input to output(5)
+VIO = 0.4 × sin (2πft), f = 1 MHz
+3.5
+pF
+RIO
+Insulation resistance(5)
+VIO = 500V, TA = 25°C
+>1012
+Ω
+VIO = 500V, 100°C ≤ TA ≤ 125°C
+>1011
+VIO = 500V, TS = 150°C
+>109
+Pollution degree
+2
+Climatic category
+40/125/21
+UL 1577
+VISO(UL)
+Withstand isolation voltage
+VTEST = VISO(UL)= 5000 VRMS, t = 60 s (qualification),
+VTEST = 1.2 × VISO(UL) = 6000 VRMS, t = 1 s (100% 
+production)
+5000
+VRMS
+(1)
+Creepage and clearance requirements should be applied according to the specific equipment isolation standards of an application. 
+Care should be taken to maintain the creepage and clearance distance of a board design to ensure that the mounting pads of the 
+isolator on the printed-circuit board do not reduce this distance. Creepage and clearance on a printed-circuit board become equal 
+in certain cases. Techniques such as inserting grooves, ribs, or both on a printed circuit board are used to help increase these 
+specifications.
+(2)
+ISOW7721 is suitable for safe electrical insulation only within the safety ratings. Compliance with the safety ratings shall be ensured by 
+means of suitable protective circuits.
+(3)
+Testing is carried out in air or oil to determine the intrinsic surge immunity of the isolation barrier.
+(4)
+Apparent charge is electrical discharge caused by a partial discharge (pd).
+(5)
+All pins on each side of the barrier tied together creating a two-terminal device.
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+9
+Product Folder Links: ISOW7721
+===== p10 =====
+5.7 Safety-Related Certifications
+VDE
+CSA
+UL
+CQC
+TUV
+Certified according to DIN 
+EN IEC 60747-17 (VDE 
+0884-17)
+Certified according to IEC 
+62368-1, IEC 61010-1 and IEC 
+60601-1
+Recognized under 
+UL 1577 Component 
+Recognition Program
+Certified according to 
+GB 4943.1
+Certified according to EN 
+61010-1 and EN 62368-1
+Certificate #: 40040142
+Master Contract #: 220991
+File #: E181974
+Certificate #: 
+CQC21001297517
+Client ID #: 77311
+5.8 Safety Limiting Values
+Safety limiting intends to minimize potential damage to the isolation barrier upon failure of input or output circuitry.
+PARAMETER
+TEST CONDITIONS
+MIN
+TYP
+MAX
+UNIT
+IS
+Safety input, output, or supply current(1)
+RθJA = 68.5°C/W, VI = 5.5 V, TJ = 150°C, 
+TA = 25°C
+332
+mA
+RθJA = 68.5°C/W, VI = 3.6 V, TJ = 150°C, 
+TA = 25°C
+507
+PS
+Safety input, output, or total power(1)
+RθJA = 68.5°C/W, TJ = 150°C, TA = 25°C
+1825
+mW
+TS
+Maximum safety temperature(1)
+150
+°C
+(1)
+The maximum safety temperature, TS, has the same value as the maximum junction temperature, TJ, specified for the device. The 
+IS and PS parameters represent the safety current and safety power respectively. The maximum limits of IS and PS should not be 
+exceeded. These limits vary with the ambient temperature, TA.
+The junction-to-air thermal resistance, RθJA, in the Thermal Information table is that of a device installed on a high-K test board for 
+leaded surface-mount packages. Use the following equations to calculate the value for each parameter:
+TJ = TA + RθJA × P, where P is the power dissipated in the device.
+TJ(max) = TS = TA + RθJA × PS, where TJ(max) is the maximum allowed junction temperature.
+PS = IS × VI, where VI is the maximum input voltage.
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+10
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p11 =====
+5.9 Electrical Characteristics - Power Converter
+VDD = 5 V ±10% or 3.3 V ±10% and VISOIN power externally, GND1 = GNDIO, GND2 = GISOIN (over recommended 
+operating conditions, unless otherwise specified)
+PARAMETER
+TEST CONDITIONS
+MIN
+TYP
+MAX
+UNIT
+VDD = 5 V, VISOOUT = 5 V, VSEL = VISOOUT
+VISOOUT
+Isolated supply voltage
+External IISOOUT = 0 to 55 mA 
+4.75
+5
+5.25
+V
+VISOOUT
+Isolated supply voltage
+External IISOOUT = 0 to 110 mA
+4.5
+5
+5.25
+V
+VISOOUT(LINE
+)
+DC line regulation
+IISOOUT = 55 mA, VDD = 4.5 V to 5.5 V
+2
+mV/V
+VISOOUT(LOA
+D)
+DC load regulation
+IISOOUT = 0 to 110 mA
+1%
+EFF
+Efficiency at maximum load 
+current (1)
+IISOOUT = 110 mA, CLOAD = 0.01 µF || 10 µF;
+VI = VDD (ISOW772x); VI =0 V (ISOW772x 
+with F suffix). 
+46%
+VISOOUT(RIP)
+Output ripple on isolated supply 
+(pk-pk)
+20-MHz bandwidth, CLOAD = 0.01 µF || 20 µF, 
+IISOOUT = 110 mA
+24
+mV
+IISOOUT_SC
+DC current from VDD supply 
+under short circuit on VISOOUT
+VISOOUT shorted to GND2
+250
+mA
+VDD = 5 V, VISOOUT = 3.3 V, VSEL = GND2
+VISOOUT
+Isolated supply voltage
+External IISOOUT = 0 to 70 mA
+3.135
+3.3
+3.465
+V
+VISOOUT
+Isolated supply voltage
+External IISOOUT = 0 to 140 mA
+3.135
+3.3
+3.465
+V
+VISOOUT(LINE
+)
+DC line regulation
+IISOOUT = 70 mA, VDD = 4.5 V to 5.5 V
+2
+mV/V
+VISOOUT(LOA
+D)
+DC load regulation
+IISOOUT = 0 to 140 mA
+1%
+EFF
+Efficiency at maximum load 
+current (1)
+IISOOUT = 140 mA, CLOAD = 0.01 µF || 10 µF;
+VI = VDD (ISOW772x); VI =0 V (ISOW772x 
+with F suffix). 
+36%
+VISOOUT(RIP)
+Output ripple on isolated supply 
+(pk-pk)
+20-MHz bandwidth , CLOAD = 0.01 µF || 20 µF, 
+IISOOUT = 110 mA
+30
+mV
+IISOOUT_SC
+DC current from VDD supply 
+under short circuit on VISOOUT
+VISOOUT shorted to GND2
+250
+mA
+VDD = 3.3 V, VISOOUT = 3.3 V, VSEL = GND2
+VISOOUT
+Isolated supply voltage
+External IISOOUT = 0 to 30 mA
+3.135
+3.3
+3.465
+V
+VISOOUT
+Isolated supply voltage
+External IISOOUT = 0 to 60 mA
+3.135
+3.3
+3.465
+V
+VISOOUT(LINE
+)
+DC line regulation
+IISOOUT = 30 mA, VDD = 3.0 V to 3.6 V
+2
+mV/V
+VISOOUT(LOA
+D)
+DC load regulation
+IISOOUT = 0 to 60 mA
+1%
+EFF
+Efficiency at maximum load 
+current (1)
+IISOOUT = 60 mA, CLOAD = 0.01 µF || 10 µF;
+VI = VDD (ISOW772x); VI =0 V (ISOW772x 
+with F suffix).
+43%
+VISOOUT(RIP)
+Output ripple on isolated supply 
+(pk-pk)
+20-MHz bandwidth, CLOAD = 0.01 µF || 20 µF, 
+IISOOUT = 60 mA
+14
+mV
+IISOOUT_SC
+DC current from  VDD supply 
+under short circuit on VISOOUT
+VISOOUT shorted to GND2
+185
+mA
+(1)
+Power converter ILOAD = current required to power the secondary side. ILOAD does not take into account the channel isolator current. 
+See Supply Current Characteristics Channel Isolator section for details.
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+11
+Product Folder Links: ISOW7721
+===== p12 =====
+5.10 Supply Current Characteristics - Power Converter
+VDD = 5 V ±10% or 3.3 V ±10% GND1 = GNDIO, GND2 = GISOIN (over recommended operating conditions unless otherwise 
+noted).
+PARAMETER
+TEST CONDITIONS
+SUPPLY 
+CURRENT
+MIN
+TYP
+MAX
+UNIT
+Power Converter Disabled
+Power converter supply 
+current
+EN/FLT = GND1, VISOOUT = No ILOAD
+IDD
+0.28
+0.45
+mA
+Logic supply current
+EN/FLT = GND1
+IIO
+0.27
+0.57
+mA
+Power Converter Enabled
+Power converter supply 
+current input
+ 
+VDD = 5 V, VSEL = VISOOUT
+ILOAD = 55 mA
+IDD
+115
+171
+mA
+VDD = 5 V, VSEL = VISOOUT
+ILOAD = 110 mA
+225
+316
+mA
+VDD = 5 V, VSEL = GND2
+ILOAD = 70 mA
+127
+169
+mA
+VDD = 5 V, VSEL = GND2
+ILOAD = 140 mA
+250
+310
+mA
+VDD = 3.3 V, VSEL = GND2
+ILOAD = 30 mA
+74
+112
+mA
+VDD = 3.3 V, VSEL = GND2
+ILOAD = 60 mA
+143
+216
+mA
+Power converter output 
+current (1)
+VDD = 5 V
+VSEL = VISOOUT
+IISOOUT
+110
+mA
+VDD = 5 V
+VSEL = GND2
+140
+mA
+VDD = 3.3 V
+VSEL = GND2
+60
+mA
+(1)
+ILOAD does not take into account the channel isolator current. See Supply Current Characteristics Channel Isolator section for details.
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+12
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p13 =====
+5.11 Electrical Characteristics Channel Isolator - VIO, VISOIN = 5-V
+VIO, VISOIN = 5 V ±10% GND1 = GNDIO, GND2 = GISOIN (over recommended operating conditions, unless otherwise 
+specified)
+PARAMETER
+TEST CONDITIONS
+MIN
+TYP
+MAX
+UNIT
+Channel Isolation
+VITH
+Input pin rising threshold
+0.7 × VSI
+V
+VITL
+Input pin falling threshold
+0.3 × VSI
+V
+VI(HYS)
+Input pin threshold hysteresis 
+(INx)
+0.1 × VSI
+V
+IIL
+Low level input current
+VIL = 0 at INx
+–25
+µA
+IIH
+High level input current
+VIH = VSI (1) at INx
+25
+µA
+VOH
+High level output voltage
+IO = –4 mA, see Switching Characteristics 
+Test Circuit and Voltage Waveforms
+VSO (1) – 
+0.4
+V
+VOL
+Low level output voltage
+IO = 4 mA, see Switching Characteristics Test 
+Circuit and Voltage Waveforms
+0.4
+V
+CMTI
+Common mode transient 
+immunity
+VI = VSI or 0 V, VCM = 1000 V; see Common-
+Mode Transient Immunity Test Circuit
+85
+100
+kV/µs
+(1)
+VSI = input side supply; VSO = output side supply
+5.12 Supply Current Characteristics Channel Isolator - VIO, VISOIN = 5-V
+VIO, VISOIN  = 5 V ±10% GND1 = GNDIO, GND2 = GISOIN (over recommended operating conditions, unless otherwise 
+specified)
+PARAMETER
+TEST CONDITIONS
+SUPPLY 
+CURRENT
+MIN
+TYP
+MAX
+UNIT
+ISOW7721 Channel Supply Current
+Supply current - Disable
+EN_IO1 = EN_IO2 = 0 V; VI = VCCI (1) (ISOW7721);
+VI = 0 V (ISOW7721 with F suffix)
+IDD_IO
+3.5
+6
+mA
+IISOIN
+3.5
+5
+mA
+IDD_IO
+3.5
+6
+mA
+IISOIN
+3.5
+5
+mA
+Channel Supply current - 
+DC signal
+EN_IO1 = EN_IO2 = VCCI; VI = VCCI (ISOW7721);
+VI = 0 V (ISOW7721 with F suffix)
+IDD_IO
+3.5
+6
+mA
+IISOIN
+3.5
+5
+mA
+EN_IO1 = EN_IO2 = VCCI; VI = 0 V (ISOW7721);
+VI = VCCI (ISOW7721 with F suffix)
+IDD_IO
+4.5
+7
+mA
+IISOIN
+5
+7
+mA
+Channel Supply current - 
+AC signal
+All channels switching with square 
+wave clock input; CL = 15 pF
+1 Mbps
+IDD_IO
+4
+6.5
+mA
+IISOIN
+4
+6
+mA
+10 Mbps
+IDD_IO
+4.8
+7
+mA
+IISOIN
+4.9
+6.7
+mA
+100 Mbps
+IDD_IO
+11.6
+14.6
+mA
+IISOIN
+11.8
+14.3
+mA
+(1)
+VCCI = VIO or VISOIN
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+13
+Product Folder Links: ISOW7721
+===== p14 =====
+5.13 Electrical Characteristics Channel Isolator - VIO, VISOIN = 3.3-V
+VIO, VISOIN = 3.3 V ±10% GND1 = GNDIO, GND2 = GISOIN (over recommended operating conditions, unless otherwise 
+specified)
+PARAMETER
+TEST CONDITIONS
+MIN
+TYP
+MAX
+UNIT
+Channel Isolation
+VITH
+Input pin rising threshold
+0.7 × VSI
+V
+VITL
+Input pin falling threshold
+0.3 × VSI
+V
+VI(HYS)
+Input pin threshold hysteresis 
+(INx)
+0.1 × VSI
+V
+IIL
+Low level input current
+VIL = 0 at INx
+-25
+µA
+IIH
+High level input current
+VIH = VSI (1) at INx
+25
+µA
+VOH
+High level output voltage
+IO = –4 mA, see Switching Characteristics 
+Test Circuit and Voltage Waveforms
+VSO (1) – 
+0.3
+V
+VOL
+Low level output voltage
+IO = 4 mA, see Switching Characteristics Test 
+Circuit and Voltage Waveforms
+0.3
+V
+CMTI
+Common mode transient 
+immunity
+VI = VSI or 0 V, VCM = 1000 V; see Common-
+Mode Transient Immunity Test Circuit
+85
+100
+kV/µs
+(1)
+VSI = input side supply; VSO = output side supply
+5.14 Supply Current Characteristics Channel Isolator - VIO, VISOIN = 3.3-V
+VIO, VISOIN  = 3.3 V ±10% GND1 = GNDIO, GND2 = GISOIN (over recommended operating conditions, unless otherwise 
+specified)
+PARAMETER
+TEST CONDITIONS
+SUPPLY 
+CURRENT
+MIN
+TYP
+MAX
+UNIT
+ISOW7721 Channel Supply Current
+Supply current - Disable
+EN_IO1 = EN_IO2 = 0 V; VI = VCCI (1) (ISOW7721);
+VI = 0 V (ISOW7721 with F suffix)
+IDD_IO
+3.5
+6
+mA
+IISOIN
+3.5
+5
+mA
+IDD_IO
+3.5
+6
+mA
+IISOIN
+3.5
+5
+mA
+Channel Supply current - 
+DC signal
+EN_IO1 = EN_IO2 = VCCI; VI = VCCI (ISOW7721);
+VI = 0 V (ISOW7721 with F suffix)
+IDD_IO
+3.5
+6
+mA
+IISOIN
+3.5
+5
+mA
+EN_IO1 = EN_IO2 = VCCI; VI = 0 V (ISOW7721);
+VI = VCCI (ISOW7721 with F suffix)
+IDD_IO
+4.5
+7
+mA
+IISOIN
+5
+7
+mA
+Channel Supply current - 
+AC signal
+All channels switching with square 
+wave clock input; CL = 15 pF
+1 Mbps
+IDD_IO
+4
+6.5
+mA
+IISOIN
+4
+6
+mA
+10 Mbps
+IDD_IO
+4.4
+6.7
+mA
+IISOIN
+4.6
+6.4
+mA
+100 Mbps
+IDD_IO
+8.6
+11.7
+mA
+IISOIN
+8.7
+11.4
+mA
+(1)
+VCCI = VIO or VISOIN
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+14
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p15 =====
+5.15 Electrical Characteristics Channel Isolator - VIO, VISOIN = 2.5-V
+VIO, VISOIN = 2.5 V ±10% GND1 = GNDIO, GND2 = GISOIN (over recommended operating conditions, unless otherwise 
+specified)
+PARAMETER
+TEST CONDITIONS
+MIN
+TYP
+MAX
+UNIT
+Channel Isolation
+VITH
+Input pin rising threshold
+0.7 × VSI
+V
+VITL
+Input pin falling threshold
+0.3 × VSI
+V
+VI(HYS)
+Input pin threshold hysteresis 
+(INx)
+0.1 × VSI
+V
+IIL
+Low level input current
+VIL = 0 at INx
+-25
+µA
+IIH
+High level input current
+VIH = VSI (1) at INx
+25
+µA
+VOH
+High level output voltage
+IO = –4 mA, see Switching Characteristics 
+Test Circuit and Voltage Waveforms
+VSO (1) – 
+0.1
+V
+VOL
+Low level output voltage
+IO = 4 mA, see Switching Characteristics Test 
+Circuit and Voltage Waveforms
+0.1
+V
+CMTI
+Common mode transient 
+immunity
+VI = VSI or 0 V, VCM = 1000 V; see Common-
+Mode Transient Immunity Test Circuit
+85
+100
+kV/µs
+(1)
+VSI = input side supply; VSO = output side supply
+5.16 Supply Current Characteristics Channel Isolator - VIO, VISOIN = 2.5-V
+VIO, VISOIN  = 2.5 V ±10% GND1 = GNDIO, GND2 = GISOIN (over recommended operating conditions, unless otherwise 
+specified)
+PARAMETER
+TEST CONDITIONS
+SUPPLY 
+CURRENT
+MIN
+TYP
+MAX
+UNIT
+ISOW7721 Channel Supply Current
+Supply current - Disable
+EN_IO1 = EN_IO2 = 0 V; VI = VCCI (1) (ISOW7721);
+VI = 0 V (ISOW7721 with F suffix)
+IDD_IO
+3.5
+6
+mA
+IISOIN
+3.5
+5
+mA
+IDD_IO
+3.5
+6
+mA
+IISOIN
+3.5
+5
+mA
+Channel Supply current - 
+DC signal
+EN_IO1 = EN_IO2 = VCCI; VI = VCCI (ISOW7721);
+VI = 0 V (ISOW7721 with F suffix)
+IDD_IO
+3.5
+6
+mA
+IISOIN
+3.5
+5
+mA
+EN_IO1 = EN_IO2 = VCCI; VI = 0 V (ISOW7721);
+VI = VCCI (ISOW7721 with F suffix)
+IDD_IO
+4.5
+7
+mA
+IISOIN
+5
+7
+mA
+Channel Supply current - 
+AC signal
+All channels switching with square 
+wave clock input; CL = 15 pF
+1 Mbps
+IDD_IO
+4
+6
+mA
+IISOIN
+4
+6
+mA
+10 Mbps
+IDD_IO
+4.3
+6.5
+mA
+IISOIN
+4.4
+6.1
+mA
+100 Mbps
+IDD_IO
+7.2
+10
+mA
+IISOIN
+7.4
+9.7
+mA
+(1)
+VCCI = VIO or VISOIN
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+15
+Product Folder Links: ISOW7721
+===== p16 =====
+5.17 Electrical Characteristics Channel Isolator - VIO, VISOIN = 1.8-V
+VIO, VISOIN = 1.8 V ±5% GND1 = GNDIO, GND2 = GISOIN (over recommended operating conditions, unless otherwise 
+specified)
+PARAMETER
+TEST CONDITIONS
+MIN
+TYP
+MAX
+UNIT
+Channel Isolation
+VITH
+Input pin rising threshold
+0.7 × VSI
+V
+VITL
+Input pin falling threshold
+0.3 × VSI
+V
+VI(HYS)
+Input pin threshold hysteresis 
+(INx)
+0.1 × VSI
+V
+IIL
+Low level input current
+VIL = 0 at INx
+-25
+µA
+IIH
+High level input current
+VIH = VSI (1) at INx
+25
+µA
+VOH
+High level output voltage
+IO = –4 mA, see Switching Characteristics 
+Test Circuit and Voltage Waveforms
+VSO (1) – 
+0.1
+V
+VOL
+Low level output voltage
+IO = 4 mA, see Switching Characteristics Test 
+Circuit and Voltage Waveforms
+0.1
+V
+CMTI
+Common mode transient 
+immunity
+VI = VSI or 0 V, VCM = 1000 V; see Common-
+Mode Transient Immunity Test Circuit
+85
+100
+kV/µs
+(1)
+VSI = input side supply; VSO = output side supply
+5.18 Supply Current Characteristics Channel Isolator - VIO, VISOIN = 1.8-V
+VIO, VISOIN  = 1.8 V ±5% GND1 = GNDIO, GND2 = GISOIN (over recommended operating conditions, unless otherwise 
+specified)
+PARAMETER
+TEST CONDITIONS
+SUPPLY 
+CURRENT
+MIN
+TYP
+MAX
+UNIT
+ISOW7721 Channel Supply Current
+Supply current - Disable
+EN_IO1 = EN_IO2 = 0 V; VI = VCCI (1) (ISOW7721);
+VI = 0 V (ISOW7721 with F suffix)
+IDD_IO
+3.5
+6
+mA
+IISOIN
+3.5
+5
+mA
+EN_IO1 = EN_IO2 = 0 V; VI = 0 V (ISOW7721);
+VI = VCCI (ISOW7721 with F suffix)
+IDD_IO
+3.5
+6
+mA
+IISOIN
+3.5
+5
+mA
+Channel Supply current - 
+DC signal
+EN_IO1 = EN_IO2 = VCCI; VI = VCCI (ISOW7721);
+VI = 0 V (ISOW7721 with F suffix)
+IDD_IO
+3.5
+6
+mA
+IISOIN
+3.5
+5
+mA
+EN_IO1 = EN_IO2 = VCCI; VI = 0 V (ISOW7721);
+VI = VCCI (ISOW7721 with F suffix)
+IDD_IO
+4.5
+7
+mA
+IISOIN
+5
+6
+mA
+Channel Supply current - 
+AC signal
+All channels switching with square 
+wave clock input; CL = 15 pF
+1 Mbps
+IDD_IO
+4
+6
+mA
+IISOIN
+3.5
+5
+mA
+10 Mbps
+IDD_IO
+4.3
+6.5
+mA
+IISOIN
+4.4
+6.1
+mA
+100 Mbps
+IDD_IO
+6.7
+9.1
+mA
+IISOIN
+6.9
+8.8
+mA
+(1)
+VCCI = VIO or VISOIN
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+16
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p17 =====
+5.19 Switching Characteristics - 5-V Supply
+VISOIN = 5 V ±10%, VIO  = 5 V ±10%, GND1 = GNDIO, GND2 = GISOIN (over recommended operating conditions unless 
+otherwise noted)
+PARAMETER
+TEST CONDITIONS
+MIN
+TYP
+MAX
+UNIT
+tPLH, tPHL
+Propagation delay time
+See Switching Characteristics Test 
+Circuit and Voltage Waveforms
+7.6
+10.7
+15.7
+ns
+PWD
+Pulse width distortion(1) |tPHL – tPLH|
+0.9
+5
+ns
+ENIO_tPLH, 
+ENIO_tPHL
+ENIO propagation delay time (opposite side)
+See Enable/Disable Propagation Delay 
+Time Test Circuit and Waveform
+210
+473.8
+ns
+tsk(o)
+Channel-to-channel output skew time(2)
+Same-direction channels
+4
+ns
+tsk(pp)
+Part-to-part skew time(3)
+5.5
+ns
+tr
+Output signal rise time
+See Switching Characteristics Test 
+Circuit and Voltage Waveforms
+2.5
+3.6
+ns
+tf
+Output signal fall time
+2.4
+3.5
+ns
+tPHZ
+Channel disable propagation delay, high-to-high impedance 
+output
+See Enable/Disable Propagation Delay 
+Time Test Circuit and Waveform
+217
+286
+ns
+tPLZ
+Channel disable propagation delay, low-to-high impedance 
+output
+217
+286
+ns
+tPZH
+Channel enable propagation delay, high impedance-to-high 
+output for ISOW7721
+237
+333
+ns
+Channel enable propagation delay, high impedance-to-high 
+output for ISOW7721 with F suffix
+237
+333
+ns
+tPZL
+Channel enable propagation delay, high impedance-to-low 
+output for ISOW7721
+237
+333
+ns
+Channel enable propagation delay, high impedance-to-low 
+output for ISOW7721 with F suffix
+237
+333
+ns
+tDO
+Default output delay time from input power loss
+Measured from the time VIO or VISOIN 
+goes below 1.6 V at 10 mV/ns. 
+See Default Output Delay Time Test 
+Circuit and Voltage Waveforms
+0.1
+0.3
+μs
+tie
+Time interval error
+216 – 1 PRBS data at 100 Mbps
+0.7
+ns
+(1)
+Also known as pulse skew.
+(2)
+tsk(o) is the skew between outputs of a single device with all driving inputs connected together and the outputs switching in the same 
+direction while driving identical loads.
+(3)
+tsk(pp) is the magnitude of the difference in propagation delay times between any terminals of different devices switching in the same 
+direction while operating at identical supply voltages, temperature, input signals and loads.
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+17
+Product Folder Links: ISOW7721
+===== p18 =====
+5.20 Switching Characteristics - 3.3-V Supply
+VISOIN = 3.3 V ±10%, VIO = 3.3 V ±10%, GND1 = GNDIO, GND2 = GISOIN (over recommended operating conditions unless 
+otherwise noted)
+PARAMETER
+TEST CONDITIONS
+MIN
+TYP
+MAX
+UNIT
+tPLH, tPHL
+Propagation delay time
+See Switching Characteristics Test 
+Circuit and Voltage Waveforms
+6
+11
+16.2
+ns
+PWD
+Pulse width distortion(1) |tPHL – tPLH|
+0.6
+4.7
+ns
+ENIO_tPLH, 
+ENIO_tPHL
+ENIO propagation delay time (opposite side)
+See Enable/Disable Propagation Delay 
+Time Test Circuit and Waveform
+220
+474
+ns
+tsk(o)
+Channel-to-channel output skew time(2)
+Same-direction channels
+4.1
+ns
+tsk(pp)
+Part-to-part skew time(3)
+4.5
+ns
+tr
+Output signal rise time
+See Switching Characteristics Test 
+Circuit and Voltage Waveforms
+1.8
+2.7
+ns
+tf
+Output signal fall time
+1.6
+2.4
+ns
+tPHZ
+Channel disable propagation delay, high-to-high impedance 
+output
+See Enable/Disable Propagation Delay 
+Time Test Circuit and Waveform
+230
+300.4
+ns
+tPLZ
+Channel disable propagation delay, low-to-high impedance 
+output
+230
+299.6
+ns
+tPZH
+Channel enable propagation delay, high impedance-to-high 
+output for ISOW7721
+226
+318.9
+ns
+Channel enable propagation delay, high impedance-to-high 
+output for ISOW7721 with F suffix
+226
+319.1
+ns
+tPZL
+Channel enable propagation delay, high impedance-to-low 
+output for ISOW7721
+225
+317.9
+ns
+Channel enable propagation delay, high impedance-to-low 
+output for ISOW7721 with F suffix
+225
+317.6
+ns
+tDO
+Default output delay time from input power loss
+Measured from the time VIO or VISOIN 
+goes below 1.6 V at 10 mV/ns. 
+See Default Output Delay Time Test 
+Circuit and Voltage Waveforms
+0.1
+0.3
+μs
+tie
+Time interval error
+216 – 1 PRBS data at 100 Mbps
+0.65
+ns
+(1)
+Also known as pulse skew.
+(2)
+tsk(o) is the skew between outputs of a single device with all driving inputs connected together and the outputs switching in the same 
+direction while driving identical loads.
+(3)
+tsk(pp) is the magnitude of the difference in propagation delay times between any terminals of different devices switching in the same 
+direction while operating at identical supply voltages, temperature, input signals and loads.
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+18
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p19 =====
+5.21 Switching Characteristics - 2.5-V Supply
+VISOIN = 2.5 V ±10%, VIO = 2.5 V ±10%, GND1 = GNDIO, GND2 = GISOIN (over recommended operating conditions unless 
+otherwise noted)
+PARAMETER
+TEST CONDITIONS
+MIN
+TYP
+MAX
+UNIT
+tPLH, tPHL
+Propagation delay time
+See Switching Characteristics Test 
+Circuit and Voltage Waveforms
+7.5
+12
+18
+ns
+PWD
+Pulse width distortion(1) |tPHL – tPLH|
+0.36
+5.1
+ns
+ENIO_tPLH, 
+ENIO_tPHL
+ENIO propagation delay time (opposite side)
+See Enable/Disable Propagation Delay 
+Time Test Circuit and Waveform
+225
+478
+ns
+tsk(o)
+Channel-to-channel output skew time(2)
+Same-direction channels
+4.1
+ns
+tsk(pp)
+Part-to-part skew time(3)
+6
+ns
+tr
+Output signal rise time
+See Switching Characteristics Test 
+Circuit and Voltage Waveforms
+2
+3.26
+ns
+tf
+Output signal fall time
+1.8
+3.2
+ns
+tPHZ
+Channel disable propagation delay, high-to-high impedance 
+output
+See Enable/Disable Propagation Delay 
+Time Test Circuit and Waveform
+237
+326
+ns
+tPLZ
+Channel disable propagation delay, low-to-high impedance 
+output
+236
+325
+ns
+tPZH
+Channel enable propagation delay, high impedance-to-high 
+output for ISOW7721
+228
+360
+ns
+Channel enable propagation delay, high impedance-to-high 
+output for ISOW7721 with F suffix
+228
+360
+ns
+tPZL
+Channel enable propagation delay, high impedance-to-low 
+output for ISOW7721
+227
+350
+ns
+Channel enable propagation delay, high impedance-to-low 
+output for ISOW7721 with F suffix
+227
+350
+ns
+tDO
+Default output delay time from input power loss
+Measured from the time VIO or VISOIN 
+goes below 1.6 V at 10 mV/ns. 
+See Default Output Delay Time Test 
+Circuit and Voltage Waveforms
+0.1
+0.3
+μs
+tie
+Time interval error
+216 – 1 PRBS data at 100 Mbps
+0.7
+ns
+(1)
+Also known as pulse skew.
+(2)
+tsk(o) is the skew between outputs of a single device with all driving inputs connected together and the outputs switching in the same 
+direction while driving identical loads.
+(3)
+tsk(pp) is the magnitude of the difference in propagation delay times between any terminals of different devices switching in the same 
+direction while operating at identical supply voltages, temperature, input signals and loads.
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+19
+Product Folder Links: ISOW7721
+===== p20 =====
+5.22 Switching Characteristics - 1.8-V Supply
+VISOIN = 1.8 V ±5%, VIO = 1.8 V ±5%, GND1 = GNDIO, GND2 = GISOIN (over recommended operating conditions unless 
+otherwise noted)
+PARAMETER
+TEST CONDITIONS
+MIN
+TYP
+MAX
+UNIT
+tPLH, tPHL
+Propagation delay time
+See Switching Characteristics Test 
+Circuit and Voltage Waveforms
+7.5
+15
+21.5
+ns
+PWD
+Pulse width distortion(1) |tPHL – tPLH|
+0
+5.8
+ns
+ENIO_tPLH, 
+ENIO_tPHL
+ENIO propagation delay time (opposite side)
+See Enable/Disable Propagation Delay 
+Time Test Circuit and Waveform
+243
+475
+ns
+tsk(o)
+Channel-to-channel output skew time(2)
+Same-direction channels
+4.1
+ns
+tsk(pp)
+Part-to-part skew time(3)
+8.6
+ns
+tr
+Output signal rise time
+See Switching Characteristics Test 
+Circuit and Voltage Waveforms
+1.9
+3
+ns
+tf
+Output signal fall time
+1.8
+3
+ns
+tPHZ
+Channel disable propagation delay, high-to-high impedance 
+output
+See Enable/Disable Propagation Delay 
+Time Test Circuit and Waveform
+260
+410
+ns
+tPLZ
+Channel disable propagation delay, low-to-high impedance 
+output
+260
+406
+ns
+tPZH
+Channel enable propagation delay, high impedance-to-high 
+output for ISOW7721
+240
+444
+ns
+Channel enable propagation delay, high impedance-to-high 
+output for ISOW7721 with F suffix
+240
+444
+ns
+tPZL
+Channel enable propagation delay, high impedance-to-low 
+output for ISOW7721
+237
+439
+ns
+Channel enable propagation delay, high impedance-to-low 
+output for ISOW7721 with F suffix
+237
+439
+ns
+tDO
+Default output delay time from input power loss
+Measured from the time VIO or VISOIN 
+goes below 1.6 V at 10 mV/ns. 
+See Default Output Delay Time Test 
+Circuit and Voltage Waveforms
+0.1
+0.3
+μs
+tie
+Time interval error
+216 – 1 PRBS data at 100 Mbps
+0.7
+ns
+(1)
+Also known as pulse skew.
+(2)
+tsk(o) is the skew between outputs of a single device with all driving inputs connected together and the outputs switching in the same 
+direction while driving identical loads.
+(3)
+tsk(pp) is the magnitude of the difference in propagation delay times between any terminals of different devices switching in the same 
+direction while operating at identical supply voltages, temperature, input signals and loads.
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+20
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p21 =====
+5.23 Insulation Characteristics Curves
+Ambient Temperature (C)
+Safety Limiting Current (mA)
+0
+20
+40
+60
+80
+100
+120
+140
+160
+0
+50
+100
+150
+200
+250
+300
+350
+400
+450
+500
+550
+VDD = VIO = VISOIN = 3.6V
+VDD = VIO = VISOIN = 5.5V
+Figure 5-1. Thermal Derating Curve for Safety 
+Limiting Current for DFM-20 Package
+Figure 5-2. Thermal Derating Curve for Safety 
+Limiting Power for DFM-20 Package
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+21
+Product Folder Links: ISOW7721
+===== p22 =====
+5.24 Typical Characteristics
+Load Current (mA)
+Output Voltage (V)
+0
+20
+40
+60
+80
+100
+120
+140
+3.2
+3.22
+3.24
+3.26
+3.28
+3.3
+3.32
+3.34
+3.36
+3.38
+3.4
+VDD = 5V
+VDD = 3.3V
+VSEL = GND2
+TA = 25°C
+VISOOUT = 3.3V
+Figure 5-3. Isolated Supply Voltage (VISOOUT) vs 
+Load Current (IISOOUT) 
+Load Current (mA)
+Output Voltage (V)
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100 110 120
+4.9
+4.92
+4.94
+4.96
+4.98
+5
+5.02
+5.04
+5.06
+5.08
+5.1
+VSEL = VISOOUT
+TA = 25°C
+VISOOUT = 5V
+Figure 5-4. Isolated Supply Voltage (VISOOUT) vs 
+Load Current (IISOOUT) 
+Load Current (mA)
+Input Supply Current (mA)
+0
+20
+40
+60
+80
+100
+120
+140
+0
+30
+60
+90
+120
+150
+180
+210
+240
+270
+VDD = 5V, VISOOUT = 5V
+VDD = 3.3V, VISOOUT = 3.3V
+VDD = 5V, VISOOUT = 3.3V
+TA = 25°C
+Figure 5-5. Supply Current (IDD) vs Load Current 
+(IISOOUT)
+Load Current (mA)
+Efficiency (%)
+0
+20
+40
+60
+80
+100
+120
+140
+21
+24
+27
+30
+33
+36
+39
+42
+45
+48
+VDD = 5V, VISOOUT = 5V
+VDD = 3.3V, VISOOUT = 3.3V
+VDD = 5V, VISOOUT = 3.3V
+TA = 25°C
+Figure 5-6. Efficiency vs Load Current (IVISOOUT) 
+Output Load Current (mA)
+Power Dissipation (mW)
+0
+20
+40
+60
+80
+100
+120
+140
+0
+100
+200
+300
+400
+500
+600
+700
+800
+VDD = 5V, VISOOUT = 5V
+VDD = 3.3V, VISOOUT = 3.3V
+VDD = 5V, VISOOUT = 3.3V
+TA = 25°C
+Figure 5-7. Power Dissipation vs Load Current 
+(IISOOUT)
+Temperature (C)
+Output Power Supply Voltage, VISOOUT (V)
+-40
+-25
+-10
+5
+20
+35
+50
+65
+80
+95
+110
+125
+3.25
+3.26
+3.27
+3.28
+3.29
+3.3
+3.31
+3.32
+3.33
+3.34
+3.35
+VSEL = GND2
+VDD = 5V
+No VISOOUT Load
+Figure 5-8. 3.3V Isolated Supply Voltage (VISOOUT) 
+vs Free-Air Temperature
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+22
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p23 =====
+Temperature (C)
+Output Power Supply Voltage, VISOOUT (V)
+-40
+-25
+-10
+5
+20
+35
+50
+65
+80
+95
+110
+125
+4.95
+4.96
+4.97
+4.98
+4.99
+5
+5.01
+5.02
+5.03
+5.04
+5.05
+VSEL = VISOOUT
+VDD = 5V
+No VISOOUT Load
+Figure 5-9. 5V Isolated Supply Voltage (VISOOUT) vs 
+Free-Air Temperature
+Input Supply Voltage, VDD (mA)
+Short-Circuit Supply Current (mA)
+3
+3.25
+3.5
+3.75
+4
+4.25
+4.5
+4.75
+5
+5.25
+5.5
+160
+180
+200
+220
+240
+260
+280
+300
+320
+340
+VSEL = VISOOUT
+VISOOUT = GND2
+TA = 25°C = GND1
+Figure 5-10. Short-Circuit Supply Current (ICC) vs 
+Supply Voltage (VCC)
+Data Rate (Mbps)
+Supply Current (mA)
+0
+20
+40
+60
+80
+100
+120
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+IIO, VIO = 5V
+IISOIN, VISOIN = 5V
+IIO, VIO = 3.3V
+IISOIN, VISOIN = 3.3V
+CL = 0pF
+TA = 25°C
+Figure 5-11. ISOW7721 Channel Supply Currents 
+vs Data Rate For CL = 15pF
+Data Rate (Mbps)
+Supply Current (mA)
+0
+20
+40
+60
+80
+100
+120
+3.5
+4
+4.5
+5
+5.5
+6
+6.5
+7
+IIO, VIO = 5V
+IISOIN, VISOIN = 5V
+IIO, VIO = 3.3V
+IISOIN, VISOIN = 3.3V
+CL = 15pF
+TA = 25°C
+Figure 5-12. ISOW7721 Channel Supply Currents 
+vs Data Rate For CL = 0pF
+Temperature (C)
+Power Supply UVLO Threshold (V)
+-40
+-25
+-10
+5
+20
+35
+50
+65
+80
+95
+110
+125
+1.25
+1.5
+1.75
+2
+2.25
+2.5
+2.75
+3
+VIO UVLO+
+VIO UVLO-
+VISOIN UVLO+
+VISOIN UVLO-
+VDD UVLO+
+VDD UVLO-
+CL = 0pF
+TA = 25°C
+Figure 5-13. Power-Supply Undervoltage 
+Threshold vs Free Air Temperature
+Temperature (C)
+Propogation Delay Time (ns)
+-40
+-25
+-10
+5
+20
+35
+50
+65
+80
+95
+110
+125
+9
+10
+11
+12
+13
+14
+15
+16
+17
+tPHL, VIO = 5V, VISOIN = 5V
+tPLH, VIO = 5V, VISOIN = 5V
+tPHL, VIO = 5V, VISOIN = 3.3V
+tPLH, VIO = 5V, VISOIN = 3.3V
+tPHL, VIO = 3.3V, VISOIN = 3.3V
+tPLH, VIO = 3.3V, VISOIN = 3.3V
+Figure 5-14. Propagation Delay Time vs Free-Air 
+Temperature 
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+23
+Product Folder Links: ISOW7721
+===== p24 =====
+High-Level Output Current (mA)
+High-Level Output Voltage (V)
+-15
+-12
+-9
+-6
+-3
+0
+2.5
+3
+3.5
+4
+4.5
+5
+VSO = 3.3V
+VSO = 5V
+Figure 5-15. High-Level Output Voltage vs High-
+Level Output Current
+Low-Level Output Current (mA)
+Low-Level Output Voltage (V)
+0
+3
+6
+9
+12
+15
+0
+0.2
+0.4
+0.6
+0.8
+VSO = 3.3V
+VSO = 5V
+Figure 5-16. Low-Level Output Voltage vs Low-
+Level Output Current
+VDD = 5V
+VISOOUT = 3.3V
+TA = 25°C
+Figure 5-17. 10mA to 110mA Load Transient 
+Response
+VDD = 5V
+VISOOUT = 3.3V
+10µF Capacitor on 
+VISOOUT
+Figure 5-18. Soft Start at 10mA Load For VISOOUT = 
+3.3V
+VDD = 5V
+VISOOUT = 3.3V
+10µF Capacitor on 
+VISOOUT
+Figure 5-19. Soft Start at 50mA Load For VISOOUT = 
+3.3V
+VDD = 5V
+VISOOUT = 3.3V
+10µF Capacitor on 
+VISOOUT
+Figure 5-20. Soft Start at 110mA Load For VISOOUT = 
+3.3V
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+24
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p25 =====
+VDD = 5V
+VISOOUT = 5V
+10µF Capacitor on 
+VISOOUT
+Figure 5-21. Soft Start at 10mA Load For VISOOUT = 
+5V
+VDD = 5V
+VISOOUT = 5V
+10µF Capacitor on 
+VISOOUT
+Figure 5-22. Soft Start at 50mA Load For VISOOUT = 
+5V
+VDD = 5V
+VISOOUT = 5V
+10µF Capacitor on 
+VISOOUT
+Figure 5-23. Soft Start at 110mA Load For VISOOUT = 
+5V
+VDD = 3.3V
+VISOOUT = 3.3V
+10µF Capacitor on 
+VISOOUT
+Figure 5-24. VISOOUT Ripple Voltage at 3.3V with 
+10µF Capacitor and 60mA load
+VDD = 5V
+VISOOUT = 5V
+10µF Capacitor on 
+VISOOUT
+Figure 5-25. VISOOUT Ripple Voltage at 5V with 10µF 
+Capacitor and 110mA load
+VDD = 3.3V
+VISOOUT = 3.3V 100µF Capacitor on 
+VISOOUT
+Figure 5-26. VISOOUT Ripple Voltage at 3.3V with 
+100µF Capacitor and 60mA load
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+25
+Product Folder Links: ISOW7721
+===== p26 =====
+VDD = 5V
+VISOOUT = 5V 100µF Capacitor on 
+VISOOUT
+Figure 5-27. VISOOUT Ripple Voltage at 5V with 
+100µF Capacitor and 110mA load
+VISOOUT Capacitor (F)
+VISOOUT Voltage Ripple (V)
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+0
+10
+20
+30
+40
+50
+60
+70
+VDD = 5V, VISOOUT = 5V, 110mA load
+VDD = 5V, VISOOUT = 3.3V, 140mA load
+VDD = 3.3V, VISOOUT = 3.3V, 60mA load
+TA = 25°C
+Figure 5-28. VISOOUT Ripple Voltage vs Load 
+Capacitor
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+26
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p27 =====
+6 Parameter Measurement Information
+In the below images, VCCI and VCCO refers to the power supplies VIO and VISOIN, respectively.
+IN
+OUT
+CL
+See Note B
+VO
+VI
+VOL
+VOH
+VCCI
+0V
+tr
+Isolation Barrier
+50 
+Input 
+Generator 
+(See Note A)
+VI
+VO
+tf
+tPLH
+tPHL
+50%
+50%
+50%
+50%
+90%
+10%
+A.
+CL = 15pF and The input pulse is supplied by a generator having the following characteristics: PRR ≤ 50kHz, 50% duty cycle, tr ≤ 3ns, 
+tf ≤ 3ns, ZO = 50Ω. At the input, 50Ω resistor is required to terminate Input Generator signal. The 50Ω resistor is not needed in actual 
+application.
+B.
+B. CL = 15pF and includes instrumentation and fixture capacitance within ±20%.
+Figure 6-1. Switching Characteristics Test Circuit and Voltage Waveforms
+Input 
+Generator 
+(See Note A)
+Input 
+Generator 
+(See Note A)
+IN
+OUT
+Isolation Barrier
+IN
+OUT
+Isolation Barrier
+VO
+VO
+0V
+3V
+EN
+EN
+VCCO
+VI
+VI
+VO
+VI
+tPZL
+VCC / 2
+50%
+VCCI
+VCC / 2
+VOH
+0V
+VOL
+tPLZ
+0.5V
+VO
+VI
+tPZH
+VCC / 2
+50%
+VCC1
+VCC / 2
+VOH
+0V
+0V
+tPHZ
+0.5V
+Isolation Barrier
+IN
+OUT
+VO2
+0V
+CL
+See Note B
+CL
+See Note B
+CL
+See Note B
+50
+
+RL = 1k
+  ±1%
+RL = 1k ±1%
+50
+
+RL = 1k ±1%
+A.
+A. The input pulse is supplied by a generator having the following characteristics: PRR ≤ 50kHz, 50% duty cycle, tr ≤ 3ns, tf ≤ 3ns, ZO = 
+50Ω. At the input, 50Ω resistor is required to terminate Input Generator signal. The 50Ω resistor is not needed in actual application.
+B.
+B. CL = 15pF and includes instrumentation and fixture capacitance within ±20%.
+Figure 6-2. Enable/Disable Propagation Delay Time Test Circuit and Waveform
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+27
+Product Folder Links: ISOW7721
+===== p28 =====
+VCCI
+IN
+OUT
+VO
+CL
+See Note A
+IN = 0 V (Devices without suffix F)
+IN = VCC (Devices with suffix F)
+VO
+VI
+VOL
+VOH
+VCCI
+0V
+1.4V
+50%
+tDO
+default high
+default low
+Isolation Barrier
+See Note B
+Note
+A. CL = 15pF and includes instrumentation and fixture capacitance within ±20%.
+Note
+B. Power Supply Ramp Rate = 10mV/ns.
+Figure 6-3. Default Output Delay Time Test Circuit and Voltage Waveforms
+VIO
+IN
+GND2
+OUT
+VISOIN
+VDD
+GND1
+VCM
+–
++
+5V
+CL
+Connected to Visoout on PCB
+GND1
+VIO
+GND1
+5V
+10uF
+0.01uF
+10uF
+1uF
+0.01uF
+10uF
+1uF
+0.01uF
+1uF
+Note
+CL = 15pF and includes instrumentation and fixture capacitance within ±20%.
+Note
+Pass-fail criteria: Outputs must remain stable.
+Figure 6-4. Common-Mode Transient Immunity Test Circuit
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+28
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p29 =====
+7 Detailed Description
+7.1 Overview
+The ISOW7721 family of devices have a low-noise, low-emissions isolated DC-DC converter, and two high-
+speed isolated data channels. Section 7.2 shows the functional block diagram of the ISOW7721 device.
+7.1.1 Power Isolation
+The integrated isolated DC-DC converter uses advanced circuit and on-chip layout techniques to reduce 
+radiated emissions and achieve up to 46% typical efficiency. The integrated transformer uses thin film polymer 
+as the insulation barrier. Output voltage of power converter can be controlled to 3.3V or 5V using VSEL pin. The 
+DC-DC converter can be switched off using the EN pin to save power. The output voltage, VISOOUT, is monitored 
+and feedback information is conveyed to the primary side through a dedicated isolation channel. VISOOUT needs 
+to be connected to VISOIN to verify the feedback channel is properly powered to regulate the DC-DC converter. 
+This can be achieved by connecting the pins directly or through an LDO that remains powered up at all times. 
+A ferrite bead is recommended between VISOOUT and VISOIN to further reduce emissions. See the Section 8.2 
+section. The duty cycle of the primary switching stage is adjusted accordingly. The fast feedback control loop 
+of the power converter provides low overshoots and undershoots during load transients. Undervoltage lockout 
+(UVLO) with hysteresis is integrated on the VIO, VDD and VISOIN supplies which provides robust fails-safe system 
+performance under noisy conditions. An integrated soft-start mechanism provides controlled inrush current and 
+avoids any overshoot on the output during power up.
+7.1.2 Signal Isolation
+The integrated signal isolation channels employ an ON-OFF keying (OOK) modulation scheme to transmit the 
+digital data across a silicon-dioxide based isolation barrier. The transmitter sends a high frequency carrier 
+across the barrier to represent one state and sends no signal to represent the other state. The receiver 
+demodulates the signal after signal conditioning and produces the output through a buffer stage. The signal-
+isolation channels incorporate advanced circuit techniques to maximize the CMTI performance and minimize the 
+radiated emissions from the high frequency carrier and IO buffer switching. Figure 7-1 shows a functional block 
+diagram of a typical signal isolation channel. To keep any noise coupling from the power converter away from the 
+signal path, power supplies on side 1 for the power converter (VDD) and the signal path(VIO) are kept separate. 
+Similarly on side 2, the power converter output (VISOOUT) needs to be connected to VISOIN externally on PCB. 
+Emissions can be further improved by placing a ferrite bead between VISOOUT and VISOIN as well as between the 
+GND2 pins. For more details, refer to the Layout Guidelines section.
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+29
+Product Folder Links: ISOW7721
+===== p30 =====
+7.2 Functional Block Diagram
+Transformer
+Rectifier
+Transformer
+Driver
+Power 
+Controller
+Thermal 
+Shutdown,
+UVLO, Soft-start
+FB Channel (Rx)
+Data Channels 
+(2)
+FB Channel (Tx)
+Data Channels 
+(2)
+VIO
+FB Controller
+I/O Channels
+Isolation Barrier
+I/O Channels
+UVLO, Soft-start
+Vref
+VISOOUT
+VDD
+VISOIN
+VISOOUT  and 
+VISOIN needs to 
+be directly 
+connected or 
+through an 
+LDO on board 
+that is always 
+powered.
+LF
+CC
+Figure 7-1. Block Diagram
+TX IN
+Oscillator
+OOK 
+Modulation
+Transmitter
+Emissions 
+Reduction 
+Techniques
+TX Signal 
+Conditioning
+Envelope 
+Detection
+RX Signal 
+Conditioning
+Receiver
+RX OUT
+SiO2 based 
+Capacitive 
+Isolation 
+Barrier
+Figure 7-2. Conceptual Block Diagram of a Capacitive Data Channel
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+30
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p31 =====
+Figure 7-3 shows a conceptual detail of how the OOK scheme works.
+TX IN
+RX OUT
+Carrier signal through 
+isolation barrier
+Figure 7-3. On-Off Keying (OOK) Based Modulation Scheme
+7.3 Feature Description
+Device Features shows an overview of the device features.
+Table 7-1. Device Features
+PART NUMBER(1)
+CHANNEL DIRECTION
+MAXIMUM DATA RATE
+DEFAULT OUTPUT 
+STATE
+RATED ISOLATION(2)
+ISOW7721
+1 forward, 1 reverse
+100Mbps
+High
+5kVRMS / 7071VPK
+ISOW7721 with F suffix
+Low
+(1)
+The F suffix is part of the orderable part number. See the Section 11 section for the full orderable part number.
+(2)
+For detailed isolation ratings, see the Section 5.7 table.
+7.3.1 Electromagnetic Compatibility (EMC) Considerations
+The ISOW7721 uses emissions reduction schemes for the internal oscillator and advanced internal layout 
+scheme to minimize radiated emissions at the system level.
+Many applications in harsh industrial environment are sensitive to disturbances such as electrostatic discharge 
+(ESD), electrical fast transient (EFT), surge and electromagnetic emissions. These electromagnetic disturbances 
+are regulated by international standards such as IEC 61000-4-x and CISPR 32. Although system-level 
+performance and reliability depends, to a large extent, on the application board design and layout, the 
+ISOW7721 incorporates many chip-level design improvements for overall system robustness. Some of these 
+improvements include:
+•
+Robust ESD protection cells for input and output signal pins and inter-chip bond pads.
+•
+Low-resistance connectivity of ESD cells to supply and ground pins.
+•
+Enhanced performance of high voltage isolation capacitor for better tolerance of ESD, EFT and surge events.
+•
+Bigger on-chip decoupling capacitors to bypass undesirable high energy signals through a low impedance 
+path.
+•
+PMOS and NMOS devices isolated from each other by using guard rings to avoid triggering of parasitic 
+SCRs.
+•
+Reduced common mode currents across the isolation barrier by providing purely differential internal 
+operation.
+•
+Power path and signal path separated to minimize internal high frequency coupling and an external filtering 
+knob using ferrite beads available to further reduce emissions
+•
+Reduced power converter switching frequency to 25MHz to reduce strength of high frequency components in 
+emissions spectrum
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+31
+Product Folder Links: ISOW7721
+===== p32 =====
+7.3.2 Power-Up and Power-Down Behavior
+The ISOW7721 has built-in UVLO on the VIO, VDD, and VISOIN supplies with positive-going and negative-going 
+thresholds and hysteresis. Both the power converter supply (VDD) and logic supply (VIO) need to be present for 
+the device to work. If either of them is below UVLO, both the signal path and the power converter are disabled.
+When the VDD voltage crosses the positive-going UVLO threshold during power-up, the DC-DC converter 
+initializes and the power converter duty cycle is increased in a controlled manner. This soft-start scheme limits 
+primary peak currents drawn from the VDD supply and charges the VISOOUT output in a controlled manner, 
+avoiding overshoots. Outputs of the isolated data channels are in an indeterminate state until the VIO and VDD 
+voltage crosses the positive-going UVLO threshold. When the UVLO positive-going threshold is crossed on the 
+secondary side VISOOUT pin, the feedback data channel starts providing feedback to the primary controller. The 
+regulation loop takes over and the isolated data channels go to the normal state defined by the respective input 
+channels or the default states. Design must consider a sufficient time margin (typically 10ms with 10µF load 
+capacitance) to allow this power up sequence before valid data channels are accounted for system functionality.
+When either VIO or VDD power is lost, the primary side DC-DC controller turns off when the UVLO lower 
+threshold is reached. The VISOOUT capacitor then discharges depending on the external load. The isolated data 
+outputs on the VISOIN side are returned to the default state for the brief time that the VISOIN voltage takes to 
+discharge to zero.
+7.3.3 Protection Features
+The ISOW7721 has multiple protection features to create a robust system level design.
+•
+An over-voltage clamp feature is present on VISOOUT which clamps the voltage at 6V, when VSEL = VISOOUT, 
+or 4V, when VSEL = GND2, if there is an increase in voltage seen on VISOOUT. The VISOOUT is recommended 
+to be lower than the over-clamp voltage for device reliability.
+•
+Over-voltage lock out on VDD occurs when a voltage higher than 7V is seen. The device goes into a low 
+power state and the EN pin goes low.
+•
+The device is protected against output overload and short circuit. Output voltage starts dropping when the 
+power converter is not able to deliver the current demanded during overload conditions. For a VISOOUT 
+short-circuit to ground, the duty cycle of the converter is limited to help protect against any damage.
+•
+Thermal protection is also integrated to help prevent the device from getting damaged during overload 
+and short-circuit conditions on the isolated output. Under these conditions, the device temperature starts to 
+increase. When the temperature goes above 165°C, thermal shutdown activates and the primary controller 
+turns off which removes the energy supplied to the VISOOUT load, which causes the device to cool off. When 
+the junction temperature goes below 150°C, the device starts to function normally. If an overload or output 
+short-circuit condition prevails, this protection cycle is repeated. Take care in the design to prevent the device 
+junction temperatures from reaching such high values.
+7.3.4 Multi-Device Chaining for Increased Power Output
+The ISOW7721 supports daisy chaining multiple ISOW7721 devices to achieve > 110mA load as shown in 
+Figure 7-4. The below equation provides an estimate for the required number of ISOW7721 devices to meet a 
+target load current.
+Number of device = ceil⌊Target load current −Maxiumum available load current
+0.8 Maxiumum available load current
++ 1⌋
+(1)
+Example:
+Design a multi-device chaining using ISOW7721 to drive a 680mA load for VDD = 5V and VSEL = 5V.
+The Maximum available load current for VDD = 5V, and VSEL = 5V is 100mA from page 1.
+Number of device = ceil⌊680 −110
+0.8 ( 110)
++ 1⌋= 8
+(2)
+From the above calculation, we need 8 ISOW7721 to drive a 680mA load.
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+32
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p33 =====
+Follow the procedures below to configure multi-device chaining.
+1.
+Set LF to GND1 to make a device as the leader of the daisy chain (only one leader is allowed in a daisy 
+chain). The CC pin of the leader is configured as an output
+2.
+Set LF to VDD to make the other device as a follower (can use more than one follower to meet your system 
+current requirement). The CC pin of the follower is configured as an input.
+3.
+A voltage change on the LF pin requires a power cycling to put the device into the desired role. Please 
+verify that all devices are powered during multi-device chaining operation to prevent the VISOOUT pin of an 
+unpowered device from exposing to an overvoltage condition. An unpowered device can cause the VSEL to 
+set to GND and thus the maximum rating for VISOOUT is 4V. Device damage is possible if this VISOOUT 
+pin is driven by another 5V VISOOUT pin for an extensive long time.
+4.
+Connect the CC pin of the leader to the CC pin of the follower (can use more than one follower) and this 
+allows the leader to synchronize with the follower.
+5.
+Connect all the VISOOUT pins and VISOIN pins together for the leader and the followers.
+6.
+Connect all the GISOUT pins together for the leader and the followers.
+7.
+Connect all the VDD pins together for the leader and the followers.
+8.
+All the VSEL pins must be set to the same logic state.
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+33
+Product Folder Links: ISOW7721
+===== p34 =====
+EN
+VIO
+INA
+OUTB
+EN_IO1
+GNDIO
+LF
+CC
+VDD
+GND1
+VISOIN
+OUTA
+INB
+EN_IO2
+NC
+GISOIN
+NC
+VSEL
+VISOOUT
+GND2
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+19
+18
+17
+16
+15
+14
+13
+12
+11
+I S O L A T I O N
+EN
+VIO
+INA
+OUTB
+EN_IO1
+GNDIO
+LF
+CC
+VDD
+GND1
+VISOIN
+OUTA
+INB
+EN_IO2
+NC
+GISOIN
+NC
+VSEL
+VISOOUT
+GND2
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+19
+18
+17
+16
+15
+14
+13
+12
+11
+I S O L A T I O N
+Leader
+Follower
+FB
+FB
+FB
+FB
+Figure 7-4. Multi-Device Chaining
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+34
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p35 =====
+7.4 Device Functional Modes
+Table 7-2 lists the supply configurations for these devices.
+Table 7-2. Supply Configuration Function Table
+VDD 
+VIO
+VSEL
+VISOOUT (2) 
+< VDD(UVLO+)
+>VIO(UVLO+)
+X
+OFF
+>VDD(UVLO+)
+<VIO(UVLO+)
+X
+OFF
+5V
+1.71V to 5.5V
+High (shorted to VISOOUT)
+5V
+5V or 3.3V
+1.71V to 5.5V
+Low (shorted to GND2)
+(1)
+3.3V
+(1)
+The VSEL pin has a weak pulldown internally. Therefore for VISOOUT = 3.3V, the VSEL pin must be strongly connected to the GND2 pin 
+in noisy system scenarios.
+(2)
+VISOOUT shorted to VISOIN on PCB and both GND2 and GISOIN pins are shorted to each other and EN=High
+Table 7-3 lists the channel isolators functional modes for these devices.
+Table 7-3. Channel Isolator Function Table
+CHANNEL INPUT 
+SUPPLY (VCCI) 
+(1) 
+CHANNEL 
+OUTPUT 
+SUPPLY (VCCO) (1) 
+INPUT (INx)
+IO ENABLE 
+(EN_IOx)
+OUTPUT
+(OUTx)
+COMMENTS
+PU
+PU
+H
+H or
+Open
+H
+Normal Operation: A channel output 
+assumes the logic state of the input.
+L
+H or Open
+L
+Open
+H or Open
+Default
+Default mode(2): When INx is open, the 
+corresponding channel output goes to the 
+default logic state.
+X
+L
+Z and Default
+A low value of output enable causes 
+the outputs of the same side to be high 
+impedance and the output of opposite 
+side to be fail-safe default state.
+PD
+PU
+X
+H or Open
+Default
+Default mode(2): When VCCI is 
+unpowered, a channel output assumes 
+the logic state based on the selected 
+default option. When VCCI transitions 
+from unpowered to powered-up, a 
+channel output assumes the logic state 
+of the input. When VCCI transitions 
+from powered-up to unpowered, channel 
+output assumes the selected default 
+state.
+(1)
+VCCI = Input-side VIO or VISOIN; VCCO = Output-side VIO or VISOIN; PU = Powered up (VIO > 1.7V, VISOIN > 1.7V); PD = Powered down 
+(VIO < 1V, VISOIN < 1V); X = Irrelevant; H = High level; L = Low level.
+(2)
+In the default condition, the output is high for the ISOW7721 and low with the F suffix.
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+35
+Product Folder Links: ISOW7721
+===== p36 =====
+7.4.1 Device I/O Schematics
+LF
+CC
+INx (Devices without F suffix)
+985Ω  
+1.5MΩ
+VCCI
+VCCI
+VCCI
+VCCI
+INx
+INx (Devices without F suffix)
+985Ω  
+1.5MΩ
+VCCI
+VCCI
+VCCI
+INx
+OUTx
+VSEL
+VCCO
+~20Ω  
+OUTx
+1970Ω  
+2MΩ
+VISOOUT
+VISOOUT
+VISOOUT
+SEL
+EN_IOx
+EN
+985Ω  
+550kΩ
+VCCI
+VCCI
+VCCI
+INx
+VCCI
+20kΩ  
+985Ω  
+550kΩ
+VIO
+VIO
+VIO
+INx
+VIO
+20kΩ  
+1kΩ  
+LF
+CC
+VDD
+1kΩ  
+LF
+VDD
+Figure 7-5. Device I/O Schematics
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+36
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p37 =====
+8 Application and Implementation
+Note
+Information in the following applications sections is not part of the TI component specification, and 
+TI does not warrant its accuracy or completeness. TI’s customers are responsible for determining 
+suitability of components for their purposes. Customers should validate and test their design 
+implementation to confirm system functionality.
+8.1 Application Information
+This device is a high-performance, two channel digital isolator with integrated DC-DC converter. Typically digital 
+isolators require two power supplies isolated from each other to power up both sides of device. Due to the 
+integrated DC-DC converter in the device, the isolated supply is generated inside the device that can be used 
+to power isolated side of the device and peripherals on isolated side, thus saving board space. The device 
+uses single-ended CMOS-logic switching technology. When designing with digital isolators, keep in mind that 
+because of the single-ended design structure, digital isolators do not conform to any specific interface standard 
+and are only intended for isolating single-ended CMOS or TTL digital signal lines. The isolator is typically placed 
+between the data controller (Microcontroller or UART), and a data converter or a line transceiver, regardless of 
+the interface type or standard.
+The device is designed for applications that have limited board space and desire more integration. The device 
+is also designed for very high voltage applications, where power transformers meeting the required isolation 
+specifications are bulky and expensive.
+8.2 Typical Application
+For step-by-step design procedure, circuit schematics, bill of materials, printed circuit board (PCB) files, 
+simulation results, and test results, refer to TI Design TIDA-01333, Eight-Channel, Isolated, High-Voltage 
+Analog Input Module With ISOW7841 Reference Design.
+Figure 8-1 shows the typical schematic for SPI isolation.
+MCU
+ISOW7721
+VIO
+VSEL
+GISOIN
+INA
+OUTB
+GNDIO
+OUTA
+INB
+VISOIN
+ADC
+RX
+TX
+RX
+TX
+AVDD
+DVDD
+REF
+AGND
+DGND
+DVCC
+DVSS
+3.3VIN
+3.3VOUT
+Optional LDO
+Reference
+VISOOUT
+GND2
+VDD
+GND1
+HV+ to 
+Chassis
+HV- to Chassis
+IN OUT
+GND
+330 at 100MHz
+(BLM15EX331SN1D)
+330
+  at 100MHz
+(BLM15EX331SN1D)
+10μF
+1μF
+10nF
+10μF
+1μF
+10nF
+10nF
+1μF
+10μF
+10nF
+1μF
+10μF
+Figure 8-1. Isolated Power and UART for ADC Sensing Application with ISOW7721 
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+37
+Product Folder Links: ISOW7721
+===== p38 =====
+8.2.1 Design Requirements
+To design with this device, use the parameters listed in Table 8-1.
+Table 8-1. Design Parameters
+PARAMETER
+VALUE
+VDD input voltage
+3V to 5.5V
+VIO input voltage
+1.71V to 5.5V
+VISOIN input voltage
+1.71V to 5.5V
+VDD decoupling capacitors
+10µF + 1µF + 0.01µF + optional additional capacitance
+VIO decoupling capacitors
+0.1µF + optional additional capacitance
+VISOIN decoupling capacitors
+0.1µF + optional additional capacitance
+VISOOUT decoupling capacitors
+10µF + 1µF + 0.01µF + optional additional capacitance
+VISOOUT to VISOIN series inductor
+BLM15ELX9331SN1D
+GND2 to GISOIN series inductor
+BLM15ELX9331SN1D
+VIO series inductor
+BLM15ELX9331SN1D
+VDD series inductor
+BLM15ELX9331SN1D
+Because of very-high current flowing through the ISOW7721VDD and VISOOUT supplies, higher decoupling 
+capacitors typically provide better noise and ripple performance. Although a 10µF capacitor is adequate, higher 
+decoupling capacitors (such as 47µF) on both the VDD and VISOOUT pins to the respective grounds are strongly 
+recommended to achieve the best performance.
+8.2.2 Detailed Design Procedure
+The devices requires specific placement of external bypass capacitors and ferrite beads to operate at high 
+performance. These low-ESR ceramic bypass capacitors must be placed as close to the chip pads as possible.
+1
+2
+3
+4
+5
+7
+8
+20
+19
+18
+17
+16
+14
+13
+OUTB
+INB
+VISOIN
+GND1
+VSEL
+INA
+OUTA
+10μF
+10nF
+NC
+EN
+15
+GISOIN
+6
+9
+10
+GNDIO
+LF
+12
+11
+VISOOUT
+GND2
+330Ω at 100MHz
+(BLM15EX331SN1D)
+330Ω at 100MHz
+(BLM15EX331SN1D)
+VISOIN
+1μF
+10μF
+10nF
+1μF
+VDD
+VISOOUT
+CC
+330Ω at 100MHz
+(BLM15EX331SN1D)
+330Ω at 100MHz
+(BLM15EX331SN1D)
+330Ω at 100MHz
+(BLM15EX331SN1D)
+VIO
+VIO
+EN_IO1
+EN_IO2
+VISOIN
+NC
+10μF
+1μF
+10nF
+10nF
+1μF
+10μF
+Figure 8-2. Typical ISOW7721Circuit Hook-Up
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+38
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p39 =====
+8.2.3 Application Curve
+VDD = 5V
+VISOOUT = 5V
+IISOOUT = 100mA
+Figure 8-3. ISOW77xx Radiated Emissions Versus CISPR32B line (Blue)
+8.2.3.1 Insulation Lifetime 
+Insulation lifetime projection data is collected by using industry-standard Time Dependent Dielectric Breakdown 
+(TDDB) test method. In this test, all pins on each side of the barrier are tied together creating a two-terminal 
+device and high voltage applied between the two sides; See Figure 8-4 for TDDB test setup. The insulation 
+breakdown data is collected at various high voltages switching at 60Hz over temperature. For reinforced 
+insulation, VDE standard requires the use of TDDB projection line with failure rate of less than 1 part per million 
+(ppm). Even though the expected minimum insulation lifetime is 20 years at the specified working isolation 
+voltage, VDE reinforced certification requires additional safety margin of 20% for working voltage and 50% for 
+lifetime which translates into minimum required insulation lifetime of 30 years at a working voltage that is 20% 
+higher than the specified value.  
+Figure 8-5 shows the intrinsic capability of the isolation barrier to withstand high voltage stress over the lifetime 
+of the barrier. Based on the TDDB data, the intrinsic capability of the insulation is 1000VRMS with a lifetime of 
+>100 years.
+DUT
+Time Counter > 
+1mA
+A
+VS
+Vcc 1
+Vcc 2
+GND 1
+GND 2
+Oven at 150°C
+Figure 8-4. Test Setup for Insulation Lifetime Measurement
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+39
+Product Folder Links: ISOW7721
+===== p40 =====
+Figure 8-5. Insulation Lifetime Projection Data
+8.3 Power Supply Recommendations
+To help make sure that operation is reliable at data rates and supply voltages, adequate decoupling capacitors 
+must be located as close to supply pins as possible. VISOOUT needs to be connected to VISOIN to verify that the 
+feedback channel is properly powered to regulate the DC-DC converter. If VISOOUT and VISOIN are not connected, 
+the DC-DC converter runs open loop and the VISOOUT voltage drifts until the over-voltage clamp clamps at 6V. 
+There are two ways to connect VISOOUTand VISOIN:
+1.
+Connect VISOOUT and VISOIN directly with a ferrite bead. A ferrite bead is recommended between VISOOUTand 
+VISOIN to further reduce emissions.
+2.
+Connect VISOOUT and VISOIN with a ferrite bead through an LDO that remains powered up at all times. If the 
+LDO has an EN pin then keep the EN high at all times.
+The input supply (VIO and VDD) must have an appropriate current rating to support output load and switching at 
+the maximum data rate required by the end application. For more information, refer to the Section 8.2 section.
+For an output load current of 110mA, have >600mA of input current limit and for lower output load currents, the 
+input current limit can be proportionally lower.
+8.4 Layout
+8.4.1 Layout Guidelines
+A low cost two layer PCB must be sufficient to achieve good EMC performance:
+•
+Routing the high-speed traces on the top layer avoids the use of vias (and the introduction of the 
+inductances) and allows for clean interconnects between the isolator and the transmitter and receiver circuits 
+of the data link.
+•
+Placing a solid ground plane next to the high-speed signal layer establishes controlled impedance for 
+transmission line interconnects and provides an excellent low-inductance path for the return current flow.
+•
+Placing the power plane next to the ground plane creates additional high-frequency bypass capacitance of 
+approximately 100pF/in2.
+•
+Routing the slower speed control signals on the bottom layer allows for greater flexibility as these signal links 
+typically have margin to tolerate discontinuities such as vias.
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+40
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p41 =====
+If an additional supply voltage plane or signal layer is needed, add a second power or ground plane system 
+to the stack to keep the planes symmetrical. This makes the stack mechanically stable and prevents warping. 
+Also the power and ground plane of each power system can be placed closer together, thus increasing the 
+high-frequency bypass capacitance significantly.
+Because the device has no thermal pad to dissipate heat, the device dissipates heat through the respective GND 
+pins. Verify that enough copper is present on both GND pins to prevent the internal junction temperature of the 
+device from rising to unacceptable levels.
+Figure 8-6 shows the recommended placement and routing of device bypass capacitors. Below guidelines must 
+be followed to meet application EMC requirements:
+•
+High frequency bypass capacitors 10nF must be placed close to VDD and VISOOUT pins, less than 1mm 
+distance away from device pins. This is very essential for optimised radiated emissions performance. Verify 
+that these capacitors are 0402 size so that the capacitors offer the least inductance (ESL).
+•
+Bulk capacitors of at least 10μF must be placed on power converter input (VDD) and output (VISOOUT) supply 
+pins.
+•
+Traces on VDD and GND1 must be symmetric until bypass capacitors. Similarly traces on VISOOUT and GND2 
+must be symmetric.
+•
+Place two 0402 size Ferrite beads (Part number: BLM15EX331SN1) on VISOOUT and GND2 path so that 
+any high frequency noise from the power converter output sees a high impedance before it goes to other 
+components on PCB.
+•
+Do not have any metal traces or ground pour within 4mm of power converter output terminals VISOOUT pin12 
+and GND2 pin11. VSEL pin is also in VISOOUT domain and must be shorted to either pin 11 or pin 12 for 
+output voltage selection.
+•
+Following the layout guidelines of EVM as much as possible is highly recommended for a low radiated 
+emissions design.
+8.4.1.1 PCB Material
+For digital circuit boards operating at less than 150Mbps, (or rise and fall times greater than 1ns), and trace 
+lengths of up to 10 inches, use standard FR-4 UL94V-0 printed circuit board. This PCB is preferred over cheaper 
+alternatives because of lower dielectric losses at high frequencies, less moisture absorption, greater strength 
+and stiffness, and the self-extinguishing flammability-characteristics.
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+41
+Product Folder Links: ISOW7721
+===== p42 =====
+8.4.2 Layout Example
+INB
+OUTB
+OUTA
+Ground plane on side 1
+GNDIO
+VDD
+INA
+Input Supply 1  
+EN_IO1
+GND2
+GND1
+I S O L A T I O N
+16
+15
+14
+12
+11
+1
+2
+3
+4
+5
+6
+7
+8
+13
+NC
+VSEL
+LF
+10
+9
+17
+18
+19
+20
+C
+Ground plane on 
+side 1
+C
+Ground 
+plane on 
+side 2
+C
+C
+10nF
+1μF
+10nF
+1μF
+C
+10μF
+C
+10μF
+FB
+1
+FB
+2
+NC
+VISOOUT
+GISOIN
+EN/FLT
+CC
+Ground plane on 
+side 2
+C
+C
+10μF
+1μF
+C
+10nF
+VISOIN
+<1m
+m
+2-4mm
+Keep-out zone for any metal
+<1m
+m
+2-4mm
+Ground plane 
+on side 1
+Input Supply 2
+FB
+3
+FB
+4
+<2mm
+<2mm
+C
+C
+C
+10nF
+1μF
+10μF
+VIO
+FB 
+5
+EN_IO2
+Figure 8-6. Layout Example
+9 Revision History
+NOTE: Page numbers for previous revisions may differ from page numbers in the current version.
+Changes from Revision * (September 2021) to Revision A (August 2026)
+Page
+•
+Updated the functional safety certification information in the Features section..................................................1
+•
+Updated device status to Production Data......................................................................................................... 2
+•
+Removed duplicate test conditions above Power Ratings table.........................................................................8
+•
+Updated Insulation Specifications table per new standard DIN EN IEC 60747-17 (VDE 0884-17)................... 9
+•
+Updated Safety-Related Certifications table by adding certificate numbers and correcting standard names.. 10
+•
+Updated the Insulation Lifetime section and the Insulation Lifetime Projection Data graph ............................39
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+42
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p43 =====
+10 Device and Documentation Support
+10.1 Device Support
+10.1.1 Development Support
+For development support, refer to:
+•
+8-ch Isolated High Voltage Analog Input Module with ISOW7841 Reference Design
+•
+Isolated RS-485 With Integrated Signal and Power Reference Design
+•
+Isolated RS-232 With Integrated Signal and Power Reference Design
+10.2 Documentation Support
+10.2.1 Related Documentation
+For related documentation see the following:
+•
+Texas Instruments, Digital Isolator Design Guide
+•
+Texas Instruments, Isolation Glossary
+10.3 Receiving Notification of Documentation Updates
+To receive notification of documentation updates, navigate to the device product folder on ti.com. In the upper 
+right corner, click on Alert me to register and receive a weekly digest of any product information that has 
+changed. For change details, review the revision history included in any revised document.
+10.4 Support Resources
+TI E2E™ support forums are an engineer's go-to source for fast, verified answers and design help — straight 
+from the experts. Search existing answers or ask your own question to get the quick design help you need.
+Linked content is provided "AS IS" by the respective contributors. They do not constitute TI specifications and do 
+not necessarily reflect TI's views; see TI's Terms of Use.
+10.5 Trademarks
+TI E2E™ is a trademark of Texas Instruments.
+All trademarks are the property of their respective owners.
+10.6 Electrostatic Discharge Caution
+This integrated circuit can be damaged by ESD. Texas Instruments recommends that all integrated circuits be handled 
+with appropriate precautions. Failure to observe proper handling and installation procedures can cause damage.
+ESD damage can range from subtle performance degradation to complete device failure. Precision integrated circuits may 
+be more susceptible to damage because very small parametric changes could cause the device not to meet its published 
+specifications.
+10.7 Glossary
+TI Glossary 
+This glossary lists and explains terms, acronyms, and definitions.
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+43
+Product Folder Links: ISOW7721
+===== p44 =====
+11 Mechanical, Packaging, and Orderable Information
+The following pages include mechanical, packaging, and orderable information. This information is the most 
+current data available for the designated devices. This data is subject to change without notice and revision of 
+this document. For browser-based versions of this datasheet, refer to the left-hand navigation.
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+44
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p45 =====
+www.ti.com
+PACKAGE OUTLINE
+C
+18X 1.27
+2X
+11.43
+20X 0.51
+0.31
+10.63
+9.97 TYP
+SEATING
+PLANE
+0.25
+GAGE PLANE
+(3.18)
+B
+7.6
+7.4
+NOTE 4
+A
+12.93
+12.73
+NOTE 3
+0.95
+0.65
+- 8
+0
+0.33
+0.1
+SOIC - 3.55 mm max height
+DFM0020A-C01
+SMALL OUTLINE PACKAGE
+1
+10
+11
+20
+0.15
+C A B
+PIN 1 INDEX AREA
+SEE DETAIL A
+0.1 C
+NOTES:
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+per ASME Y14.5M.
+2. This drawing is subject to change without notice.
+3. This dimension does not include mold ﬂash, protrusions, or gate burrs. Mold ﬂash, protrusions, or gate burrs shall not
+exceed 0.15 mm per side.
+4. This dimension does not include interlead ﬂash. Interlead ﬂash shall not exceed 0.25 mm per side.
+A 10
+DETAIL A
+TYPICAL
+SCALE 1.250
+4226217/A 08/2020
+0.30
+0.10
+3.55 MAX.
+5. Ref. JEDEC registration MS-013
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+45
+Product Folder Links: ISOW7721
+===== p46 =====
+www.ti.com
+EXAMPLE BOARD LAYOUT
+0.05 MAX
+ALL AROUND
+0.05 MIN
+ALL AROUND
+20X (1.65)
+20X (0.6)
+20X (1.27)
+(9.75)
+(R0.05) TYP
+SOIC - 3.55 mm max height
+DFM0020A-C01
+SMALL OUTLINE PACKAGE
+NOTES: (continued)
+5. Publication IPC-7351 may have alternate designs.
+6. Solder mask tolerances between and around signal pads can vary based on board fabrication site.
+LAND PATTERN EXAMPLE
+EXPOSED METAL SHOWN
+SCALE: 8X
+SYMM
+SYMM
+1
+10
+11
+20
+15.000
+METAL
+SOLDER MASK
+OPENING
+METAL UNDER
+SOLDER MASK
+SOLDER MASK
+OPENING
+EXPOSED METAL
+EXPOSED METAL
+SOLDER MASK DETAILS
+NON-SOLDER MASK
+DEFINED
+(PREFERRED)
+SOLDER MASK
+DEFINED
+4226217/A 08/2020
+8.1 mm CLRARANCE/CREEPAGE
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+www.ti.com
+46
+Submit Document Feedback
+Copyright © 2026 Texas Instruments Incorporated
+Product Folder Links: ISOW7721
+===== p47 =====
+www.ti.com
+EXAMPLE STENCIL DESIGN
+20X (1.65)
+20X (0.6)
+20X (1.27)
+(9.75)
+(R0.05) TYP
+SOIC - 3.55 mm max height
+DFM0020A-C01
+SMALL OUTLINE PACKAGE
+NOTES: (continued)
+7. Laser cutting apertures with trapezoidal walls and rounded corners may oﬀer better paste release. IPC-7525 may have alternate
+design recommendations.
+8. Board assembly site may have diﬀerent recommendations for stencil design.
+SOLDER PASTE EXAMPLE
+BASED ON 0.125 mm THICK STENCIL
+SCALE: 8X
+SYMM
+SYMM
+1
+10
+11
+20
+4226217/A 08/2020
+8.1 mm CLEARANCE/CREEPAGE
+www.ti.com
+ISOW7721
+SLLSFP4A – JULY 2022 – REVISED AUGUST 2026
+Copyright © 2026 Texas Instruments Incorporated
+Submit Document Feedback
+47
+Product Folder Links: ISOW7721
+===== p48 =====
+PACKAGE OPTION ADDENDUM
+www.ti.com
+28-Jul-2026
+PACKAGING INFORMATION
+Orderable part number
+Status
+(1)
+Material type
+(2)
+Package | Pins
+Package qty | Carrier
+RoHS
+(3)
+Lead finish/
+Ball material
+(4)
+MSL rating/
+Peak reflow
+(5)
+Op temp (°C)
+Part marking
+(6)
+ISOW7721DFMR
+Active
+Production
+SOIC (DFM) | 20
+850 | LARGE T&R
+Yes
+NIPDAU
+Level-3-260C-168 HR
+-40 to 125
+ISOW7721
+ISOW7721DFMR.A
+Active
+Production
+SOIC (DFM) | 20
+850 | LARGE T&R
+Yes
+NIPDAU
+Level-3-260C-168 HR
+-40 to 125
+ISOW7721
+ISOW7721FDFMR
+Active
+Production
+SOIC (DFM) | 20
+850 | LARGE T&R
+Yes
+NIPDAU
+Level-3-260C-168 HR
+-40 to 125
+ISOW7721F
+ISOW7721FDFMR.A
+Active
+Production
+SOIC (DFM) | 20
+850 | LARGE T&R
+Yes
+NIPDAU
+Level-3-260C-168 HR
+-40 to 125
+ISOW7721F
+ 
+(1) Status:  For more details on status, see our product life cycle.
+ 
+(2) Material type:  When designated, preproduction parts are prototypes/experimental devices, and are not yet approved or released for full production. Testing and final process, including without limitation quality assurance,
+reliability performance testing, and/or process qualification, may not yet be complete, and this item is subject to further changes or possible discontinuation. If available for ordering, purchases will be subject to an additional
+waiver at checkout, and are intended for early internal evaluation purposes only. These items are sold without warranties of any kind.
+ 
+(3) RoHS values:  Yes, No, RoHS Exempt. See the TI RoHS Statement for additional information and value definition.
+ 
+(4) Lead finish/Ball material:  Parts may have multiple material finish options. Finish options are separated by a vertical ruled line. Lead finish/Ball material values may wrap to two lines if the finish value exceeds the maximum
+column width.
+ 
+(5) MSL rating/Peak reflow:  The moisture sensitivity level ratings and peak solder (reflow) temperatures. In the event that a part has multiple moisture sensitivity ratings, only the lowest level per JEDEC standards is shown.
+Refer to the shipping label for the actual reflow temperature that will be used to mount the part to the printed circuit board.
+ 
+(6) Part marking:  There may be an additional marking, which relates to the logo, the lot trace code information, or the environmental category of the part.
+ 
+Multiple part markings will be inside parentheses. Only one part marking contained in parentheses and separated by a "~" will appear on a part. If a line is indented then it is a continuation of the previous line and the two
+combined represent the entire part marking for that device.
+ 
+Important Information and Disclaimer:The information provided on this page represents TI's knowledge and belief as of the date that it is provided. TI bases its knowledge and belief on information provided by third parties, and
+makes no representation or warranty as to the accuracy of such information. Efforts are underway to better integrate information from third parties. TI has taken and continues to take reasonable steps to provide representative
+and accurate information but may not have conducted destructive testing or chemical analysis on incoming materials and chemicals. TI and TI suppliers consider certain information to be proprietary, and thus CAS numbers
+and other limited information may not be available for release.
+ 
+In no event shall TI's liability arising out of such information exceed the total purchase price of the TI part(s) at issue in this document sold by TI to Customer on an annual basis.
+ 
+Addendum-Page 1
+===== p49 =====
+PACKAGE MATERIALS INFORMATION
+ 
+ 
+www.ti.com
+28-Jul-2026
+TAPE AND REEL INFORMATION
+Reel Width (W1)
+REEL DIMENSIONS
+A0
+B0
+K0
+W
+Dimension designed to accommodate the component length
+Dimension designed to accommodate the component thickness
+Overall width of the carrier tape
+Pitch between successive cavity centers
+Dimension designed to accommodate the component width
+TAPE DIMENSIONS
+K0
+ P1
+B0 W
+A0
+Cavity
+QUADRANT ASSIGNMENTS FOR PIN 1 ORIENTATION IN TAPE
+Pocket Quadrants
+Sprocket Holes
+Q1
+Q1
+Q2
+Q2
+Q3
+Q3
+Q4
+Q4
+User Direction of Feed
+P1
+Reel
+Diameter
+ 
+*All dimensions are nominal
+Device
+Package
+Type
+Package
+Drawing
+Pins
+SPQ
+Reel
+Diameter
+(mm)
+Reel
+Width
+W1 (mm)
+A0
+(mm)
+B0
+(mm)
+K0
+(mm)
+P1
+(mm)
+W
+(mm)
+Pin1
+Quadrant
+ISOW7721DFMR
+SOIC
+DFM
+20
+850
+330.0
+24.4
+10.85
+13.4
+4.0
+16.0
+24.0
+Q1
+ISOW7721FDFMR
+SOIC
+DFM
+20
+850
+330.0
+24.4
+10.85
+13.4
+4.0
+16.0
+24.0
+Q1
+Pack Materials-Page 1
+===== p50 =====
+PACKAGE MATERIALS INFORMATION
+ 
+ 
+www.ti.com
+28-Jul-2026
+TAPE AND REEL BOX DIMENSIONS
+Width (mm)
+W
+L
+H
+ 
+*All dimensions are nominal
+Device
+Package Type
+Package Drawing
+Pins
+SPQ
+Length (mm)
+Width (mm)
+Height (mm)
+ISOW7721DFMR
+SOIC
+DFM
+20
+850
+350.0
+350.0
+43.0
+ISOW7721FDFMR
+SOIC
+DFM
+20
+850
+350.0
+350.0
+43.0
+Pack Materials-Page 2
+===== p51 =====
+www.ti.com
+PACKAGE OUTLINE
+C
+18X 1.27
+2X
+11.43
+20X 0.51
+0.31
+10.63
+9.97  TYP
+SEATING
+PLANE
+0.25
+GAGE PLANE
+(3.18)
+B
+7.6
+7.4
+NOTE 4
+A
+12.93
+12.73
+NOTE 3
+0.95
+0.65
+- 8
+0
+0.33
+0.1
+SOIC - 3.55 mm max height
+DFM0020A
+SMALL OUTLINE PACKAGE
+1
+10
+11
+20
+0.15
+C A B
+PIN 1 INDEX AREA
+SEE DETAIL  A
+0.1 C
+NOTES: 
+ 
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+    per ASME Y14.5M. 
+2. This drawing is subject to change without notice. 
+3. This dimension does not include mold flash, protrusions, or gate burrs. Mold flash, protrusions, or gate burrs shall not
+    exceed 0.15 mm per side. 
+4. This dimension does not include interlead flash. Interlead flash shall not exceed 0.25 mm per side.
+ 
+A  10
+DETAIL A
+TYPICAL
+SCALE  1.250
+4225640/A   01/2020
+0.30
+0.10
+3.55 MAX.
+5. Ref. JEDEC registration MS-013
+===== p52 =====
+www.ti.com
+EXAMPLE BOARD LAYOUT
+0.05 MAX
+ALL AROUND
+0.05 MIN
+ALL AROUND
+20X (2.1)
+20X (0.6)
+20X (1.27)
+(9.7)
+(R0.05) TYP
+SOIC - 3.55 mm max height
+DFM0020A
+SMALL OUTLINE PACKAGE
+NOTES: (continued)
+ 
+5. Publication IPC-7351 may have alternate designs. 
+6. Solder mask tolerances between and around signal pads can vary based on board fabrication site.
+ 
+LAND PATTERN EXAMPLE
+EXPOSED METAL SHOWN
+SCALE: 8X
+SYMM
+SYMM
+1
+10
+11
+20
+15.000
+METAL
+SOLDER MASK
+OPENING
+METAL UNDER
+SOLDER MASK
+SOLDER MASK
+OPENING
+EXPOSED METAL
+EXPOSED METAL
+SOLDER MASK DETAILS
+NON-SOLDER MASK
+DEFINED
+(PREFERRED)
+SOLDER MASK
+DEFINED
+4225640/A   01/2020
+===== p53 =====
+www.ti.com
+EXAMPLE STENCIL DESIGN
+20X (2.1)
+20X (0.6)
+20X (1.27)
+(9.7)
+(R0.05) TYP
+SOIC - 3.55 mm max height
+DFM0020A
+SMALL OUTLINE PACKAGE
+NOTES: (continued)
+ 
+7. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+    design recommendations.   
+8. Board assembly site may have different recommendations for stencil design.
+ 
+SOLDER PASTE EXAMPLE
+BASED ON 0.125 mm THICK STENCIL
+SCALE: 8X
+SYMM
+SYMM
+1
+10
+11
+20
+4225640/A   01/2020
+===== p54 =====
+IMPORTANT NOTICE AND DISCLAIMER
+TI PROVIDES TECHNICAL AND RELIABILITY DATA (INCLUDING DATASHEETS), DESIGN RESOURCES (INCLUDING REFERENCE 
+DESIGNS), APPLICATION OR OTHER DESIGN ADVICE, WEB TOOLS, SAFETY INFORMATION, AND OTHER RESOURCES “AS IS” 
+AND WITH ALL FAULTS, AND DISCLAIMS ALL WARRANTIES, EXPRESS AND IMPLIED, INCLUDING WITHOUT LIMITATION ANY 
+IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT OF THIRD 
+PARTY INTELLECTUAL PROPERTY RIGHTS.
+These resources are intended for skilled developers designing with TI products. You are solely responsible for (1) selecting the appropriate 
+TI products for your application, (2) designing, validating and testing your application, and (3) ensuring your application meets applicable 
+standards, and any other safety, security, regulatory or other requirements.
+These resources are subject to change without notice. TI grants you permission to use these resources only for development of an 
+application that uses the TI products described in the resource. Other reproduction and display of these resources is prohibited. No license 
+is granted to any other TI intellectual property right or to any third party intellectual property right. TI disclaims responsibility for, and you fully 
+indemnify TI and its representatives against any claims, damages, costs, losses, and liabilities arising out of your use of these resources.
+TI’s products are provided subject to TI’s Terms of Sale, TI’s General Quality Guidelines, or other applicable terms available either on 
+ti.com or provided in conjunction with such TI products. TI’s provision of these resources does not expand or otherwise alter TI’s applicable 
+warranties or warranty disclaimers for TI products. Unless TI explicitly designates a product as custom or customer-specified, TI products 
+are standard, catalog, general purpose devices.
+TI objects to and rejects any additional or different terms you may propose.
+IMPORTANT NOTICE
+Copyright © 2026, Texas Instruments Incorporated
+Last updated 10/2025

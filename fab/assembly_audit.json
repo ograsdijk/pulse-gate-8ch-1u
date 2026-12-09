@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "generated_utc": "2026-12-09T05:07:57.185247+00:00",
+  "errors": [],
+  "physical_refs": 283,
+  "assembly_refs": 268,
+  "hand_fit_refs": [
+    "CM1",
+    "JIN0",
+    "JIN1",
+    "JIN2",
+    "JIN3",
+    "JIN4",
+    "JIN5",
+    "JIN6",
+    "JIN7",
+    "JOUT0",
+    "JOUT1",
+    "JOUT2",
+    "JOUT3",
+    "JOUT4",
+    "JOUT5",
+    "JOUT6",
+    "JOUT7"
+  ],
+  "synthetic_refs": [
+    "JS1",
+    "JS2"
+  ],
+  "live_stock": []
+}

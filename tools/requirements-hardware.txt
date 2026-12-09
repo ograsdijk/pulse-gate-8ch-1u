@@ -1,0 +1,4 @@
+ezdxf==1.4.4
+cadquery==2.6.1
+reportlab==4.4.3
+pymupdf==1.26.4

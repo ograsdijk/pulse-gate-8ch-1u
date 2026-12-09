@@ -1,0 +1,17 @@
+Front panel geometry validation
+================================
+Panel envelope: PASS (482.600 x 44.450 x 3.000 mm)
+BNC feature count: PASS (16)
+BNC pitch: PASS (19.050 mm for all fifteen intervals)
+BNC cutout profile: PASS (fabrication D-cut, diameter 13.000 mm x height 12.140 mm, flat up)
+BNC fit clearance: PASS (0.100 mm outward per edge over manufacturer 12.800 x 11.940 mm recommended profile)
+Rack slot count: PASS (4)
+Rack slot size: PASS (6.350 x 9.525 mm)
+Rack horizontal centers: PASS (465.125 mm)
+PCB-derived horizontal datum: PASS (385.000 x 40.000 mm PCB parallel to the panel and centered, offset 48.800 mm, PCB top edge at panel Y 42.225 mm, connector row Y 33.225 mm)
+Engraving title: PASS (PULSE GATE 8CH)
+Cable tie holes: none specified
+LED holes: PASS (16 circles, diameter 2.92 mm, from the LED footprints; Y 4.625 mm)
+PCB SHA256: bf32db60141e9c9227190a759b192afd860d9d7a5391669e092b8f52304665c5
+STEP solid: PASS (STEP reimported, one valid solid)
+DXF round-trip audit: PASS (21/21 CUT contours closed; 01_panel_cut_only.dxf: AC1024/R2010, units=4, audit errors=0; 02_front_engraving_only.dxf: AC1024/R2010, units=4, audit errors=0; 03_panel_cut_and_engraving_layers.dxf: AC1024/R2010, units=4, audit errors=0)

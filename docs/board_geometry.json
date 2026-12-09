@@ -1,0 +1,6165 @@
+{
+  "pcb_sha256": "bf32db60141e9c9227190a759b192afd860d9d7a5391669e092b8f52304665c5",
+  "board": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 385.0,
+    "height": 40.0
+  },
+  "footprints": {
+    "C1": {
+      "x": 318.2,
+      "y": 32.6,
+      "rotation": 90.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/VU_5V",
+        "2": "/GND"
+      }
+    },
+    "C2": {
+      "x": 325.8,
+      "y": 32.6,
+      "rotation": 90.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CB0": {
+      "x": 17.9,
+      "y": 7.4,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/ISO_VCC",
+        "2": "/CH0/ISO_GND"
+      }
+    },
+    "CB1": {
+      "x": 56.0,
+      "y": 7.4,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/ISO_VCC",
+        "2": "/CH1/ISO_GND"
+      }
+    },
+    "CB2": {
+      "x": 94.1,
+      "y": 7.4,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/ISO_VCC",
+        "2": "/CH2/ISO_GND"
+      }
+    },
+    "CB3": {
+      "x": 132.2,
+      "y": 7.4,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/ISO_VCC",
+        "2": "/CH3/ISO_GND"
+      }
+    },
+    "CB4": {
+      "x": 170.3,
+      "y": 7.4,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/ISO_VCC",
+        "2": "/CH4/ISO_GND"
+      }
+    },
+    "CB5": {
+      "x": 208.4,
+      "y": 7.4,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/ISO_VCC",
+        "2": "/CH5/ISO_GND"
+      }
+    },
+    "CB6": {
+      "x": 246.5,
+      "y": 7.4,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/ISO_VCC",
+        "2": "/CH6/ISO_GND"
+      }
+    },
+    "CB7": {
+      "x": 284.599999,
+      "y": 7.4,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/ISO_VCC",
+        "2": "/CH7/ISO_GND"
+      }
+    },
+    "CBULK1": {
+      "x": 336.5,
+      "y": 5.0,
+      "rotation": 180.0,
+      "value": "47u",
+      "footprint": "C_1206_3216Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL31A476MPHNNNE",
+        "LCSC": "C96123",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CG0": {
+      "x": 21.9,
+      "y": 5.6,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/ISO_VCC",
+        "2": "/CH0/ISO_GND"
+      }
+    },
+    "CG1": {
+      "x": 60.0,
+      "y": 5.6,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/ISO_VCC",
+        "2": "/CH1/ISO_GND"
+      }
+    },
+    "CG2": {
+      "x": 98.1,
+      "y": 5.6,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/ISO_VCC",
+        "2": "/CH2/ISO_GND"
+      }
+    },
+    "CG3": {
+      "x": 136.2,
+      "y": 5.6,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/ISO_VCC",
+        "2": "/CH3/ISO_GND"
+      }
+    },
+    "CG4": {
+      "x": 174.3,
+      "y": 5.6,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/ISO_VCC",
+        "2": "/CH4/ISO_GND"
+      }
+    },
+    "CG5": {
+      "x": 212.4,
+      "y": 5.6,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/ISO_VCC",
+        "2": "/CH5/ISO_GND"
+      }
+    },
+    "CG6": {
+      "x": 250.5,
+      "y": 5.6,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/ISO_VCC",
+        "2": "/CH6/ISO_GND"
+      }
+    },
+    "CG7": {
+      "x": 288.599999,
+      "y": 5.6,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/ISO_VCC",
+        "2": "/CH7/ISO_GND"
+      }
+    },
+    "CISA0": {
+      "x": 9.3,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "47u",
+      "footprint": "C_1206_3216Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL31A476MPHNNNE",
+        "LCSC": "C96123",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/ISO_VCC",
+        "2": "/CH0/ISO_GND"
+      }
+    },
+    "CISA1": {
+      "x": 47.4,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "47u",
+      "footprint": "C_1206_3216Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL31A476MPHNNNE",
+        "LCSC": "C96123",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/ISO_VCC",
+        "2": "/CH1/ISO_GND"
+      }
+    },
+    "CISA2": {
+      "x": 85.5,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "47u",
+      "footprint": "C_1206_3216Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL31A476MPHNNNE",
+        "LCSC": "C96123",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/ISO_VCC",
+        "2": "/CH2/ISO_GND"
+      }
+    },
+    "CISA3": {
+      "x": 123.6,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "47u",
+      "footprint": "C_1206_3216Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL31A476MPHNNNE",
+        "LCSC": "C96123",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/ISO_VCC",
+        "2": "/CH3/ISO_GND"
+      }
+    },
+    "CISA4": {
+      "x": 161.7,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "47u",
+      "footprint": "C_1206_3216Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL31A476MPHNNNE",
+        "LCSC": "C96123",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/ISO_VCC",
+        "2": "/CH4/ISO_GND"
+      }
+    },
+    "CISA5": {
+      "x": 199.8,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "47u",
+      "footprint": "C_1206_3216Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL31A476MPHNNNE",
+        "LCSC": "C96123",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/ISO_VCC",
+        "2": "/CH5/ISO_GND"
+      }
+    },
+    "CISA6": {
+      "x": 237.9,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "47u",
+      "footprint": "C_1206_3216Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL31A476MPHNNNE",
+        "LCSC": "C96123",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/ISO_VCC",
+        "2": "/CH6/ISO_GND"
+      }
+    },
+    "CISA7": {
+      "x": 276.0,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "47u",
+      "footprint": "C_1206_3216Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL31A476MPHNNNE",
+        "LCSC": "C96123",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/ISO_VCC",
+        "2": "/CH7/ISO_GND"
+      }
+    },
+    "CISB0": {
+      "x": 13.1,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/ISO_VCC",
+        "2": "/CH0/ISO_GND"
+      }
+    },
+    "CISB1": {
+      "x": 51.2,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/ISO_VCC",
+        "2": "/CH1/ISO_GND"
+      }
+    },
+    "CISB2": {
+      "x": 89.3,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/ISO_VCC",
+        "2": "/CH2/ISO_GND"
+      }
+    },
+    "CISB3": {
+      "x": 127.4,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/ISO_VCC",
+        "2": "/CH3/ISO_GND"
+      }
+    },
+    "CISB4": {
+      "x": 165.5,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/ISO_VCC",
+        "2": "/CH4/ISO_GND"
+      }
+    },
+    "CISB5": {
+      "x": 203.6,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/ISO_VCC",
+        "2": "/CH5/ISO_GND"
+      }
+    },
+    "CISB6": {
+      "x": 241.7,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/ISO_VCC",
+        "2": "/CH6/ISO_GND"
+      }
+    },
+    "CISB7": {
+      "x": 279.8,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/ISO_VCC",
+        "2": "/CH7/ISO_GND"
+      }
+    },
+    "CISC0": {
+      "x": 16.1,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "10n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "FH (Fenghua)",
+        "MPN": "0603B103K500NT",
+        "LCSC": "C57112",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/ISO_VCC",
+        "2": "/CH0/ISO_GND"
+      }
+    },
+    "CISC1": {
+      "x": 54.2,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "10n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "FH (Fenghua)",
+        "MPN": "0603B103K500NT",
+        "LCSC": "C57112",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/ISO_VCC",
+        "2": "/CH1/ISO_GND"
+      }
+    },
+    "CISC2": {
+      "x": 92.3,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "10n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "FH (Fenghua)",
+        "MPN": "0603B103K500NT",
+        "LCSC": "C57112",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/ISO_VCC",
+        "2": "/CH2/ISO_GND"
+      }
+    },
+    "CISC3": {
+      "x": 130.4,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "10n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "FH (Fenghua)",
+        "MPN": "0603B103K500NT",
+        "LCSC": "C57112",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/ISO_VCC",
+        "2": "/CH3/ISO_GND"
+      }
+    },
+    "CISC4": {
+      "x": 168.5,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "10n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "FH (Fenghua)",
+        "MPN": "0603B103K500NT",
+        "LCSC": "C57112",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/ISO_VCC",
+        "2": "/CH4/ISO_GND"
+      }
+    },
+    "CISC5": {
+      "x": 206.6,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "10n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "FH (Fenghua)",
+        "MPN": "0603B103K500NT",
+        "LCSC": "C57112",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/ISO_VCC",
+        "2": "/CH5/ISO_GND"
+      }
+    },
+    "CISC6": {
+      "x": 244.7,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "10n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "FH (Fenghua)",
+        "MPN": "0603B103K500NT",
+        "LCSC": "C57112",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/ISO_VCC",
+        "2": "/CH6/ISO_GND"
+      }
+    },
+    "CISC7": {
+      "x": 282.8,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "10n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "FH (Fenghua)",
+        "MPN": "0603B103K500NT",
+        "LCSC": "C57112",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/ISO_VCC",
+        "2": "/CH7/ISO_GND"
+      }
+    },
+    "CM1": {
+      "x": 347.0,
+      "y": 21.0,
+      "rotation": 90.0,
+      "value": "Cmod A7-35T",
+      "footprint": "Cmod_A7_DIP48",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Digilent",
+        "MPN": "410-328-35",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/PULSE0",
+        "2": "/PULSE1",
+        "3": "/PULSE2",
+        "4": "/PULSE3",
+        "5": "/PULSE4",
+        "6": "/PULSE5",
+        "7": "/PULSE6",
+        "8": "/PULSE7",
+        "9": "/AUX0",
+        "10": "/AUX1",
+        "11": "/AUX2",
+        "12": "/AUX3",
+        "13": "unconnected-(CM1-PIO13-Pad13)",
+        "14": "unconnected-(CM1-PIO14-Pad14)",
+        "15": "unconnected-(CM1-AIN15-Pad15)",
+        "16": "unconnected-(CM1-AIN16-Pad16)",
+        "17": "unconnected-(CM1-PIO17-Pad17)",
+        "18": "unconnected-(CM1-PIO18-Pad18)",
+        "19": "unconnected-(CM1-PIO19-Pad19)",
+        "20": "unconnected-(CM1-PIO20-Pad20)",
+        "21": "unconnected-(CM1-PIO21-Pad21)",
+        "22": "unconnected-(CM1-PIO22-Pad22)",
+        "23": "unconnected-(CM1-PIO23-Pad23)",
+        "24": "/VU_5V",
+        "25": "/GND",
+        "26": "unconnected-(CM1-PIO26-Pad26)",
+        "27": "unconnected-(CM1-PIO27-Pad27)",
+        "28": "unconnected-(CM1-PIO28-Pad28)",
+        "29": "unconnected-(CM1-PIO29-Pad29)",
+        "30": "unconnected-(CM1-PIO30-Pad30)",
+        "31": "unconnected-(CM1-PIO31-Pad31)",
+        "32": "unconnected-(CM1-PIO32-Pad32)",
+        "33": "unconnected-(CM1-PIO33-Pad33)",
+        "34": "unconnected-(CM1-PIO34-Pad34)",
+        "35": "unconnected-(CM1-PIO35-Pad35)",
+        "36": "unconnected-(CM1-PIO36-Pad36)",
+        "37": "unconnected-(CM1-PIO37-Pad37)",
+        "38": "unconnected-(CM1-PIO38-Pad38)",
+        "39": "unconnected-(CM1-PIO39-Pad39)",
+        "40": "unconnected-(CM1-PIO40-Pad40)",
+        "41": "/EN7",
+        "42": "/EN6",
+        "43": "/EN5",
+        "44": "/EN4",
+        "45": "/EN3",
+        "46": "/EN2",
+        "47": "/EN1",
+        "48": "/EN0"
+      }
+    },
+    "CT0": {
+      "x": 7.5,
+      "y": 33.9,
+      "rotation": 90.0,
+      "value": "470n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10B474KA8NNNC",
+        "LCSC": "C1623",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/F_OS_RC",
+        "2": "/CH0/F_OS_C"
+      }
+    },
+    "CT1": {
+      "x": 45.6,
+      "y": 33.9,
+      "rotation": 90.0,
+      "value": "470n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10B474KA8NNNC",
+        "LCSC": "C1623",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/F_OS_RC",
+        "2": "/CH1/F_OS_C"
+      }
+    },
+    "CT2": {
+      "x": 83.7,
+      "y": 33.9,
+      "rotation": 90.0,
+      "value": "470n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10B474KA8NNNC",
+        "LCSC": "C1623",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/F_OS_RC",
+        "2": "/CH2/F_OS_C"
+      }
+    },
+    "CT3": {
+      "x": 121.8,
+      "y": 33.9,
+      "rotation": 90.0,
+      "value": "470n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10B474KA8NNNC",
+        "LCSC": "C1623",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/F_OS_RC",
+        "2": "/CH3/F_OS_C"
+      }
+    },
+    "CT4": {
+      "x": 159.9,
+      "y": 33.9,
+      "rotation": 90.0,
+      "value": "470n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10B474KA8NNNC",
+        "LCSC": "C1623",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/F_OS_RC",
+        "2": "/CH4/F_OS_C"
+      }
+    },
+    "CT5": {
+      "x": 198.0,
+      "y": 33.9,
+      "rotation": 90.0,
+      "value": "470n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10B474KA8NNNC",
+        "LCSC": "C1623",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/F_OS_RC",
+        "2": "/CH5/F_OS_C"
+      }
+    },
+    "CT6": {
+      "x": 236.1,
+      "y": 33.9,
+      "rotation": 90.0,
+      "value": "470n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10B474KA8NNNC",
+        "LCSC": "C1623",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/F_OS_RC",
+        "2": "/CH6/F_OS_C"
+      }
+    },
+    "CT7": {
+      "x": 274.2,
+      "y": 33.9,
+      "rotation": 90.0,
+      "value": "470n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10B474KA8NNNC",
+        "LCSC": "C1623",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/F_OS_RC",
+        "2": "/CH7/F_OS_C"
+      }
+    },
+    "CUL0": {
+      "x": 36.6,
+      "y": 37.4,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CUL1": {
+      "x": 74.7,
+      "y": 37.4,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CUL2": {
+      "x": 112.8,
+      "y": 37.4,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CUL3": {
+      "x": 150.9,
+      "y": 37.4,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CUL4": {
+      "x": 189.0,
+      "y": 37.4,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CUL5": {
+      "x": 227.1,
+      "y": 37.4,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CUL6": {
+      "x": 265.2,
+      "y": 37.4,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CUL7": {
+      "x": 303.3,
+      "y": 37.4,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CUM0": {
+      "x": 1.1,
+      "y": 37.4,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CUM1": {
+      "x": 39.2,
+      "y": 37.4,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CUM2": {
+      "x": 77.3,
+      "y": 37.4,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CUM3": {
+      "x": 115.4,
+      "y": 37.4,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CUM4": {
+      "x": 153.5,
+      "y": 37.4,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CUM5": {
+      "x": 191.6,
+      "y": 37.4,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CUM6": {
+      "x": 229.7,
+      "y": 37.4,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CUM7": {
+      "x": 267.8,
+      "y": 37.4,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CVDA0": {
+      "x": 15.08,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "47u",
+      "footprint": "C_1206_3216Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL31A476MPHNNNE",
+        "LCSC": "C96123",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDA1": {
+      "x": 53.18,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "47u",
+      "footprint": "C_1206_3216Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL31A476MPHNNNE",
+        "LCSC": "C96123",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDA2": {
+      "x": 91.28,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "47u",
+      "footprint": "C_1206_3216Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL31A476MPHNNNE",
+        "LCSC": "C96123",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDA3": {
+      "x": 129.38,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "47u",
+      "footprint": "C_1206_3216Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL31A476MPHNNNE",
+        "LCSC": "C96123",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDA4": {
+      "x": 167.48,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "47u",
+      "footprint": "C_1206_3216Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL31A476MPHNNNE",
+        "LCSC": "C96123",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDA5": {
+      "x": 205.58,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "47u",
+      "footprint": "C_1206_3216Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL31A476MPHNNNE",
+        "LCSC": "C96123",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDA6": {
+      "x": 243.68,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "47u",
+      "footprint": "C_1206_3216Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL31A476MPHNNNE",
+        "LCSC": "C96123",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDA7": {
+      "x": 281.779999,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "47u",
+      "footprint": "C_1206_3216Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL31A476MPHNNNE",
+        "LCSC": "C96123",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDB0": {
+      "x": 17.28,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDB1": {
+      "x": 55.38,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDB2": {
+      "x": 93.48,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDB3": {
+      "x": 131.579999,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDB4": {
+      "x": 169.679999,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDB5": {
+      "x": 207.78,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDB6": {
+      "x": 245.88,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDB7": {
+      "x": 283.979998,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Samsung",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDC0": {
+      "x": 12.879999,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "10n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "FH (Fenghua)",
+        "MPN": "0603B103K500NT",
+        "LCSC": "C57112",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDC1": {
+      "x": 50.98,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "10n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "FH (Fenghua)",
+        "MPN": "0603B103K500NT",
+        "LCSC": "C57112",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDC2": {
+      "x": 89.08,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "10n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "FH (Fenghua)",
+        "MPN": "0603B103K500NT",
+        "LCSC": "C57112",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDC3": {
+      "x": 127.18,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "10n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "FH (Fenghua)",
+        "MPN": "0603B103K500NT",
+        "LCSC": "C57112",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDC4": {
+      "x": 165.28,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "10n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "FH (Fenghua)",
+        "MPN": "0603B103K500NT",
+        "LCSC": "C57112",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDC5": {
+      "x": 203.38,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "10n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "FH (Fenghua)",
+        "MPN": "0603B103K500NT",
+        "LCSC": "C57112",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDC6": {
+      "x": 241.48,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "10n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "FH (Fenghua)",
+        "MPN": "0603B103K500NT",
+        "LCSC": "C57112",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVDC7": {
+      "x": 279.579999,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "10n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "FH (Fenghua)",
+        "MPN": "0603B103K500NT",
+        "LCSC": "C57112",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "CVIN0": {
+      "x": 19.1,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/ISO_VCC",
+        "2": "/CH0/ISO_GND"
+      }
+    },
+    "CVIN1": {
+      "x": 57.2,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/ISO_VCC",
+        "2": "/CH1/ISO_GND"
+      }
+    },
+    "CVIN2": {
+      "x": 95.3,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/ISO_VCC",
+        "2": "/CH2/ISO_GND"
+      }
+    },
+    "CVIN3": {
+      "x": 133.4,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/ISO_VCC",
+        "2": "/CH3/ISO_GND"
+      }
+    },
+    "CVIN4": {
+      "x": 171.5,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/ISO_VCC",
+        "2": "/CH4/ISO_GND"
+      }
+    },
+    "CVIN5": {
+      "x": 209.6,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/ISO_VCC",
+        "2": "/CH5/ISO_GND"
+      }
+    },
+    "CVIN6": {
+      "x": 247.7,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/ISO_VCC",
+        "2": "/CH6/ISO_GND"
+      }
+    },
+    "CVIN7": {
+      "x": 285.8,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/ISO_VCC",
+        "2": "/CH7/ISO_GND"
+      }
+    },
+    "CVIO0": {
+      "x": 25.24,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CVIO1": {
+      "x": 63.34,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CVIO2": {
+      "x": 101.44,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CVIO3": {
+      "x": 139.54,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CVIO4": {
+      "x": 177.64,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CVIO5": {
+      "x": 215.74,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CVIO6": {
+      "x": 253.84,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "CVIO7": {
+      "x": 291.939999,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    "D1": {
+      "x": 343.0,
+      "y": 5.0,
+      "rotation": 180.0,
+      "value": "SMBJ5.0A",
+      "footprint": "D_SMB",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Brightking",
+        "MPN": "SMBJ5.0A",
+        "LCSC": "C78423",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V_EXT",
+        "2": "/GND"
+      }
+    },
+    "DIN0": {
+      "x": 10.0,
+      "y": 11.6,
+      "rotation": 90.0,
+      "value": "TPD1E10B06",
+      "footprint": "Texas_DPY0002A_0.6x1mm_P0.65mm",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "TPD1E10B06DPYR",
+        "LCSC": "C48260",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/IN_RAW",
+        "2": "/CH0/ISO_GND"
+      }
+    },
+    "DIN1": {
+      "x": 48.1,
+      "y": 11.6,
+      "rotation": 90.0,
+      "value": "TPD1E10B06",
+      "footprint": "Texas_DPY0002A_0.6x1mm_P0.65mm",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "TPD1E10B06DPYR",
+        "LCSC": "C48260",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/IN_RAW",
+        "2": "/CH1/ISO_GND"
+      }
+    },
+    "DIN2": {
+      "x": 86.2,
+      "y": 11.6,
+      "rotation": 90.0,
+      "value": "TPD1E10B06",
+      "footprint": "Texas_DPY0002A_0.6x1mm_P0.65mm",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "TPD1E10B06DPYR",
+        "LCSC": "C48260",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/IN_RAW",
+        "2": "/CH2/ISO_GND"
+      }
+    },
+    "DIN3": {
+      "x": 124.3,
+      "y": 11.6,
+      "rotation": 90.0,
+      "value": "TPD1E10B06",
+      "footprint": "Texas_DPY0002A_0.6x1mm_P0.65mm",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "TPD1E10B06DPYR",
+        "LCSC": "C48260",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/IN_RAW",
+        "2": "/CH3/ISO_GND"
+      }
+    },
+    "DIN4": {
+      "x": 162.4,
+      "y": 11.6,
+      "rotation": 90.0,
+      "value": "TPD1E10B06",
+      "footprint": "Texas_DPY0002A_0.6x1mm_P0.65mm",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "TPD1E10B06DPYR",
+        "LCSC": "C48260",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/IN_RAW",
+        "2": "/CH4/ISO_GND"
+      }
+    },
+    "DIN5": {
+      "x": 200.5,
+      "y": 11.6,
+      "rotation": 90.0,
+      "value": "TPD1E10B06",
+      "footprint": "Texas_DPY0002A_0.6x1mm_P0.65mm",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "TPD1E10B06DPYR",
+        "LCSC": "C48260",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/IN_RAW",
+        "2": "/CH5/ISO_GND"
+      }
+    },
+    "DIN6": {
+      "x": 238.6,
+      "y": 11.6,
+      "rotation": 90.0,
+      "value": "TPD1E10B06",
+      "footprint": "Texas_DPY0002A_0.6x1mm_P0.65mm",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "TPD1E10B06DPYR",
+        "LCSC": "C48260",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/IN_RAW",
+        "2": "/CH6/ISO_GND"
+      }
+    },
+    "DIN7": {
+      "x": 276.7,
+      "y": 11.6,
+      "rotation": 90.0,
+      "value": "TPD1E10B06",
+      "footprint": "Texas_DPY0002A_0.6x1mm_P0.65mm",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "TPD1E10B06DPYR",
+        "LCSC": "C48260",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/IN_RAW",
+        "2": "/CH7/ISO_GND"
+      }
+    },
+    "DLA0": {
+      "x": 10.0,
+      "y": 37.6,
+      "rotation": 0.0,
+      "value": "ACT amber",
+      "footprint": "LED_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Hubei KENTO Elec",
+        "MPN": "KT-0603Y",
+        "LCSC": "C2287",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/CH0/F_LEDA_A"
+      }
+    },
+    "DLA1": {
+      "x": 48.1,
+      "y": 37.6,
+      "rotation": 0.0,
+      "value": "ACT amber",
+      "footprint": "LED_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Hubei KENTO Elec",
+        "MPN": "KT-0603Y",
+        "LCSC": "C2287",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/CH1/F_LEDA_A"
+      }
+    },
+    "DLA2": {
+      "x": 86.2,
+      "y": 37.6,
+      "rotation": 0.0,
+      "value": "ACT amber",
+      "footprint": "LED_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Hubei KENTO Elec",
+        "MPN": "KT-0603Y",
+        "LCSC": "C2287",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/CH2/F_LEDA_A"
+      }
+    },
+    "DLA3": {
+      "x": 124.3,
+      "y": 37.6,
+      "rotation": 0.0,
+      "value": "ACT amber",
+      "footprint": "LED_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Hubei KENTO Elec",
+        "MPN": "KT-0603Y",
+        "LCSC": "C2287",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/CH3/F_LEDA_A"
+      }
+    },
+    "DLA4": {
+      "x": 162.4,
+      "y": 37.6,
+      "rotation": 0.0,
+      "value": "ACT amber",
+      "footprint": "LED_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Hubei KENTO Elec",
+        "MPN": "KT-0603Y",
+        "LCSC": "C2287",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/CH4/F_LEDA_A"
+      }
+    },
+    "DLA5": {
+      "x": 200.5,
+      "y": 37.6,
+      "rotation": 0.0,
+      "value": "ACT amber",
+      "footprint": "LED_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Hubei KENTO Elec",
+        "MPN": "KT-0603Y",
+        "LCSC": "C2287",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/CH5/F_LEDA_A"
+      }
+    },
+    "DLA6": {
+      "x": 238.6,
+      "y": 37.6,
+      "rotation": 0.0,
+      "value": "ACT amber",
+      "footprint": "LED_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Hubei KENTO Elec",
+        "MPN": "KT-0603Y",
+        "LCSC": "C2287",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/CH6/F_LEDA_A"
+      }
+    },
+    "DLA7": {
+      "x": 276.7,
+      "y": 37.6,
+      "rotation": 0.0,
+      "value": "ACT amber",
+      "footprint": "LED_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Hubei KENTO Elec",
+        "MPN": "KT-0603Y",
+        "LCSC": "C2287",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/CH7/F_LEDA_A"
+      }
+    },
+    "DLG0": {
+      "x": 29.05,
+      "y": 37.6,
+      "rotation": 0.0,
+      "value": "GATE yellow-green",
+      "footprint": "LED_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Hubei KENTO Elec",
+        "MPN": "KT-0603YG",
+        "LCSC": "C2289",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/CH0/F_LEDG_A"
+      }
+    },
+    "DLG1": {
+      "x": 67.15,
+      "y": 37.6,
+      "rotation": 0.0,
+      "value": "GATE yellow-green",
+      "footprint": "LED_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Hubei KENTO Elec",
+        "MPN": "KT-0603YG",
+        "LCSC": "C2289",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/CH1/F_LEDG_A"
+      }
+    },
+    "DLG2": {
+      "x": 105.25,
+      "y": 37.6,
+      "rotation": 0.0,
+      "value": "GATE yellow-green",
+      "footprint": "LED_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Hubei KENTO Elec",
+        "MPN": "KT-0603YG",
+        "LCSC": "C2289",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/CH2/F_LEDG_A"
+      }
+    },
+    "DLG3": {
+      "x": 143.35,
+      "y": 37.6,
+      "rotation": 0.0,
+      "value": "GATE yellow-green",
+      "footprint": "LED_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Hubei KENTO Elec",
+        "MPN": "KT-0603YG",
+        "LCSC": "C2289",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/CH3/F_LEDG_A"
+      }
+    },
+    "DLG4": {
+      "x": 181.45,
+      "y": 37.6,
+      "rotation": 0.0,
+      "value": "GATE yellow-green",
+      "footprint": "LED_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Hubei KENTO Elec",
+        "MPN": "KT-0603YG",
+        "LCSC": "C2289",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/CH4/F_LEDG_A"
+      }
+    },
+    "DLG5": {
+      "x": 219.55,
+      "y": 37.6,
+      "rotation": 0.0,
+      "value": "GATE yellow-green",
+      "footprint": "LED_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Hubei KENTO Elec",
+        "MPN": "KT-0603YG",
+        "LCSC": "C2289",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/CH5/F_LEDG_A"
+      }
+    },
+    "DLG6": {
+      "x": 257.65,
+      "y": 37.6,
+      "rotation": 0.0,
+      "value": "GATE yellow-green",
+      "footprint": "LED_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Hubei KENTO Elec",
+        "MPN": "KT-0603YG",
+        "LCSC": "C2289",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/CH6/F_LEDG_A"
+      }
+    },
+    "DLG7": {
+      "x": 295.75,
+      "y": 37.6,
+      "rotation": 0.0,
+      "value": "GATE yellow-green",
+      "footprint": "LED_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Hubei KENTO Elec",
+        "MPN": "KT-0603YG",
+        "LCSC": "C2289",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/CH7/F_LEDG_A"
+      }
+    },
+    "DOUT0": {
+      "x": 30.32,
+      "y": 10.55,
+      "rotation": 90.0,
+      "value": "TPD1E10B06",
+      "footprint": "Texas_DPY0002A_0.6x1mm_P0.65mm",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "TPD1E10B06DPYR",
+        "LCSC": "C48260",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/OUT_RAW",
+        "2": "/CH0/ISO_GND"
+      }
+    },
+    "DOUT1": {
+      "x": 68.42,
+      "y": 10.55,
+      "rotation": 90.0,
+      "value": "TPD1E10B06",
+      "footprint": "Texas_DPY0002A_0.6x1mm_P0.65mm",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "TPD1E10B06DPYR",
+        "LCSC": "C48260",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/OUT_RAW",
+        "2": "/CH1/ISO_GND"
+      }
+    },
+    "DOUT2": {
+      "x": 106.52,
+      "y": 10.55,
+      "rotation": 90.0,
+      "value": "TPD1E10B06",
+      "footprint": "Texas_DPY0002A_0.6x1mm_P0.65mm",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "TPD1E10B06DPYR",
+        "LCSC": "C48260",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/OUT_RAW",
+        "2": "/CH2/ISO_GND"
+      }
+    },
+    "DOUT3": {
+      "x": 144.62,
+      "y": 10.55,
+      "rotation": 90.0,
+      "value": "TPD1E10B06",
+      "footprint": "Texas_DPY0002A_0.6x1mm_P0.65mm",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "TPD1E10B06DPYR",
+        "LCSC": "C48260",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/OUT_RAW",
+        "2": "/CH3/ISO_GND"
+      }
+    },
+    "DOUT4": {
+      "x": 182.72,
+      "y": 10.55,
+      "rotation": 90.0,
+      "value": "TPD1E10B06",
+      "footprint": "Texas_DPY0002A_0.6x1mm_P0.65mm",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "TPD1E10B06DPYR",
+        "LCSC": "C48260",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/OUT_RAW",
+        "2": "/CH4/ISO_GND"
+      }
+    },
+    "DOUT5": {
+      "x": 220.82,
+      "y": 10.55,
+      "rotation": 90.0,
+      "value": "TPD1E10B06",
+      "footprint": "Texas_DPY0002A_0.6x1mm_P0.65mm",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "TPD1E10B06DPYR",
+        "LCSC": "C48260",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/OUT_RAW",
+        "2": "/CH5/ISO_GND"
+      }
+    },
+    "DOUT6": {
+      "x": 258.92,
+      "y": 10.55,
+      "rotation": 90.0,
+      "value": "TPD1E10B06",
+      "footprint": "Texas_DPY0002A_0.6x1mm_P0.65mm",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "TPD1E10B06DPYR",
+        "LCSC": "C48260",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/OUT_RAW",
+        "2": "/CH6/ISO_GND"
+      }
+    },
+    "DOUT7": {
+      "x": 297.02,
+      "y": 10.55,
+      "rotation": 90.0,
+      "value": "TPD1E10B06",
+      "footprint": "Texas_DPY0002A_0.6x1mm_P0.65mm",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "TPD1E10B06DPYR",
+        "LCSC": "C48260",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/OUT_RAW",
+        "2": "/CH7/ISO_GND"
+      }
+    },
+    "F1": {
+      "x": 358.0,
+      "y": 5.0,
+      "rotation": 180.0,
+      "value": "3A hold",
+      "footprint": "Fuse_1812_4532Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "RUILON",
+        "MPN": "SMD1812P300TF",
+        "LCSC": "C21004",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/VIN_RAW",
+        "2": "/VIN_F"
+      }
+    },
+    "J1": {
+      "x": 380.0,
+      "y": 3.0,
+      "rotation": -90.0,
+      "value": "5V IN",
+      "footprint": "TerminalBlock_Kangnex_2EDGV_1x02_P5.08mm_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Ningbo Kangnex",
+        "MPN": "WJ2EDGV-5.08-02P-14-00A",
+        "LCSC": "C8461",
+        "JLC Rotation": "90",
+        "JLC Offset": "2.5400,0.0000"
+      },
+      "pads": {
+        "1": "/VIN_RAW",
+        "2": "/GND"
+      }
+    },
+    "J2": {
+      "x": 358.43,
+      "y": 37.6,
+      "rotation": 90.0,
+      "value": "AUX",
+      "footprint": "PinHeader_1x06_P2.54mm_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Generic (LCSC C37208)",
+        "MPN": "2.54-1x6P",
+        "LCSC": "C37208",
+        "JLC Rotation": "0",
+        "JLC Offset": "-0.0000,-6.3500"
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/AUX0",
+        "3": "/AUX1",
+        "4": "/AUX2",
+        "5": "/AUX3",
+        "6": "/GND"
+      }
+    },
+    "JIN0": {
+      "x": 10.0,
+      "y": 9.0,
+      "rotation": 0.0,
+      "value": "73131-5005 IN",
+      "footprint": "BNC_Amphenol_031-5539_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Molex",
+        "MPN": "73131-5005",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/IN_RAW",
+        "2": "/CH0/ISO_GND",
+        "3": "/CH0/BNC_BODY"
+      }
+    },
+    "JIN1": {
+      "x": 48.1,
+      "y": 9.0,
+      "rotation": 0.0,
+      "value": "73131-5005 IN",
+      "footprint": "BNC_Amphenol_031-5539_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Molex",
+        "MPN": "73131-5005",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/IN_RAW",
+        "2": "/CH1/ISO_GND",
+        "3": "/CH1/BNC_BODY"
+      }
+    },
+    "JIN2": {
+      "x": 86.2,
+      "y": 9.0,
+      "rotation": 0.0,
+      "value": "73131-5005 IN",
+      "footprint": "BNC_Amphenol_031-5539_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Molex",
+        "MPN": "73131-5005",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/IN_RAW",
+        "2": "/CH2/ISO_GND",
+        "3": "/CH2/BNC_BODY"
+      }
+    },
+    "JIN3": {
+      "x": 124.3,
+      "y": 9.0,
+      "rotation": 0.0,
+      "value": "73131-5005 IN",
+      "footprint": "BNC_Amphenol_031-5539_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Molex",
+        "MPN": "73131-5005",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/IN_RAW",
+        "2": "/CH3/ISO_GND",
+        "3": "/CH3/BNC_BODY"
+      }
+    },
+    "JIN4": {
+      "x": 162.4,
+      "y": 9.0,
+      "rotation": 0.0,
+      "value": "73131-5005 IN",
+      "footprint": "BNC_Amphenol_031-5539_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Molex",
+        "MPN": "73131-5005",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/IN_RAW",
+        "2": "/CH4/ISO_GND",
+        "3": "/CH4/BNC_BODY"
+      }
+    },
+    "JIN5": {
+      "x": 200.5,
+      "y": 9.0,
+      "rotation": 0.0,
+      "value": "73131-5005 IN",
+      "footprint": "BNC_Amphenol_031-5539_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Molex",
+        "MPN": "73131-5005",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/IN_RAW",
+        "2": "/CH5/ISO_GND",
+        "3": "/CH5/BNC_BODY"
+      }
+    },
+    "JIN6": {
+      "x": 238.6,
+      "y": 9.0,
+      "rotation": 0.0,
+      "value": "73131-5005 IN",
+      "footprint": "BNC_Amphenol_031-5539_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Molex",
+        "MPN": "73131-5005",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/IN_RAW",
+        "2": "/CH6/ISO_GND",
+        "3": "/CH6/BNC_BODY"
+      }
+    },
+    "JIN7": {
+      "x": 276.7,
+      "y": 9.0,
+      "rotation": 0.0,
+      "value": "73131-5005 IN",
+      "footprint": "BNC_Amphenol_031-5539_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Molex",
+        "MPN": "73131-5005",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/IN_RAW",
+        "2": "/CH7/ISO_GND",
+        "3": "/CH7/BNC_BODY"
+      }
+    },
+    "JOUT0": {
+      "x": 29.05,
+      "y": 9.0,
+      "rotation": 0.0,
+      "value": "73131-5005 OUT",
+      "footprint": "BNC_Amphenol_031-5539_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Molex",
+        "MPN": "73131-5005",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/OUT_RAW",
+        "2": "/CH0/ISO_GND",
+        "3": "/CH0/BNC_BODY"
+      }
+    },
+    "JOUT1": {
+      "x": 67.15,
+      "y": 9.0,
+      "rotation": 0.0,
+      "value": "73131-5005 OUT",
+      "footprint": "BNC_Amphenol_031-5539_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Molex",
+        "MPN": "73131-5005",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/OUT_RAW",
+        "2": "/CH1/ISO_GND",
+        "3": "/CH1/BNC_BODY"
+      }
+    },
+    "JOUT2": {
+      "x": 105.25,
+      "y": 9.0,
+      "rotation": 0.0,
+      "value": "73131-5005 OUT",
+      "footprint": "BNC_Amphenol_031-5539_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Molex",
+        "MPN": "73131-5005",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/OUT_RAW",
+        "2": "/CH2/ISO_GND",
+        "3": "/CH2/BNC_BODY"
+      }
+    },
+    "JOUT3": {
+      "x": 143.35,
+      "y": 9.0,
+      "rotation": 0.0,
+      "value": "73131-5005 OUT",
+      "footprint": "BNC_Amphenol_031-5539_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Molex",
+        "MPN": "73131-5005",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/OUT_RAW",
+        "2": "/CH3/ISO_GND",
+        "3": "/CH3/BNC_BODY"
+      }
+    },
+    "JOUT4": {
+      "x": 181.45,
+      "y": 9.0,
+      "rotation": 0.0,
+      "value": "73131-5005 OUT",
+      "footprint": "BNC_Amphenol_031-5539_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Molex",
+        "MPN": "73131-5005",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/OUT_RAW",
+        "2": "/CH4/ISO_GND",
+        "3": "/CH4/BNC_BODY"
+      }
+    },
+    "JOUT5": {
+      "x": 219.55,
+      "y": 9.0,
+      "rotation": 0.0,
+      "value": "73131-5005 OUT",
+      "footprint": "BNC_Amphenol_031-5539_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Molex",
+        "MPN": "73131-5005",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/OUT_RAW",
+        "2": "/CH5/ISO_GND",
+        "3": "/CH5/BNC_BODY"
+      }
+    },
+    "JOUT6": {
+      "x": 257.65,
+      "y": 9.0,
+      "rotation": 0.0,
+      "value": "73131-5005 OUT",
+      "footprint": "BNC_Amphenol_031-5539_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Molex",
+        "MPN": "73131-5005",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/OUT_RAW",
+        "2": "/CH6/ISO_GND",
+        "3": "/CH6/BNC_BODY"
+      }
+    },
+    "JOUT7": {
+      "x": 295.75,
+      "y": 9.0,
+      "rotation": 0.0,
+      "value": "73131-5005 OUT",
+      "footprint": "BNC_Amphenol_031-5539_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Molex",
+        "MPN": "73131-5005",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/OUT_RAW",
+        "2": "/CH7/ISO_GND",
+        "3": "/CH7/BNC_BODY"
+      }
+    },
+    "Q1": {
+      "x": 350.5,
+      "y": 5.0,
+      "rotation": 180.0,
+      "value": "AO3401A",
+      "footprint": "SOT-23",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Alpha & Omega Semicon",
+        "MPN": "AO3401A",
+        "LCSC": "C15127",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/Q1_G",
+        "2": "/+5V_EXT",
+        "3": "/VIN_F"
+      }
+    },
+    "REN0": {
+      "x": 20.0,
+      "y": 13.6,
+      "rotation": 90.0,
+      "value": "10k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1002T5E",
+        "LCSC": "C25804",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/EN_ISO",
+        "2": "/CH0/ISO_GND"
+      }
+    },
+    "REN1": {
+      "x": 58.1,
+      "y": 13.6,
+      "rotation": 90.0,
+      "value": "10k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1002T5E",
+        "LCSC": "C25804",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/EN_ISO",
+        "2": "/CH1/ISO_GND"
+      }
+    },
+    "REN2": {
+      "x": 96.2,
+      "y": 13.6,
+      "rotation": 90.0,
+      "value": "10k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1002T5E",
+        "LCSC": "C25804",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/EN_ISO",
+        "2": "/CH2/ISO_GND"
+      }
+    },
+    "REN3": {
+      "x": 134.3,
+      "y": 13.6,
+      "rotation": 90.0,
+      "value": "10k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1002T5E",
+        "LCSC": "C25804",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/EN_ISO",
+        "2": "/CH3/ISO_GND"
+      }
+    },
+    "REN4": {
+      "x": 172.4,
+      "y": 13.6,
+      "rotation": 90.0,
+      "value": "10k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1002T5E",
+        "LCSC": "C25804",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/EN_ISO",
+        "2": "/CH4/ISO_GND"
+      }
+    },
+    "REN5": {
+      "x": 210.5,
+      "y": 13.6,
+      "rotation": 90.0,
+      "value": "10k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1002T5E",
+        "LCSC": "C25804",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/EN_ISO",
+        "2": "/CH5/ISO_GND"
+      }
+    },
+    "REN6": {
+      "x": 248.6,
+      "y": 13.6,
+      "rotation": 90.0,
+      "value": "10k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1002T5E",
+        "LCSC": "C25804",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/EN_ISO",
+        "2": "/CH6/ISO_GND"
+      }
+    },
+    "REN7": {
+      "x": 286.7,
+      "y": 13.6,
+      "rotation": 90.0,
+      "value": "10k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1002T5E",
+        "LCSC": "C25804",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/EN_ISO",
+        "2": "/CH7/ISO_GND"
+      }
+    },
+    "RENF0": {
+      "x": 22.77,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "10k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1002T5E",
+        "LCSC": "C25804",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/EN0",
+        "2": "/GND"
+      }
+    },
+    "RENF1": {
+      "x": 60.87,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "10k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1002T5E",
+        "LCSC": "C25804",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/EN1",
+        "2": "/GND"
+      }
+    },
+    "RENF2": {
+      "x": 98.97,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "10k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1002T5E",
+        "LCSC": "C25804",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/EN2",
+        "2": "/GND"
+      }
+    },
+    "RENF3": {
+      "x": 137.07,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "10k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1002T5E",
+        "LCSC": "C25804",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/EN3",
+        "2": "/GND"
+      }
+    },
+    "RENF4": {
+      "x": 175.17,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "10k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1002T5E",
+        "LCSC": "C25804",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/EN4",
+        "2": "/GND"
+      }
+    },
+    "RENF5": {
+      "x": 213.27,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "10k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1002T5E",
+        "LCSC": "C25804",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/EN5",
+        "2": "/GND"
+      }
+    },
+    "RENF6": {
+      "x": 251.37,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "10k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1002T5E",
+        "LCSC": "C25804",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/EN6",
+        "2": "/GND"
+      }
+    },
+    "RENF7": {
+      "x": 289.469999,
+      "y": 37.0,
+      "rotation": 90.0,
+      "value": "10k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1002T5E",
+        "LCSC": "C25804",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/EN7",
+        "2": "/GND"
+      }
+    },
+    "RG1": {
+      "x": 350.5,
+      "y": 8.6,
+      "rotation": 180.0,
+      "value": "1k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1001T5E",
+        "LCSC": "C21190",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/Q1_G",
+        "2": "/GND"
+      }
+    },
+    "RIN0": {
+      "x": 13.4,
+      "y": 11.6,
+      "rotation": 180.0,
+      "value": "220R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF2200T5E",
+        "LCSC": "C22962",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/IN_RAW",
+        "2": "/CH0/BUF_A"
+      }
+    },
+    "RIN1": {
+      "x": 51.5,
+      "y": 11.6,
+      "rotation": 180.0,
+      "value": "220R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF2200T5E",
+        "LCSC": "C22962",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/IN_RAW",
+        "2": "/CH1/BUF_A"
+      }
+    },
+    "RIN2": {
+      "x": 89.6,
+      "y": 11.6,
+      "rotation": 180.0,
+      "value": "220R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF2200T5E",
+        "LCSC": "C22962",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/IN_RAW",
+        "2": "/CH2/BUF_A"
+      }
+    },
+    "RIN3": {
+      "x": 127.7,
+      "y": 11.6,
+      "rotation": 180.0,
+      "value": "220R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF2200T5E",
+        "LCSC": "C22962",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/IN_RAW",
+        "2": "/CH3/BUF_A"
+      }
+    },
+    "RIN4": {
+      "x": 165.8,
+      "y": 11.6,
+      "rotation": 180.0,
+      "value": "220R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF2200T5E",
+        "LCSC": "C22962",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/IN_RAW",
+        "2": "/CH4/BUF_A"
+      }
+    },
+    "RIN5": {
+      "x": 203.9,
+      "y": 11.6,
+      "rotation": 180.0,
+      "value": "220R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF2200T5E",
+        "LCSC": "C22962",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/IN_RAW",
+        "2": "/CH5/BUF_A"
+      }
+    },
+    "RIN6": {
+      "x": 242.0,
+      "y": 11.6,
+      "rotation": 180.0,
+      "value": "220R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF2200T5E",
+        "LCSC": "C22962",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/IN_RAW",
+        "2": "/CH6/BUF_A"
+      }
+    },
+    "RIN7": {
+      "x": 280.099999,
+      "y": 11.6,
+      "rotation": 180.0,
+      "value": "220R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF2200T5E",
+        "LCSC": "C22962",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/IN_RAW",
+        "2": "/CH7/BUF_A"
+      }
+    },
+    "RLA0": {
+      "x": 10.0,
+      "y": 35.2,
+      "rotation": 180.0,
+      "value": "1k5",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1501T5E",
+        "LCSC": "C22843",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/F_LEDA_DRV",
+        "2": "/CH0/F_LEDA_A"
+      }
+    },
+    "RLA1": {
+      "x": 48.1,
+      "y": 35.2,
+      "rotation": 180.0,
+      "value": "1k5",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1501T5E",
+        "LCSC": "C22843",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/F_LEDA_DRV",
+        "2": "/CH1/F_LEDA_A"
+      }
+    },
+    "RLA2": {
+      "x": 86.2,
+      "y": 35.2,
+      "rotation": 180.0,
+      "value": "1k5",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1501T5E",
+        "LCSC": "C22843",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/F_LEDA_DRV",
+        "2": "/CH2/F_LEDA_A"
+      }
+    },
+    "RLA3": {
+      "x": 124.3,
+      "y": 35.2,
+      "rotation": 180.0,
+      "value": "1k5",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1501T5E",
+        "LCSC": "C22843",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/F_LEDA_DRV",
+        "2": "/CH3/F_LEDA_A"
+      }
+    },
+    "RLA4": {
+      "x": 162.4,
+      "y": 35.2,
+      "rotation": 180.0,
+      "value": "1k5",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1501T5E",
+        "LCSC": "C22843",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/F_LEDA_DRV",
+        "2": "/CH4/F_LEDA_A"
+      }
+    },
+    "RLA5": {
+      "x": 200.5,
+      "y": 35.2,
+      "rotation": 180.0,
+      "value": "1k5",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1501T5E",
+        "LCSC": "C22843",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/F_LEDA_DRV",
+        "2": "/CH5/F_LEDA_A"
+      }
+    },
+    "RLA6": {
+      "x": 238.6,
+      "y": 35.2,
+      "rotation": 180.0,
+      "value": "1k5",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1501T5E",
+        "LCSC": "C22843",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/F_LEDA_DRV",
+        "2": "/CH6/F_LEDA_A"
+      }
+    },
+    "RLA7": {
+      "x": 276.7,
+      "y": 35.2,
+      "rotation": 180.0,
+      "value": "1k5",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1501T5E",
+        "LCSC": "C22843",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/F_LEDA_DRV",
+        "2": "/CH7/F_LEDA_A"
+      }
+    },
+    "RLG0": {
+      "x": 31.0,
+      "y": 34.0,
+      "rotation": 90.0,
+      "value": "390R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF3900T5E",
+        "LCSC": "C23151",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/F_LEDG_DRV",
+        "2": "/CH0/F_LEDG_A"
+      }
+    },
+    "RLG1": {
+      "x": 69.1,
+      "y": 34.0,
+      "rotation": 90.0,
+      "value": "390R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF3900T5E",
+        "LCSC": "C23151",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/F_LEDG_DRV",
+        "2": "/CH1/F_LEDG_A"
+      }
+    },
+    "RLG2": {
+      "x": 107.2,
+      "y": 34.0,
+      "rotation": 90.0,
+      "value": "390R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF3900T5E",
+        "LCSC": "C23151",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/F_LEDG_DRV",
+        "2": "/CH2/F_LEDG_A"
+      }
+    },
+    "RLG3": {
+      "x": 145.3,
+      "y": 34.0,
+      "rotation": 90.0,
+      "value": "390R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF3900T5E",
+        "LCSC": "C23151",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/F_LEDG_DRV",
+        "2": "/CH3/F_LEDG_A"
+      }
+    },
+    "RLG4": {
+      "x": 183.4,
+      "y": 34.0,
+      "rotation": 90.0,
+      "value": "390R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF3900T5E",
+        "LCSC": "C23151",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/F_LEDG_DRV",
+        "2": "/CH4/F_LEDG_A"
+      }
+    },
+    "RLG5": {
+      "x": 221.5,
+      "y": 34.0,
+      "rotation": 90.0,
+      "value": "390R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF3900T5E",
+        "LCSC": "C23151",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/F_LEDG_DRV",
+        "2": "/CH5/F_LEDG_A"
+      }
+    },
+    "RLG6": {
+      "x": 259.6,
+      "y": 34.0,
+      "rotation": 90.0,
+      "value": "390R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF3900T5E",
+        "LCSC": "C23151",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/F_LEDG_DRV",
+        "2": "/CH6/F_LEDG_A"
+      }
+    },
+    "RLG7": {
+      "x": 297.7,
+      "y": 34.0,
+      "rotation": 90.0,
+      "value": "390R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF3900T5E",
+        "LCSC": "C23151",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/F_LEDG_DRV",
+        "2": "/CH7/F_LEDG_A"
+      }
+    },
+    "ROUT0": {
+      "x": 25.9,
+      "y": 9.4,
+      "rotation": 180.0,
+      "value": "33R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF330JT5E",
+        "LCSC": "C23140",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/GATE_ISO",
+        "2": "/CH0/OUT_RAW"
+      }
+    },
+    "ROUT1": {
+      "x": 64.0,
+      "y": 9.4,
+      "rotation": 180.0,
+      "value": "33R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF330JT5E",
+        "LCSC": "C23140",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/GATE_ISO",
+        "2": "/CH1/OUT_RAW"
+      }
+    },
+    "ROUT2": {
+      "x": 102.1,
+      "y": 9.4,
+      "rotation": 180.0,
+      "value": "33R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF330JT5E",
+        "LCSC": "C23140",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/GATE_ISO",
+        "2": "/CH2/OUT_RAW"
+      }
+    },
+    "ROUT3": {
+      "x": 140.2,
+      "y": 9.4,
+      "rotation": 180.0,
+      "value": "33R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF330JT5E",
+        "LCSC": "C23140",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/GATE_ISO",
+        "2": "/CH3/OUT_RAW"
+      }
+    },
+    "ROUT4": {
+      "x": 178.3,
+      "y": 9.4,
+      "rotation": 180.0,
+      "value": "33R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF330JT5E",
+        "LCSC": "C23140",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/GATE_ISO",
+        "2": "/CH4/OUT_RAW"
+      }
+    },
+    "ROUT5": {
+      "x": 216.4,
+      "y": 9.4,
+      "rotation": 180.0,
+      "value": "33R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF330JT5E",
+        "LCSC": "C23140",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/GATE_ISO",
+        "2": "/CH5/OUT_RAW"
+      }
+    },
+    "ROUT6": {
+      "x": 254.5,
+      "y": 9.4,
+      "rotation": 180.0,
+      "value": "33R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF330JT5E",
+        "LCSC": "C23140",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/GATE_ISO",
+        "2": "/CH6/OUT_RAW"
+      }
+    },
+    "ROUT7": {
+      "x": 292.599999,
+      "y": 9.4,
+      "rotation": 180.0,
+      "value": "33R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF330JT5E",
+        "LCSC": "C23140",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/GATE_ISO",
+        "2": "/CH7/OUT_RAW"
+      }
+    },
+    "RPD0": {
+      "x": 15.6,
+      "y": 14.1,
+      "rotation": 90.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/BUF_A",
+        "2": "/CH0/ISO_GND"
+      }
+    },
+    "RPD1": {
+      "x": 53.7,
+      "y": 14.1,
+      "rotation": 90.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/BUF_A",
+        "2": "/CH1/ISO_GND"
+      }
+    },
+    "RPD2": {
+      "x": 91.8,
+      "y": 14.1,
+      "rotation": 90.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/BUF_A",
+        "2": "/CH2/ISO_GND"
+      }
+    },
+    "RPD3": {
+      "x": 129.9,
+      "y": 14.1,
+      "rotation": 90.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/BUF_A",
+        "2": "/CH3/ISO_GND"
+      }
+    },
+    "RPD4": {
+      "x": 168.0,
+      "y": 14.1,
+      "rotation": 90.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/BUF_A",
+        "2": "/CH4/ISO_GND"
+      }
+    },
+    "RPD5": {
+      "x": 206.1,
+      "y": 14.1,
+      "rotation": 90.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/BUF_A",
+        "2": "/CH5/ISO_GND"
+      }
+    },
+    "RPD6": {
+      "x": 244.2,
+      "y": 14.1,
+      "rotation": 90.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/BUF_A",
+        "2": "/CH6/ISO_GND"
+      }
+    },
+    "RPD7": {
+      "x": 282.3,
+      "y": 14.1,
+      "rotation": 90.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/BUF_A",
+        "2": "/CH7/ISO_GND"
+      }
+    },
+    "RPO0": {
+      "x": 27.4,
+      "y": 12.2,
+      "rotation": 90.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/OUT_RAW",
+        "2": "/CH0/ISO_GND"
+      }
+    },
+    "RPO1": {
+      "x": 65.5,
+      "y": 12.2,
+      "rotation": 90.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/OUT_RAW",
+        "2": "/CH1/ISO_GND"
+      }
+    },
+    "RPO2": {
+      "x": 103.6,
+      "y": 12.2,
+      "rotation": 90.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/OUT_RAW",
+        "2": "/CH2/ISO_GND"
+      }
+    },
+    "RPO3": {
+      "x": 141.7,
+      "y": 12.2,
+      "rotation": 90.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/OUT_RAW",
+        "2": "/CH3/ISO_GND"
+      }
+    },
+    "RPO4": {
+      "x": 179.8,
+      "y": 12.2,
+      "rotation": 90.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/OUT_RAW",
+        "2": "/CH4/ISO_GND"
+      }
+    },
+    "RPO5": {
+      "x": 217.9,
+      "y": 12.2,
+      "rotation": 90.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/OUT_RAW",
+        "2": "/CH5/ISO_GND"
+      }
+    },
+    "RPO6": {
+      "x": 256.0,
+      "y": 12.2,
+      "rotation": 90.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/OUT_RAW",
+        "2": "/CH6/ISO_GND"
+      }
+    },
+    "RPO7": {
+      "x": 294.099999,
+      "y": 12.2,
+      "rotation": 90.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "90",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/OUT_RAW",
+        "2": "/CH7/ISO_GND"
+      }
+    },
+    "RT0": {
+      "x": 5.0,
+      "y": 34.6,
+      "rotation": 180.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/CH0/F_OS_RC"
+      }
+    },
+    "RT1": {
+      "x": 43.1,
+      "y": 34.6,
+      "rotation": 180.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/CH1/F_OS_RC"
+      }
+    },
+    "RT2": {
+      "x": 81.2,
+      "y": 34.6,
+      "rotation": 180.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/CH2/F_OS_RC"
+      }
+    },
+    "RT3": {
+      "x": 119.3,
+      "y": 34.6,
+      "rotation": 180.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/CH3/F_OS_RC"
+      }
+    },
+    "RT4": {
+      "x": 157.4,
+      "y": 34.6,
+      "rotation": 180.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/CH4/F_OS_RC"
+      }
+    },
+    "RT5": {
+      "x": 195.5,
+      "y": 34.6,
+      "rotation": 180.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/CH5/F_OS_RC"
+      }
+    },
+    "RT6": {
+      "x": 233.6,
+      "y": 34.6,
+      "rotation": 180.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/CH6/F_OS_RC"
+      }
+    },
+    "RT7": {
+      "x": 271.7,
+      "y": 34.6,
+      "rotation": 180.0,
+      "value": "100k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF1003T5E",
+        "LCSC": "C25803",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/CH7/F_OS_RC"
+      }
+    },
+    "RVH0": {
+      "x": 22.1,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "0R DNP",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": true,
+      "excluded_from_position": true,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/VSEL",
+        "2": "/CH0/ISO_VCC"
+      }
+    },
+    "RVH1": {
+      "x": 60.2,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "0R DNP",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": true,
+      "excluded_from_position": true,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/VSEL",
+        "2": "/CH1/ISO_VCC"
+      }
+    },
+    "RVH2": {
+      "x": 98.3,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "0R DNP",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": true,
+      "excluded_from_position": true,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/VSEL",
+        "2": "/CH2/ISO_VCC"
+      }
+    },
+    "RVH3": {
+      "x": 136.4,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "0R DNP",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": true,
+      "excluded_from_position": true,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/VSEL",
+        "2": "/CH3/ISO_VCC"
+      }
+    },
+    "RVH4": {
+      "x": 174.5,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "0R DNP",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": true,
+      "excluded_from_position": true,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/VSEL",
+        "2": "/CH4/ISO_VCC"
+      }
+    },
+    "RVH5": {
+      "x": 212.6,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "0R DNP",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": true,
+      "excluded_from_position": true,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/VSEL",
+        "2": "/CH5/ISO_VCC"
+      }
+    },
+    "RVH6": {
+      "x": 250.7,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "0R DNP",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": true,
+      "excluded_from_position": true,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/VSEL",
+        "2": "/CH6/ISO_VCC"
+      }
+    },
+    "RVH7": {
+      "x": 288.8,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "0R DNP",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": true,
+      "excluded_from_position": true,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/VSEL",
+        "2": "/CH7/ISO_VCC"
+      }
+    },
+    "RVL0": {
+      "x": 25.1,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "0R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/VSEL",
+        "2": "/CH0/ISO_GND"
+      }
+    },
+    "RVL1": {
+      "x": 63.2,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "0R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/VSEL",
+        "2": "/CH1/ISO_GND"
+      }
+    },
+    "RVL2": {
+      "x": 101.3,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "0R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/VSEL",
+        "2": "/CH2/ISO_GND"
+      }
+    },
+    "RVL3": {
+      "x": 139.4,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "0R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/VSEL",
+        "2": "/CH3/ISO_GND"
+      }
+    },
+    "RVL4": {
+      "x": 177.5,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "0R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/VSEL",
+        "2": "/CH4/ISO_GND"
+      }
+    },
+    "RVL5": {
+      "x": 215.6,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "0R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/VSEL",
+        "2": "/CH5/ISO_GND"
+      }
+    },
+    "RVL6": {
+      "x": 253.7,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "0R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/VSEL",
+        "2": "/CH6/ISO_GND"
+      }
+    },
+    "RVL7": {
+      "x": 291.8,
+      "y": 17.3,
+      "rotation": 180.0,
+      "value": "0R",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "UNI-ROYAL",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/VSEL",
+        "2": "/CH7/ISO_GND"
+      }
+    },
+    "U33": {
+      "x": 322.0,
+      "y": 32.6,
+      "rotation": 180.0,
+      "value": "TLV75533",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "TLV75533PDBVR",
+        "LCSC": "C404027",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/VU_5V",
+        "2": "/GND",
+        "3": "/VU_5V",
+        "4": "unconnected-(U33-NC-Pad4)",
+        "5": "/+3V3"
+      }
+    },
+    "UB0": {
+      "x": 17.9,
+      "y": 11.4,
+      "rotation": 180.0,
+      "value": "74LVC1G17",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Nexperia",
+        "MPN": "74LVC1G17GV,125",
+        "LCSC": "C6076",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "unconnected-(UB0-NC-Pad1)",
+        "2": "/CH0/BUF_A",
+        "3": "/CH0/ISO_GND",
+        "4": "/CH0/PULSE_ISO",
+        "5": "/CH0/ISO_VCC"
+      }
+    },
+    "UB1": {
+      "x": 56.0,
+      "y": 11.4,
+      "rotation": 180.0,
+      "value": "74LVC1G17",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Nexperia",
+        "MPN": "74LVC1G17GV,125",
+        "LCSC": "C6076",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "unconnected-(UB1-NC-Pad1)",
+        "2": "/CH1/BUF_A",
+        "3": "/CH1/ISO_GND",
+        "4": "/CH1/PULSE_ISO",
+        "5": "/CH1/ISO_VCC"
+      }
+    },
+    "UB2": {
+      "x": 94.1,
+      "y": 11.4,
+      "rotation": 180.0,
+      "value": "74LVC1G17",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Nexperia",
+        "MPN": "74LVC1G17GV,125",
+        "LCSC": "C6076",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "unconnected-(UB2-NC-Pad1)",
+        "2": "/CH2/BUF_A",
+        "3": "/CH2/ISO_GND",
+        "4": "/CH2/PULSE_ISO",
+        "5": "/CH2/ISO_VCC"
+      }
+    },
+    "UB3": {
+      "x": 132.2,
+      "y": 11.4,
+      "rotation": 180.0,
+      "value": "74LVC1G17",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Nexperia",
+        "MPN": "74LVC1G17GV,125",
+        "LCSC": "C6076",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "unconnected-(UB3-NC-Pad1)",
+        "2": "/CH3/BUF_A",
+        "3": "/CH3/ISO_GND",
+        "4": "/CH3/PULSE_ISO",
+        "5": "/CH3/ISO_VCC"
+      }
+    },
+    "UB4": {
+      "x": 170.3,
+      "y": 11.4,
+      "rotation": 180.0,
+      "value": "74LVC1G17",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Nexperia",
+        "MPN": "74LVC1G17GV,125",
+        "LCSC": "C6076",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "unconnected-(UB4-NC-Pad1)",
+        "2": "/CH4/BUF_A",
+        "3": "/CH4/ISO_GND",
+        "4": "/CH4/PULSE_ISO",
+        "5": "/CH4/ISO_VCC"
+      }
+    },
+    "UB5": {
+      "x": 208.4,
+      "y": 11.4,
+      "rotation": 180.0,
+      "value": "74LVC1G17",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Nexperia",
+        "MPN": "74LVC1G17GV,125",
+        "LCSC": "C6076",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "unconnected-(UB5-NC-Pad1)",
+        "2": "/CH5/BUF_A",
+        "3": "/CH5/ISO_GND",
+        "4": "/CH5/PULSE_ISO",
+        "5": "/CH5/ISO_VCC"
+      }
+    },
+    "UB6": {
+      "x": 246.5,
+      "y": 11.4,
+      "rotation": 180.0,
+      "value": "74LVC1G17",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Nexperia",
+        "MPN": "74LVC1G17GV,125",
+        "LCSC": "C6076",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "unconnected-(UB6-NC-Pad1)",
+        "2": "/CH6/BUF_A",
+        "3": "/CH6/ISO_GND",
+        "4": "/CH6/PULSE_ISO",
+        "5": "/CH6/ISO_VCC"
+      }
+    },
+    "UB7": {
+      "x": 284.599999,
+      "y": 11.4,
+      "rotation": 180.0,
+      "value": "74LVC1G17",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Nexperia",
+        "MPN": "74LVC1G17GV,125",
+        "LCSC": "C6076",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "unconnected-(UB7-NC-Pad1)",
+        "2": "/CH7/BUF_A",
+        "3": "/CH7/ISO_GND",
+        "4": "/CH7/PULSE_ISO",
+        "5": "/CH7/ISO_VCC"
+      }
+    },
+    "UG0": {
+      "x": 21.9,
+      "y": 9.4,
+      "rotation": 180.0,
+      "value": "74LVC1G08",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Diodes Incorporated",
+        "MPN": "74LVC1G08W5-7",
+        "LCSC": "C176929",
+        "JLC Rotation": "270",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH0/PULSE_ISO",
+        "2": "/CH0/EN_ISO",
+        "3": "/CH0/ISO_GND",
+        "4": "/CH0/GATE_ISO",
+        "5": "/CH0/ISO_VCC"
+      }
+    },
+    "UG1": {
+      "x": 60.0,
+      "y": 9.4,
+      "rotation": 180.0,
+      "value": "74LVC1G08",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Diodes Incorporated",
+        "MPN": "74LVC1G08W5-7",
+        "LCSC": "C176929",
+        "JLC Rotation": "270",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH1/PULSE_ISO",
+        "2": "/CH1/EN_ISO",
+        "3": "/CH1/ISO_GND",
+        "4": "/CH1/GATE_ISO",
+        "5": "/CH1/ISO_VCC"
+      }
+    },
+    "UG2": {
+      "x": 98.1,
+      "y": 9.4,
+      "rotation": 180.0,
+      "value": "74LVC1G08",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Diodes Incorporated",
+        "MPN": "74LVC1G08W5-7",
+        "LCSC": "C176929",
+        "JLC Rotation": "270",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH2/PULSE_ISO",
+        "2": "/CH2/EN_ISO",
+        "3": "/CH2/ISO_GND",
+        "4": "/CH2/GATE_ISO",
+        "5": "/CH2/ISO_VCC"
+      }
+    },
+    "UG3": {
+      "x": 136.2,
+      "y": 9.4,
+      "rotation": 180.0,
+      "value": "74LVC1G08",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Diodes Incorporated",
+        "MPN": "74LVC1G08W5-7",
+        "LCSC": "C176929",
+        "JLC Rotation": "270",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH3/PULSE_ISO",
+        "2": "/CH3/EN_ISO",
+        "3": "/CH3/ISO_GND",
+        "4": "/CH3/GATE_ISO",
+        "5": "/CH3/ISO_VCC"
+      }
+    },
+    "UG4": {
+      "x": 174.3,
+      "y": 9.4,
+      "rotation": 180.0,
+      "value": "74LVC1G08",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Diodes Incorporated",
+        "MPN": "74LVC1G08W5-7",
+        "LCSC": "C176929",
+        "JLC Rotation": "270",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH4/PULSE_ISO",
+        "2": "/CH4/EN_ISO",
+        "3": "/CH4/ISO_GND",
+        "4": "/CH4/GATE_ISO",
+        "5": "/CH4/ISO_VCC"
+      }
+    },
+    "UG5": {
+      "x": 212.4,
+      "y": 9.4,
+      "rotation": 180.0,
+      "value": "74LVC1G08",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Diodes Incorporated",
+        "MPN": "74LVC1G08W5-7",
+        "LCSC": "C176929",
+        "JLC Rotation": "270",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH5/PULSE_ISO",
+        "2": "/CH5/EN_ISO",
+        "3": "/CH5/ISO_GND",
+        "4": "/CH5/GATE_ISO",
+        "5": "/CH5/ISO_VCC"
+      }
+    },
+    "UG6": {
+      "x": 250.5,
+      "y": 9.4,
+      "rotation": 180.0,
+      "value": "74LVC1G08",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Diodes Incorporated",
+        "MPN": "74LVC1G08W5-7",
+        "LCSC": "C176929",
+        "JLC Rotation": "270",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH6/PULSE_ISO",
+        "2": "/CH6/EN_ISO",
+        "3": "/CH6/ISO_GND",
+        "4": "/CH6/GATE_ISO",
+        "5": "/CH6/ISO_VCC"
+      }
+    },
+    "UG7": {
+      "x": 288.599999,
+      "y": 9.4,
+      "rotation": 180.0,
+      "value": "74LVC1G08",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Diodes Incorporated",
+        "MPN": "74LVC1G08W5-7",
+        "LCSC": "C176929",
+        "JLC Rotation": "270",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CH7/PULSE_ISO",
+        "2": "/CH7/EN_ISO",
+        "3": "/CH7/ISO_GND",
+        "4": "/CH7/GATE_ISO",
+        "5": "/CH7/ISO_VCC"
+      }
+    },
+    "UI0": {
+      "x": 19.525,
+      "y": 25.0,
+      "rotation": 90.0,
+      "value": "ISOW7721FDFMR",
+      "footprint": "SOIC20W_DFM_ISOW7721",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "ISOW7721FDFMR",
+        "LCSC": "C5361954",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/EN0",
+        "3": "/PULSE0",
+        "4": "/+3V3",
+        "5": "/+3V3",
+        "6": "/GND",
+        "7": "/GND",
+        "8": "unconnected-(UI0-CC-Pad8)",
+        "9": "/+5V_EXT",
+        "10": "/GND",
+        "11": "/CH0/ISO_GND",
+        "12": "/CH0/ISO_VCC",
+        "13": "/CH0/VSEL",
+        "14": "unconnected-(UI0-NC-Pad14)",
+        "15": "/CH0/ISO_GND",
+        "16": "unconnected-(UI0-NC-Pad16)",
+        "17": "/CH0/ISO_VCC",
+        "18": "/CH0/PULSE_ISO",
+        "19": "/CH0/EN_ISO",
+        "20": "/CH0/ISO_VCC"
+      }
+    },
+    "UI1": {
+      "x": 57.625,
+      "y": 25.0,
+      "rotation": 90.0,
+      "value": "ISOW7721FDFMR",
+      "footprint": "SOIC20W_DFM_ISOW7721",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "ISOW7721FDFMR",
+        "LCSC": "C5361954",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/EN1",
+        "3": "/PULSE1",
+        "4": "/+3V3",
+        "5": "/+3V3",
+        "6": "/GND",
+        "7": "/GND",
+        "8": "unconnected-(UI1-CC-Pad8)",
+        "9": "/+5V_EXT",
+        "10": "/GND",
+        "11": "/CH1/ISO_GND",
+        "12": "/CH1/ISO_VCC",
+        "13": "/CH1/VSEL",
+        "14": "unconnected-(UI1-NC-Pad14)",
+        "15": "/CH1/ISO_GND",
+        "16": "unconnected-(UI1-NC-Pad16)",
+        "17": "/CH1/ISO_VCC",
+        "18": "/CH1/PULSE_ISO",
+        "19": "/CH1/EN_ISO",
+        "20": "/CH1/ISO_VCC"
+      }
+    },
+    "UI2": {
+      "x": 95.725,
+      "y": 25.0,
+      "rotation": 90.0,
+      "value": "ISOW7721FDFMR",
+      "footprint": "SOIC20W_DFM_ISOW7721",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "ISOW7721FDFMR",
+        "LCSC": "C5361954",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/EN2",
+        "3": "/PULSE2",
+        "4": "/+3V3",
+        "5": "/+3V3",
+        "6": "/GND",
+        "7": "/GND",
+        "8": "unconnected-(UI2-CC-Pad8)",
+        "9": "/+5V_EXT",
+        "10": "/GND",
+        "11": "/CH2/ISO_GND",
+        "12": "/CH2/ISO_VCC",
+        "13": "/CH2/VSEL",
+        "14": "unconnected-(UI2-NC-Pad14)",
+        "15": "/CH2/ISO_GND",
+        "16": "unconnected-(UI2-NC-Pad16)",
+        "17": "/CH2/ISO_VCC",
+        "18": "/CH2/PULSE_ISO",
+        "19": "/CH2/EN_ISO",
+        "20": "/CH2/ISO_VCC"
+      }
+    },
+    "UI3": {
+      "x": 133.825,
+      "y": 25.0,
+      "rotation": 90.0,
+      "value": "ISOW7721FDFMR",
+      "footprint": "SOIC20W_DFM_ISOW7721",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "ISOW7721FDFMR",
+        "LCSC": "C5361954",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/EN3",
+        "3": "/PULSE3",
+        "4": "/+3V3",
+        "5": "/+3V3",
+        "6": "/GND",
+        "7": "/GND",
+        "8": "unconnected-(UI3-CC-Pad8)",
+        "9": "/+5V_EXT",
+        "10": "/GND",
+        "11": "/CH3/ISO_GND",
+        "12": "/CH3/ISO_VCC",
+        "13": "/CH3/VSEL",
+        "14": "unconnected-(UI3-NC-Pad14)",
+        "15": "/CH3/ISO_GND",
+        "16": "unconnected-(UI3-NC-Pad16)",
+        "17": "/CH3/ISO_VCC",
+        "18": "/CH3/PULSE_ISO",
+        "19": "/CH3/EN_ISO",
+        "20": "/CH3/ISO_VCC"
+      }
+    },
+    "UI4": {
+      "x": 171.925,
+      "y": 25.0,
+      "rotation": 90.0,
+      "value": "ISOW7721FDFMR",
+      "footprint": "SOIC20W_DFM_ISOW7721",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "ISOW7721FDFMR",
+        "LCSC": "C5361954",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/EN4",
+        "3": "/PULSE4",
+        "4": "/+3V3",
+        "5": "/+3V3",
+        "6": "/GND",
+        "7": "/GND",
+        "8": "unconnected-(UI4-CC-Pad8)",
+        "9": "/+5V_EXT",
+        "10": "/GND",
+        "11": "/CH4/ISO_GND",
+        "12": "/CH4/ISO_VCC",
+        "13": "/CH4/VSEL",
+        "14": "unconnected-(UI4-NC-Pad14)",
+        "15": "/CH4/ISO_GND",
+        "16": "unconnected-(UI4-NC-Pad16)",
+        "17": "/CH4/ISO_VCC",
+        "18": "/CH4/PULSE_ISO",
+        "19": "/CH4/EN_ISO",
+        "20": "/CH4/ISO_VCC"
+      }
+    },
+    "UI5": {
+      "x": 210.025,
+      "y": 25.0,
+      "rotation": 90.0,
+      "value": "ISOW7721FDFMR",
+      "footprint": "SOIC20W_DFM_ISOW7721",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "ISOW7721FDFMR",
+        "LCSC": "C5361954",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/EN5",
+        "3": "/PULSE5",
+        "4": "/+3V3",
+        "5": "/+3V3",
+        "6": "/GND",
+        "7": "/GND",
+        "8": "unconnected-(UI5-CC-Pad8)",
+        "9": "/+5V_EXT",
+        "10": "/GND",
+        "11": "/CH5/ISO_GND",
+        "12": "/CH5/ISO_VCC",
+        "13": "/CH5/VSEL",
+        "14": "unconnected-(UI5-NC-Pad14)",
+        "15": "/CH5/ISO_GND",
+        "16": "unconnected-(UI5-NC-Pad16)",
+        "17": "/CH5/ISO_VCC",
+        "18": "/CH5/PULSE_ISO",
+        "19": "/CH5/EN_ISO",
+        "20": "/CH5/ISO_VCC"
+      }
+    },
+    "UI6": {
+      "x": 248.125,
+      "y": 25.0,
+      "rotation": 90.0,
+      "value": "ISOW7721FDFMR",
+      "footprint": "SOIC20W_DFM_ISOW7721",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "ISOW7721FDFMR",
+        "LCSC": "C5361954",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/EN6",
+        "3": "/PULSE6",
+        "4": "/+3V3",
+        "5": "/+3V3",
+        "6": "/GND",
+        "7": "/GND",
+        "8": "unconnected-(UI6-CC-Pad8)",
+        "9": "/+5V_EXT",
+        "10": "/GND",
+        "11": "/CH6/ISO_GND",
+        "12": "/CH6/ISO_VCC",
+        "13": "/CH6/VSEL",
+        "14": "unconnected-(UI6-NC-Pad14)",
+        "15": "/CH6/ISO_GND",
+        "16": "unconnected-(UI6-NC-Pad16)",
+        "17": "/CH6/ISO_VCC",
+        "18": "/CH6/PULSE_ISO",
+        "19": "/CH6/EN_ISO",
+        "20": "/CH6/ISO_VCC"
+      }
+    },
+    "UI7": {
+      "x": 286.224999,
+      "y": 25.0,
+      "rotation": 90.0,
+      "value": "ISOW7721FDFMR",
+      "footprint": "SOIC20W_DFM_ISOW7721",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "ISOW7721FDFMR",
+        "LCSC": "C5361954",
+        "JLC Rotation": "0",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/EN7",
+        "3": "/PULSE7",
+        "4": "/+3V3",
+        "5": "/+3V3",
+        "6": "/GND",
+        "7": "/GND",
+        "8": "unconnected-(UI7-CC-Pad8)",
+        "9": "/+5V_EXT",
+        "10": "/GND",
+        "11": "/CH7/ISO_GND",
+        "12": "/CH7/ISO_VCC",
+        "13": "/CH7/VSEL",
+        "14": "unconnected-(UI7-NC-Pad14)",
+        "15": "/CH7/ISO_GND",
+        "16": "unconnected-(UI7-NC-Pad16)",
+        "17": "/CH7/ISO_VCC",
+        "18": "/CH7/PULSE_ISO",
+        "19": "/CH7/EN_ISO",
+        "20": "/CH7/ISO_VCC"
+      }
+    },
+    "UL0": {
+      "x": 33.6,
+      "y": 37.4,
+      "rotation": 180.0,
+      "value": "74LVC1G17",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Nexperia",
+        "MPN": "74LVC1G17GV,125",
+        "LCSC": "C6076",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "unconnected-(UL0-NC-Pad1)",
+        "2": "/EN0",
+        "3": "/GND",
+        "4": "/CH0/F_LEDG_DRV",
+        "5": "/+3V3"
+      }
+    },
+    "UL1": {
+      "x": 71.7,
+      "y": 37.4,
+      "rotation": 180.0,
+      "value": "74LVC1G17",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Nexperia",
+        "MPN": "74LVC1G17GV,125",
+        "LCSC": "C6076",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "unconnected-(UL1-NC-Pad1)",
+        "2": "/EN1",
+        "3": "/GND",
+        "4": "/CH1/F_LEDG_DRV",
+        "5": "/+3V3"
+      }
+    },
+    "UL2": {
+      "x": 109.8,
+      "y": 37.4,
+      "rotation": 180.0,
+      "value": "74LVC1G17",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Nexperia",
+        "MPN": "74LVC1G17GV,125",
+        "LCSC": "C6076",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "unconnected-(UL2-NC-Pad1)",
+        "2": "/EN2",
+        "3": "/GND",
+        "4": "/CH2/F_LEDG_DRV",
+        "5": "/+3V3"
+      }
+    },
+    "UL3": {
+      "x": 147.9,
+      "y": 37.4,
+      "rotation": 180.0,
+      "value": "74LVC1G17",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Nexperia",
+        "MPN": "74LVC1G17GV,125",
+        "LCSC": "C6076",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "unconnected-(UL3-NC-Pad1)",
+        "2": "/EN3",
+        "3": "/GND",
+        "4": "/CH3/F_LEDG_DRV",
+        "5": "/+3V3"
+      }
+    },
+    "UL4": {
+      "x": 186.0,
+      "y": 37.4,
+      "rotation": 180.0,
+      "value": "74LVC1G17",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Nexperia",
+        "MPN": "74LVC1G17GV,125",
+        "LCSC": "C6076",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "unconnected-(UL4-NC-Pad1)",
+        "2": "/EN4",
+        "3": "/GND",
+        "4": "/CH4/F_LEDG_DRV",
+        "5": "/+3V3"
+      }
+    },
+    "UL5": {
+      "x": 224.1,
+      "y": 37.4,
+      "rotation": 180.0,
+      "value": "74LVC1G17",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Nexperia",
+        "MPN": "74LVC1G17GV,125",
+        "LCSC": "C6076",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "unconnected-(UL5-NC-Pad1)",
+        "2": "/EN5",
+        "3": "/GND",
+        "4": "/CH5/F_LEDG_DRV",
+        "5": "/+3V3"
+      }
+    },
+    "UL6": {
+      "x": 262.2,
+      "y": 37.4,
+      "rotation": 180.0,
+      "value": "74LVC1G17",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Nexperia",
+        "MPN": "74LVC1G17GV,125",
+        "LCSC": "C6076",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "unconnected-(UL6-NC-Pad1)",
+        "2": "/EN6",
+        "3": "/GND",
+        "4": "/CH6/F_LEDG_DRV",
+        "5": "/+3V3"
+      }
+    },
+    "UL7": {
+      "x": 300.3,
+      "y": 37.4,
+      "rotation": 180.0,
+      "value": "74LVC1G17",
+      "footprint": "SOT23_5_DBV",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Nexperia",
+        "MPN": "74LVC1G17GV,125",
+        "LCSC": "C6076",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "unconnected-(UL7-NC-Pad1)",
+        "2": "/EN7",
+        "3": "/GND",
+        "4": "/CH7/F_LEDG_DRV",
+        "5": "/+3V3"
+      }
+    },
+    "UM0": {
+      "x": 5.0,
+      "y": 37.4,
+      "rotation": 180.0,
+      "value": "SN74LVC1G123",
+      "footprint": "SSOP8_DCT_TI",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "SN74LVC1G123DCTR",
+        "LCSC": "C123302",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/PULSE0",
+        "3": "/+3V3",
+        "4": "/GND",
+        "5": "/CH0/F_LEDA_DRV",
+        "6": "/CH0/F_OS_C",
+        "7": "/CH0/F_OS_RC",
+        "8": "/+3V3"
+      }
+    },
+    "UM1": {
+      "x": 43.1,
+      "y": 37.4,
+      "rotation": 180.0,
+      "value": "SN74LVC1G123",
+      "footprint": "SSOP8_DCT_TI",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "SN74LVC1G123DCTR",
+        "LCSC": "C123302",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/PULSE1",
+        "3": "/+3V3",
+        "4": "/GND",
+        "5": "/CH1/F_LEDA_DRV",
+        "6": "/CH1/F_OS_C",
+        "7": "/CH1/F_OS_RC",
+        "8": "/+3V3"
+      }
+    },
+    "UM2": {
+      "x": 81.2,
+      "y": 37.4,
+      "rotation": 180.0,
+      "value": "SN74LVC1G123",
+      "footprint": "SSOP8_DCT_TI",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "SN74LVC1G123DCTR",
+        "LCSC": "C123302",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/PULSE2",
+        "3": "/+3V3",
+        "4": "/GND",
+        "5": "/CH2/F_LEDA_DRV",
+        "6": "/CH2/F_OS_C",
+        "7": "/CH2/F_OS_RC",
+        "8": "/+3V3"
+      }
+    },
+    "UM3": {
+      "x": 119.3,
+      "y": 37.4,
+      "rotation": 180.0,
+      "value": "SN74LVC1G123",
+      "footprint": "SSOP8_DCT_TI",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "SN74LVC1G123DCTR",
+        "LCSC": "C123302",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/PULSE3",
+        "3": "/+3V3",
+        "4": "/GND",
+        "5": "/CH3/F_LEDA_DRV",
+        "6": "/CH3/F_OS_C",
+        "7": "/CH3/F_OS_RC",
+        "8": "/+3V3"
+      }
+    },
+    "UM4": {
+      "x": 157.4,
+      "y": 37.4,
+      "rotation": 180.0,
+      "value": "SN74LVC1G123",
+      "footprint": "SSOP8_DCT_TI",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "SN74LVC1G123DCTR",
+        "LCSC": "C123302",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/PULSE4",
+        "3": "/+3V3",
+        "4": "/GND",
+        "5": "/CH4/F_LEDA_DRV",
+        "6": "/CH4/F_OS_C",
+        "7": "/CH4/F_OS_RC",
+        "8": "/+3V3"
+      }
+    },
+    "UM5": {
+      "x": 195.5,
+      "y": 37.4,
+      "rotation": 180.0,
+      "value": "SN74LVC1G123",
+      "footprint": "SSOP8_DCT_TI",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "SN74LVC1G123DCTR",
+        "LCSC": "C123302",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/PULSE5",
+        "3": "/+3V3",
+        "4": "/GND",
+        "5": "/CH5/F_LEDA_DRV",
+        "6": "/CH5/F_OS_C",
+        "7": "/CH5/F_OS_RC",
+        "8": "/+3V3"
+      }
+    },
+    "UM6": {
+      "x": 233.6,
+      "y": 37.4,
+      "rotation": 180.0,
+      "value": "SN74LVC1G123",
+      "footprint": "SSOP8_DCT_TI",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "SN74LVC1G123DCTR",
+        "LCSC": "C123302",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/PULSE6",
+        "3": "/+3V3",
+        "4": "/GND",
+        "5": "/CH6/F_LEDA_DRV",
+        "6": "/CH6/F_OS_C",
+        "7": "/CH6/F_OS_RC",
+        "8": "/+3V3"
+      }
+    },
+    "UM7": {
+      "x": 271.7,
+      "y": 37.4,
+      "rotation": 180.0,
+      "value": "SN74LVC1G123",
+      "footprint": "SSOP8_DCT_TI",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "Texas Instruments",
+        "MPN": "SN74LVC1G123DCTR",
+        "LCSC": "C123302",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/GND",
+        "2": "/PULSE7",
+        "3": "/+3V3",
+        "4": "/GND",
+        "5": "/CH7/F_LEDA_DRV",
+        "6": "/CH7/F_OS_C",
+        "7": "/CH7/F_OS_RC",
+        "8": "/+3V3"
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+Feature,Center X mm,Center Y mm,Size/description
+JIN0 IN,58.8000,33.2250,D-cut dia 13.000 mm x 12.140 mm; flat up
+JOUT0 OUT,77.8500,33.2250,D-cut dia 13.000 mm x 12.140 mm; flat up
+JIN1 IN,96.9000,33.2250,D-cut dia 13.000 mm x 12.140 mm; flat up
+JOUT1 OUT,115.9500,33.2250,D-cut dia 13.000 mm x 12.140 mm; flat up
+JIN2 IN,135.0000,33.2250,D-cut dia 13.000 mm x 12.140 mm; flat up
+JOUT2 OUT,154.0500,33.2250,D-cut dia 13.000 mm x 12.140 mm; flat up
+JIN3 IN,173.1000,33.2250,D-cut dia 13.000 mm x 12.140 mm; flat up
+JOUT3 OUT,192.1500,33.2250,D-cut dia 13.000 mm x 12.140 mm; flat up
+JIN4 IN,211.2000,33.2250,D-cut dia 13.000 mm x 12.140 mm; flat up
+JOUT4 OUT,230.2500,33.2250,D-cut dia 13.000 mm x 12.140 mm; flat up
+JIN5 IN,249.3000,33.2250,D-cut dia 13.000 mm x 12.140 mm; flat up
+JOUT5 OUT,268.3500,33.2250,D-cut dia 13.000 mm x 12.140 mm; flat up
+JIN6 IN,287.4000,33.2250,D-cut dia 13.000 mm x 12.140 mm; flat up
+JOUT6 OUT,306.4500,33.2250,D-cut dia 13.000 mm x 12.140 mm; flat up
+JIN7 IN,325.5000,33.2250,D-cut dia 13.000 mm x 12.140 mm; flat up
+JOUT7 OUT,344.5500,33.2250,D-cut dia 13.000 mm x 12.140 mm; flat up
+RACK_SLOT1,8.7375,6.3500,6.350 x 9.525 mm vertical rounded slot
+RACK_SLOT2,8.7375,38.1000,6.350 x 9.525 mm vertical rounded slot
+RACK_SLOT3,473.8625,6.3500,6.350 x 9.525 mm vertical rounded slot
+RACK_SLOT4,473.8625,38.1000,6.350 x 9.525 mm vertical rounded slot
+DLA0 ACT LED,58.8000,4.6250,Diameter 2.920
+DLG0 GATE LED,77.8500,4.6250,Diameter 2.920
+DLA1 ACT LED,96.9000,4.6250,Diameter 2.920
+DLG1 GATE LED,115.9500,4.6250,Diameter 2.920
+DLA2 ACT LED,135.0000,4.6250,Diameter 2.920
+DLG2 GATE LED,154.0500,4.6250,Diameter 2.920
+DLA3 ACT LED,173.1000,4.6250,Diameter 2.920
+DLG3 GATE LED,192.1500,4.6250,Diameter 2.920
+DLA4 ACT LED,211.2000,4.6250,Diameter 2.920
+DLG4 GATE LED,230.2500,4.6250,Diameter 2.920
+DLA5 ACT LED,249.3000,4.6250,Diameter 2.920
+DLG5 GATE LED,268.3500,4.6250,Diameter 2.920
+DLA6 ACT LED,287.4000,4.6250,Diameter 2.920
+DLG6 GATE LED,306.4500,4.6250,Diameter 2.920
+DLA7 ACT LED,325.5000,4.6250,Diameter 2.920
+DLG7 GATE LED,344.5500,4.6250,Diameter 2.920

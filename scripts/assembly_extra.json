@@ -1,0 +1,22 @@
+[
+  {
+    "designator": "JS1",
+    "comment": "HC-PM254-8.5H-1x24PZ; straight female Cmod socket, pins 1-24 row",
+    "footprint": "Plugin,P=2.54mm",
+    "lcsc": "C41376163",
+    "x_mm": 347.0,
+    "y_mm": -28.62,
+    "layer": "Bottom",
+    "rotation": 0.0
+  },
+  {
+    "designator": "JS2",
+    "comment": "HC-PM254-8.5H-1x24PZ; straight female Cmod socket, pins 25-48 row",
+    "footprint": "Plugin,P=2.54mm",
+    "lcsc": "C41376163",
+    "x_mm": 347.0,
+    "y_mm": -13.38,
+    "layer": "Bottom",
+    "rotation": 0.0
+  }
+]

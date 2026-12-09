@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.csv -text whitespace=cr-at-eol
+*.kicad_pcb -text whitespace=cr-at-eol
+/fab/gerbers/** -text whitespace=cr-at-eol
+*.step -text -whitespace
+*.dxf -text -whitespace
+*.pdf binary
+*.png binary
+*.zip binary

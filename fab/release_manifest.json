@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "pcb": "pulse_gate_8ch_1u.kicad_pcb",
+  "pcb_sha256": "bf32db60141e9c9227190a759b192afd860d9d7a5391669e092b8f52304665c5",
+  "copper_layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+  ],
+  "gerber_job": "pulse_gate_8ch_1u-job.gbrjob",
+  "pth_drill": "pulse_gate_8ch_1u-PTH.drl",
+  "npth_drill": "pulse_gate_8ch_1u-NPTH.drl",
+  "zip": "pulse_gate_8ch_1u_gerbers.zip",
+  "zip_sha256": "905e0638a62b13a38fe90e11d356c30666a7f04f08aacf85bbc3a4e702eb8e80",
+  "files": {
+    "pulse_gate_8ch_1u-B_Cu.gbl": "02983a6e465392b7741f54ec3300516aa2e04b1d408e8108f0580fe4cc31bdc1",
+    "pulse_gate_8ch_1u-B_Mask.gbs": "c991c4c1d7afed4786d0d2c07062e6702432c340bfc5826ae2b0a3baac8cb1fd",
+    "pulse_gate_8ch_1u-B_Paste.gbp": "54ecfc516eb7c12cbf383d2a7700cc09b9022a979c121a9ef686e7caa1e57152",
+    "pulse_gate_8ch_1u-B_Silkscreen.gbo": "adf56ad8d35e1a240ecd871d9085f31d3dbd10e92ba12caa03111541ce17d658",
+    "pulse_gate_8ch_1u-Edge_Cuts.gm1": "8a4138e729e49e5b32ef21ced7465d51be6fe0006a2bff9827feb438c2be54b1",
+    "pulse_gate_8ch_1u-F_Cu.gtl": "fe104e87ee8932608de1b64706ecbe2e5f7c7dfd97cbdcd29a7cdd1110c22b9f",
+    "pulse_gate_8ch_1u-F_Mask.gts": "a082cf95d7bcb777e2ceccffcb909a9b510e8462a35b6763763efefdcfbd44c9",
+    "pulse_gate_8ch_1u-F_Paste.gtp": "9711b4663b1a40784994ea9c7e4437e927bfdb1535b0c674997612e930b5a4bc",
+    "pulse_gate_8ch_1u-F_Silkscreen.gto": "b9aca418155c1ec69ab1883e61e680361077b35fb71da2a9dbdd916e514163f9",
+    "pulse_gate_8ch_1u-In1_Cu.g1": "9f9cbd1e840fa5369beb2f462e521213955bbf381ec12cb13d83dce1ff2aa6e8",
+    "pulse_gate_8ch_1u-In2_Cu.g2": "14459a124a18d0c732bea2b4d45fff93d68544c042fa8291831bddf094204ae1",
+    "pulse_gate_8ch_1u-job.gbrjob": "707538f1734cabb71e7c913d5ad79112113df470081858026f36e2f0553e431a",
+    "pulse_gate_8ch_1u-NPTH.drl": "27203c6723328f893c53035a6cf6830ac40ed2cd615248f683594d57abca281c",
+    "pulse_gate_8ch_1u-PTH.drl": "947a6cbc35a5b1f05d5664df05dc71959f7ee40f31fd878e2d0b9ca35ca6e362"
+  }
+}

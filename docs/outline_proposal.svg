@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1488" height="281" viewBox="0 0 1488 281" font-family="sans-serif" font-size="11">
+<rect width="100%" height="100%" fill="white"/>
+<g transform="translate(20,20) scale(3.0)">
+<rect x="0" y="0" width="482.6" height="43.66" fill="#eee" stroke="#333" stroke-width="0.3"/>
+<line x1="15.875" y1="-3" x2="15.875" y2="46.66" stroke="#c00" stroke-width="0.3" stroke-dasharray="2,1"/>
+<line x1="466.725" y1="-3" x2="466.725" y2="46.66" stroke="#c00" stroke-width="0.3" stroke-dasharray="2,1"/>
+<circle cx="7.95" cy="6.35" r="3.2" fill="white" stroke="#333" stroke-width="0.3"/>
+<circle cx="7.95" cy="37.309999999999995" r="3.2" fill="white" stroke="#333" stroke-width="0.3"/>
+<circle cx="474.65000000000003" cy="6.35" r="3.2" fill="white" stroke="#333" stroke-width="0.3"/>
+<circle cx="474.65000000000003" cy="37.309999999999995" r="3.2" fill="white" stroke="#333" stroke-width="0.3"/>
+<g transform="translate(48.80000000000001,1.8299999999999983)">
+<rect x="0" y="0" width="385.0" height="40.0" fill="#cfe8cf" stroke="#060" stroke-width="0.4"/>
+<rect x="0" y="21.0" width="305.275" height="8.0" fill="#fff" stroke="#999" stroke-width="0.2" stroke-dasharray="1,1"/>
+<rect x="0" y="29.0" width="385.0" height="11.0" fill="#bcd7f0" opacity="0.7"/>
+<rect x="305.275" y="0" width="79.72500000000002" height="40.0" fill="#bcd7f0" opacity="0.7"/>
+<rect x="0.8749999999999997" y="0.4" width="37.300000000000004" height="20.6" fill="#f6d9a8" stroke="#a60" stroke-width="0.25"/>
+<rect x="12.874999999999998" y="19.8" width="13.3" height="10.4" fill="#555"/>
+<text x="19.525" y="26.2" font-size="3" fill="white" text-anchor="middle">UI0</text>
+<rect x="2.75" y="0.8200000000000003" width="14.5" height="15.6" fill="none" stroke="#333" stroke-width="0.25"/>
+<circle cx="10.0" cy="9.0" r="6.415" fill="white" stroke="#000" stroke-width="0.3"/>
+<circle cx="10.0" cy="9.0" r="2" fill="#000"/>
+<text x="10.0" y="19.020000000000003" font-size="2.6" text-anchor="middle">IN0</text>
+<rect x="21.8" y="0.8200000000000003" width="14.5" height="15.6" fill="none" stroke="#333" stroke-width="0.25"/>
+<circle cx="29.05" cy="9.0" r="6.415" fill="white" stroke="#000" stroke-width="0.3"/>
+<circle cx="29.05" cy="9.0" r="2" fill="#000"/>
+<text x="29.05" y="19.020000000000003" font-size="2.6" text-anchor="middle">OUT0</text>
+<rect x="38.975" y="0.4" width="37.300000000000004" height="20.6" fill="#f6d9a8" stroke="#a60" stroke-width="0.25"/>
+<rect x="50.975" y="19.8" width="13.3" height="10.4" fill="#555"/>
+<text x="57.625" y="26.2" font-size="3" fill="white" text-anchor="middle">UI1</text>
+<rect x="40.85" y="0.8200000000000003" width="14.5" height="15.6" fill="none" stroke="#333" stroke-width="0.25"/>
+<circle cx="48.1" cy="9.0" r="6.415" fill="white" stroke="#000" stroke-width="0.3"/>
+<circle cx="48.1" cy="9.0" r="2" fill="#000"/>
+<text x="48.1" y="19.020000000000003" font-size="2.6" text-anchor="middle">IN1</text>
+<rect x="59.900000000000006" y="0.8200000000000003" width="14.5" height="15.6" fill="none" stroke="#333" stroke-width="0.25"/>
+<circle cx="67.15" cy="9.0" r="6.415" fill="white" stroke="#000" stroke-width="0.3"/>
+<circle cx="67.15" cy="9.0" r="2" fill="#000"/>
+<text x="67.15" y="19.020000000000003" font-size="2.6" text-anchor="middle">OUT1</text>
+<rect x="77.075" y="0.4" width="37.300000000000004" height="20.6" fill="#f6d9a8" stroke="#a60" stroke-width="0.25"/>
+<rect x="89.07499999999999" y="19.8" width="13.3" height="10.4" fill="#555"/>
+<text x="95.725" y="26.2" font-size="3" fill="white" text-anchor="middle">UI2</text>
+<rect x="78.95" y="0.8200000000000003" width="14.5" height="15.6" fill="none" stroke="#333" stroke-width="0.25"/>
+<circle cx="86.2" cy="9.0" r="6.415" fill="white" stroke="#000" stroke-width="0.3"/>
+<circle cx="86.2" cy="9.0" r="2" fill="#000"/>
+<text x="86.2" y="19.020000000000003" font-size="2.6" text-anchor="middle">IN2</text>
+<rect x="98.0" y="0.8200000000000003" width="14.5" height="15.6" fill="none" stroke="#333" stroke-width="0.25"/>
+<circle cx="105.25" cy="9.0" r="6.415" fill="white" stroke="#000" stroke-width="0.3"/>
+<circle cx="105.25" cy="9.0" r="2" fill="#000"/>
+<text x="105.25" y="19.020000000000003" font-size="2.6" text-anchor="middle">OUT2</text>
+<rect x="115.17500000000001" y="0.4" width="37.300000000000004" height="20.6" fill="#f6d9a8" stroke="#a60" stroke-width="0.25"/>
+<rect x="127.17500000000001" y="19.8" width="13.3" height="10.4" fill="#555"/>
+<text x="133.82500000000002" y="26.2" font-size="3" fill="white" text-anchor="middle">UI3</text>
+<rect x="117.05000000000001" y="0.8200000000000003" width="14.5" height="15.6" fill="none" stroke="#333" stroke-width="0.25"/>
+<circle cx="124.30000000000001" cy="9.0" r="6.415" fill="white" stroke="#000" stroke-width="0.3"/>
+<circle cx="124.30000000000001" cy="9.0" r="2" fill="#000"/>
+<text x="124.30000000000001" y="19.020000000000003" font-size="2.6" text-anchor="middle">IN3</text>
+<rect x="136.1" y="0.8200000000000003" width="14.5" height="15.6" fill="none" stroke="#333" stroke-width="0.25"/>
+<circle cx="143.35" cy="9.0" r="6.415" fill="white" stroke="#000" stroke-width="0.3"/>
+<circle cx="143.35" cy="9.0" r="2" fill="#000"/>
+<text x="143.35" y="19.020000000000003" font-size="2.6" text-anchor="middle">OUT3</text>
+<rect x="153.275" y="0.4" width="37.300000000000004" height="20.6" fill="#f6d9a8" stroke="#a60" stroke-width="0.25"/>
+<rect x="165.275" y="19.8" width="13.3" height="10.4" fill="#555"/>
+<text x="171.925" y="26.2" font-size="3" fill="white" text-anchor="middle">UI4</text>
+<rect x="155.15" y="0.8200000000000003" width="14.5" height="15.6" fill="none" stroke="#333" stroke-width="0.25"/>
+<circle cx="162.4" cy="9.0" r="6.415" fill="white" stroke="#000" stroke-width="0.3"/>
+<circle cx="162.4" cy="9.0" r="2" fill="#000"/>
+<text x="162.4" y="19.020000000000003" font-size="2.6" text-anchor="middle">IN4</text>
+<rect x="174.20000000000002" y="0.8200000000000003" width="14.5" height="15.6" fill="none" stroke="#333" stroke-width="0.25"/>
+<circle cx="181.45000000000002" cy="9.0" r="6.415" fill="white" stroke="#000" stroke-width="0.3"/>
+<circle cx="181.45000000000002" cy="9.0" r="2" fill="#000"/>
+<text x="181.45000000000002" y="19.020000000000003" font-size="2.6" text-anchor="middle">OUT4</text>
+<rect x="191.375" y="0.4" width="37.300000000000004" height="20.6" fill="#f6d9a8" stroke="#a60" stroke-width="0.25"/>
+<rect x="203.375" y="19.8" width="13.3" height="10.4" fill="#555"/>
+<text x="210.025" y="26.2" font-size="3" fill="white" text-anchor="middle">UI5</text>
+<rect x="193.25" y="0.8200000000000003" width="14.5" height="15.6" fill="none" stroke="#333" stroke-width="0.25"/>
+<circle cx="200.5" cy="9.0" r="6.415" fill="white" stroke="#000" stroke-width="0.3"/>
+<circle cx="200.5" cy="9.0" r="2" fill="#000"/>
+<text x="200.5" y="19.020000000000003" font-size="2.6" text-anchor="middle">IN5</text>
+<rect x="212.3" y="0.8200000000000003" width="14.5" height="15.6" fill="none" stroke="#333" stroke-width="0.25"/>
+<circle cx="219.55" cy="9.0" r="6.415" fill="white" stroke="#000" stroke-width="0.3"/>
+<circle cx="219.55" cy="9.0" r="2" fill="#000"/>
+<text x="219.55" y="19.020000000000003" font-size="2.6" text-anchor="middle">OUT5</text>
+<rect x="229.47500000000002" y="0.4" width="37.300000000000004" height="20.6" fill="#f6d9a8" stroke="#a60" stroke-width="0.25"/>
+<rect x="241.47500000000002" y="19.8" width="13.3" height="10.4" fill="#555"/>
+<text x="248.12500000000003" y="26.2" font-size="3" fill="white" text-anchor="middle">UI6</text>
+<rect x="231.35000000000002" y="0.8200000000000003" width="14.5" height="15.6" fill="none" stroke="#333" stroke-width="0.25"/>
+<circle cx="238.60000000000002" cy="9.0" r="6.415" fill="white" stroke="#000" stroke-width="0.3"/>
+<circle cx="238.60000000000002" cy="9.0" r="2" fill="#000"/>
+<text x="238.60000000000002" y="19.020000000000003" font-size="2.6" text-anchor="middle">IN6</text>
+<rect x="250.39999999999998" y="0.8200000000000003" width="14.5" height="15.6" fill="none" stroke="#333" stroke-width="0.25"/>
+<circle cx="257.65" cy="9.0" r="6.415" fill="white" stroke="#000" stroke-width="0.3"/>
+<circle cx="257.65" cy="9.0" r="2" fill="#000"/>
+<text x="257.65" y="19.020000000000003" font-size="2.6" text-anchor="middle">OUT6</text>
+<rect x="267.575" y="0.4" width="37.300000000000004" height="20.6" fill="#f6d9a8" stroke="#a60" stroke-width="0.25"/>
+<rect x="279.57500000000005" y="19.8" width="13.3" height="10.4" fill="#555"/>
+<text x="286.225" y="26.2" font-size="3" fill="white" text-anchor="middle">UI7</text>
+<rect x="269.45" y="0.8200000000000003" width="14.5" height="15.6" fill="none" stroke="#333" stroke-width="0.25"/>
+<circle cx="276.7" cy="9.0" r="6.415" fill="white" stroke="#000" stroke-width="0.3"/>
+<circle cx="276.7" cy="9.0" r="2" fill="#000"/>
+<text x="276.7" y="19.020000000000003" font-size="2.6" text-anchor="middle">IN7</text>
+<rect x="288.5" y="0.8200000000000003" width="14.5" height="15.6" fill="none" stroke="#333" stroke-width="0.25"/>
+<circle cx="295.75" cy="9.0" r="6.415" fill="white" stroke="#000" stroke-width="0.3"/>
+<circle cx="295.75" cy="9.0" r="2" fill="#000"/>
+<text x="295.75" y="19.020000000000003" font-size="2.6" text-anchor="middle">OUT7</text>
+<rect x="310.275" y="11" width="61" height="18" fill="#555"/>
+<text x="340.275" y="21" font-size="3.5" fill="white" text-anchor="middle">Cmod A7 (back)</text>
+<rect x="373.0" y="3" width="10.16" height="8.3" fill="#3a7"/>
+<text x="378.0" y="15" font-size="2.4" text-anchor="middle">5V in</text>
+</g></g>
+<text x="20" y="170.98">Plate 482.6 x 43.66 mm (19" 1U). Red dashed = 450.85 mm rack opening. Board 385.0 x 40.0 mm, centered.</text>
+<text x="20" y="186.98">16 x Amphenol 031-5539 at 19.05 mm (0.75") pitch, ordered IN0 OUT0 ... IN7 OUT7. Orange = one isolated island per channel.</text>
+<text x="20" y="202.98">White band y 21.0-29.0 mm: no copper (ISOW7721 barrier). Blue = FPGA/USB/5 V domain. Min copper gap between islands 4.89 mm (post pads).</text>
+<text x="20" y="218.98">PCB-to-plate spacing 13.8 mm (fixed by the BNC). Plate cutout per BNC: 12.83 mm D-hole, 11.7 mm across the flat.</text>
+</svg>

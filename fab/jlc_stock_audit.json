@@ -1,0 +1,293 @@
+{
+  "status": "PASS",
+  "generated_utc": "2026-10-27T05:52:53.542788+00:00",
+  "errors": [],
+  "physical_refs": 283,
+  "assembly_refs": 267,
+  "hand_fit_refs": [
+    "CM1",
+    "J2",
+    "JIN0",
+    "JIN1",
+    "JIN2",
+    "JIN3",
+    "JIN4",
+    "JIN5",
+    "JIN6",
+    "JIN7",
+    "JOUT0",
+    "JOUT1",
+    "JOUT2",
+    "JOUT3",
+    "JOUT4",
+    "JOUT5",
+    "JOUT6",
+    "JOUT7"
+  ],
+  "synthetic_refs": [
+    "JS1",
+    "JS2"
+  ],
+  "live_stock": [
+    {
+      "lcsc": "C123302",
+      "mpn": "SN74LVC1G123DCTR",
+      "brand": "Texas Instruments",
+      "pkg": "SSOP-8",
+      "cls": "Extended",
+      "stock": 42360,
+      "desc": "-40\u2103~+125\u2103 1 1.65V~5.5V 18.5ns 20uA 32mA 32mA 74LVC Monostable Reset input\u3001Adjustable puls",
+      "url": "https://www.lcsc.com/product-detail/monostable-multivibrators_texas-instruments-sn74lvc1g123dctr_C123302.html"
+    },
+    {
+      "lcsc": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "brand": "YAGEO",
+      "pkg": "0603",
+      "cls": "Basic",
+      "stock": 42265756,
+      "desc": "100nF 50V X7R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "url": "https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_yageo-cc0603krx7r9bb104_C14663.html"
+    },
+    {
+      "lcsc": "C15127",
+      "mpn": "AO3401A",
+      "brand": "Alpha & Omega Semicon",
+      "pkg": "SOT-23",
+      "cls": "Basic",
+      "stock": 698025,
+      "desc": "1 P-Channel 14nC@10V 30V 47m\u03a9@10V\u300160m\u03a9@4.5V\u300185m\u03a9@2.5V 4A 55pF 645pF 80pF 900mV SOT-23 MOSF",
+      "url": "https://www.lcsc.com/product-detail/mosfets_alpha-omega-semicon-ao3401a_C15127.html"
+    },
+    {
+      "lcsc": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "brand": "Samsung Electro-Mechanics",
+      "pkg": "0603",
+      "cls": "Basic",
+      "stock": 13191336,
+      "desc": "1uF 50V X5R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "url": "https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samsung-electro-mechanics-cl10a105kb8nnnc_C15849.html"
+    },
+    {
+      "lcsc": "C1623",
+      "mpn": "CL10B474KA8NNNC",
+      "brand": "Samsung Electro-Mechanics",
+      "pkg": "0603",
+      "cls": "Basic",
+      "stock": 1080619,
+      "desc": "25V 470nF X7R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "url": "https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samsung-electro-mechanics-cl10b474ka8nnnc_C1623.html"
+    },
+    {
+      "lcsc": "C21004",
+      "mpn": "SMD1812P300TF",
+      "brand": "RUILON(Shenzhen Ruilongyuan Elec)",
+      "pkg": "1812",
+      "cls": "Extended",
+      "stock": 3806,
+      "desc": "-40\u2103~+85\u2103 1.5mm 10m\u03a9 3.41mm 35A 3A 4.73mm 40m\u03a9 4s 5A 800mW 8V 1812 Resettable Fuses ROHS",
+      "url": "https://www.lcsc.com/product-detail/resettable-fuses_ruilon-shenzhen-ruilongyuan-elec-smd1812p300tf_C21004.html"
+    },
+    {
+      "lcsc": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "brand": "UNI-ROYAL(Uniroyal Elec)",
+      "pkg": "0603",
+      "cls": "Basic",
+      "stock": 21909412,
+      "desc": "-55\u2103~+155\u2103 0\u03a9 100mW 75V Thick Film Resistor \u00b11% 0603 Chip Resistor - Surface Mount ROHS",
+      "url": "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf0000t5e_C21189.html"
+    },
+    {
+      "lcsc": "C21190",
+      "mpn": "0603WAF1001T5E",
+      "brand": "UNI-ROYAL(Uniroyal Elec)",
+      "pkg": "0603",
+      "cls": "Basic",
+      "stock": 33919093,
+      "desc": "-55\u2103~+155\u2103 100mW 1k\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mo",
+      "url": "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1001t5e_C21190.html"
+    },
+    {
+      "lcsc": "C22843",
+      "mpn": "0603WAF1501T5E",
+      "brand": "UNI-ROYAL(Uniroyal Elec)",
+      "pkg": "0603",
+      "cls": "Basic",
+      "stock": 3822360,
+      "desc": "-55\u2103~+155\u2103 1.5k\u03a9 100mW 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface ",
+      "url": "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1501t5e_C22843.html"
+    },
+    {
+      "lcsc": "C2287",
+      "mpn": "KT-0603Y",
+      "brand": "Hubei KENTO Elec",
+      "pkg": "0603",
+      "cls": "Extended",
+      "stock": 121702,
+      "desc": "-40\u2103~+85\u2103 120\u00b0 175mcd 2.4V 40mW 584nm~594nm 596nm Discrete Diode Water Clear Yellow 0603 L",
+      "url": "https://www.lcsc.com/product-detail/led-indication-discrete_hubei-kento-elec-kt-0603y_C2287.html"
+    },
+    {
+      "lcsc": "C2289",
+      "mpn": "KT-0603YG",
+      "brand": "Hubei KENTO Elec",
+      "pkg": "0603",
+      "cls": "Extended",
+      "stock": 70073,
+      "desc": "-40\u2103~+85\u2103 120\u00b0 20mA 2V~2.2V 30mcd~42mcd 40mW 567nm~573nm 576nm Discrete Diode Top-mount Wa",
+      "url": "https://www.lcsc.com/product-detail/led-indication-discrete_hubei-kento-elec-kt-0603yg_C2289.html"
+    },
+    {
+      "lcsc": "C22962",
+      "mpn": "0603WAF2200T5E",
+      "brand": "UNI-ROYAL(Uniroyal Elec)",
+      "pkg": "0603",
+      "cls": "Basic",
+      "stock": 3242731,
+      "desc": "-55\u2103~+155\u2103 100mW 220\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface M",
+      "url": "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf2200t5e_C22962.html"
+    },
+    {
+      "lcsc": "C23140",
+      "mpn": "0603WAF330JT5E",
+      "brand": "UNI-ROYAL(Uniroyal Elec)",
+      "pkg": "0603",
+      "cls": "Basic",
+      "stock": 4496302,
+      "desc": "-55\u2103~+155\u2103 100mW 33\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mo",
+      "url": "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf330jt5e_C23140.html"
+    },
+    {
+      "lcsc": "C23151",
+      "mpn": "0603WAF3900T5E",
+      "brand": "UNI-ROYAL(Uniroyal Elec)",
+      "pkg": "0603",
+      "cls": "Basic",
+      "stock": 2223580,
+      "desc": "-55\u2103~+155\u2103 100mW 390\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface M",
+      "url": "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf3900t5e_C23151.html"
+    },
+    {
+      "lcsc": "C25803",
+      "mpn": "0603WAF1003T5E",
+      "brand": "UNI-ROYAL(Uniroyal Elec)",
+      "pkg": "0603",
+      "cls": "Basic",
+      "stock": 17780483,
+      "desc": "-55\u2103~+155\u2103 100k\u03a9 100mW 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface ",
+      "url": "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1003t5e_C25803.html"
+    },
+    {
+      "lcsc": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "brand": "UNI-ROYAL(Uniroyal Elec)",
+      "pkg": "0603",
+      "cls": "Basic",
+      "stock": 39163523,
+      "desc": "-55\u2103~+155\u2103 100mW 10k\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface M",
+      "url": "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1002t5e_C25804.html"
+    },
+    {
+      "lcsc": "C404027",
+      "mpn": "TLV75533PDBVR",
+      "brand": "Texas Instruments",
+      "pkg": "SOT-23-5",
+      "cls": "Extended",
+      "stock": 107473,
+      "desc": "-40\u2103~+125\u2103@(Tj) 1 238mV@(500mA) 25uA 3.3V 46dB@(100kHz) 5.5V 500mA 71.5uVrms Fixed Over Cu",
+      "url": "https://www.lcsc.com/product-detail/voltage-regulators-linear-low-drop-out-ldo-regulators_texas-instruments-tlv75533pdbvr_C404027.html"
+    },
+    {
+      "lcsc": "C41376163",
+      "mpn": "HC-PM254-8.5H-1x24PZ",
+      "brand": "Hong Cheng",
+      "pkg": "Plugin,P=2.54mm",
+      "cls": "Extended",
+      "stock": 15947,
+      "desc": "-40\u2103~+105\u2103 1 1x24P 2.54mm 24P 3A 3mm 8.5mm Brass Gold Square Hole Through Hole Top Plugin,",
+      "url": "https://www.lcsc.com/product-detail/female-headers_hong-cheng-hc-pm254-8-5h-1x24pz_C41376163.html"
+    },
+    {
+      "lcsc": "C48260",
+      "mpn": "TPD1E10B06DPYR",
+      "brand": "Texas Instruments",
+      "pkg": "X1-SON-2(0.6x1)",
+      "cls": "Extended",
+      "stock": 298635,
+      "desc": "-40\u2103~+125\u2103 1 100nA 12pF 14V 5.5V 6A@8/20us 6V 90W@8/20us Bidirectional ESD IEC 61000-4-2 X",
+      "url": "https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_texas-instruments-tpd1e10b06dpyr_C48260.html"
+    },
+    {
+      "lcsc": "C5361954",
+      "mpn": "ISOW7721FDFMR",
+      "brand": "Texas Instruments",
+      "pkg": "SOIC-20",
+      "cls": "Extended",
+      "stock": 19,
+      "desc": "-40\u2103~+125\u2103 1 1 100Mbps 100kV/us 2 3V\u30015.5V 5000 Fail-safe output\u3001Multi-voltage domain inter",
+      "url": "https://www.lcsc.com/product-detail/digital-isolators-with-power_texas-instruments-isow7721fdfmr_C5361954.html"
+    },
+    {
+      "lcsc": "C57112",
+      "mpn": "0603B103K500NT",
+      "brand": "FH (Guangdong Fenghua Advanced Tech)",
+      "pkg": "0603",
+      "cls": "Basic",
+      "stock": 5965644,
+      "desc": "10nF 50V X7R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "url": "https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_fh-guangdong-fenghua-advanced-tech-0603b103k500nt_C57112.html"
+    },
+    {
+      "lcsc": "C7666",
+      "mpn": "SN74LVC1G08DBVR",
+      "brand": "Texas Instruments",
+      "pkg": "SOT-23-5",
+      "cls": "Extended",
+      "stock": 209106,
+      "desc": "-40\u2103~+125\u2103 1 1.2V\u30011.9V\u30012.3V\u30013.8V 1.65V~5.5V 1.7V\u30012V 10uA 2 300mV\u3001450mV\u3001550mV 32mA 32mA 4ns",
+      "url": "https://www.lcsc.com/product-detail/logic-gates_texas-instruments-sn74lvc1g08dbvr_C7666.html"
+    },
+    {
+      "lcsc": "C7836",
+      "mpn": "SN74LVC1G17DBVR",
+      "brand": "Texas Instruments",
+      "pkg": "SOT-23-5",
+      "cls": "Extended",
+      "stock": 38214,
+      "desc": "-40\u2103~+125\u2103 1 1 1.65V~5.5V 10uA 32mA 32mA 4.6ns@3.3V,15pF 74LVC Power-off isolation\u3001Level s",
+      "url": "https://www.lcsc.com/product-detail/buffers-drivers-receivers-transceivers_texas-instruments-sn74lvc1g17dbvr_C7836.html"
+    },
+    {
+      "lcsc": "C78423",
+      "mpn": "SMBJ5.0A",
+      "brand": "Brightking",
+      "pkg": "SMB(DO-214AA)",
+      "cls": "Extended",
+      "stock": 104855,
+      "desc": "-65\u2103~+150\u2103 5V 6.4V 600W@10/1000us 65.3A 800uA 9.2V TVS Unidirectional SMB(DO-214AA) ESD an",
+      "url": "https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_brightking-smbj5-0a_C78423.html"
+    },
+    {
+      "lcsc": "C8461",
+      "mpn": "WJ2EDGV-5.08-02P-14-00A",
+      "brand": "Ningbo Kangnex Elec",
+      "pkg": "Plugin,P=5.08mm",
+      "cls": "Extended",
+      "stock": 50012,
+      "desc": "-40\u2103~+105\u2103 1 10A 1x2P 2 2P 300V 5.08mm Board Side/Socket - Open Green Hinged (Snap On) Thr",
+      "url": "https://www.lcsc.com/product-detail/pluggable-system-terminal-block_ningbo-kangnex-elec-wj2edgv-5-08-2p_C8461.html"
+    },
+    {
+      "lcsc": "C96123",
+      "mpn": "CL31A476MPHNNNE",
+      "brand": "Samsung Electro-Mechanics",
+      "pkg": "1206",
+      "cls": "Basic",
+      "stock": 582194,
+      "desc": "10V 47uF X5R \u00b120% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "url": "https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samsung-electro-mechanics-cl31a476mphnnne_C96123.html"
+    }
+  ]
+}

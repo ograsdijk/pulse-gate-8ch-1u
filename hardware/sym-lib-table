@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "PulseGate8")(type "KiCad")(uri "${KIPRJMOD}/PulseGate8.kicad_sym")(options "")(descr "pulse_gate_8ch_1u symbols"))
+)

@@ -1,0 +1,229 @@
+{
+  "title": "PULSE GATE 8CH",
+  "profile": "Molex_73131-5005",
+  "board_mount": "parallel",
+  "connectors": [
+    {
+      "ref": "JIN0",
+      "label": "IN"
+    },
+    {
+      "ref": "JOUT0",
+      "label": "OUT"
+    },
+    {
+      "ref": "JIN1",
+      "label": "IN"
+    },
+    {
+      "ref": "JOUT1",
+      "label": "OUT"
+    },
+    {
+      "ref": "JIN2",
+      "label": "IN"
+    },
+    {
+      "ref": "JOUT2",
+      "label": "OUT"
+    },
+    {
+      "ref": "JIN3",
+      "label": "IN"
+    },
+    {
+      "ref": "JOUT3",
+      "label": "OUT"
+    },
+    {
+      "ref": "JIN4",
+      "label": "IN"
+    },
+    {
+      "ref": "JOUT4",
+      "label": "OUT"
+    },
+    {
+      "ref": "JIN5",
+      "label": "IN"
+    },
+    {
+      "ref": "JOUT5",
+      "label": "OUT"
+    },
+    {
+      "ref": "JIN6",
+      "label": "IN"
+    },
+    {
+      "ref": "JOUT6",
+      "label": "OUT"
+    },
+    {
+      "ref": "JIN7",
+      "label": "IN"
+    },
+    {
+      "ref": "JOUT7",
+      "label": "OUT"
+    }
+  ],
+  "groups": [
+    {
+      "text": "CH0",
+      "refs": [
+        "JIN0",
+        "JOUT0"
+      ]
+    },
+    {
+      "text": "CH1",
+      "refs": [
+        "JIN1",
+        "JOUT1"
+      ]
+    },
+    {
+      "text": "CH2",
+      "refs": [
+        "JIN2",
+        "JOUT2"
+      ]
+    },
+    {
+      "text": "CH3",
+      "refs": [
+        "JIN3",
+        "JOUT3"
+      ]
+    },
+    {
+      "text": "CH4",
+      "refs": [
+        "JIN4",
+        "JOUT4"
+      ]
+    },
+    {
+      "text": "CH5",
+      "refs": [
+        "JIN5",
+        "JOUT5"
+      ]
+    },
+    {
+      "text": "CH6",
+      "refs": [
+        "JIN6",
+        "JOUT6"
+      ]
+    },
+    {
+      "text": "CH7",
+      "refs": [
+        "JIN7",
+        "JOUT7"
+      ]
+    }
+  ],
+  "title_x": 410.0,
+  "title_y": 20.0,
+  "title_h": 3.5,
+  "label_y": 21.6,
+  "label_h": 2.5,
+  "group_y": 15.6,
+  "group_h": 3.0,
+  "tie_holes": null,
+  "notes": [
+    "PANEL: 482.60 x 44.45 x 3.00 mm; G10/FR4 ONLY (insulating; see isolation note); deburr both faces.",
+    "16 BNC D-holes: diameter 13.00, 12.14 across the flat; FLAT UP in this front view (Molex 73131 diagram 1, +0.10 mm per edge).",
+    "BNC Y = {bnc_y} (all holes). X coordinates from the left finished edge:",
+    "{bnc_x}",
+    "4 rack slots: 6.35 wide x 9.525 high; centers X = 8.7375 / 473.8625, Y = 6.35 / 38.10.",
+    "16 light-pipe holes: diameter 2.92 +0.08/-0.05 (Bivar PLP2 recommended 0.115\"); ACT under each IN, GATE under each OUT.",
+    "Light pipes: Bivar PLP2-625 (15.9 mm), pressed in from the front. Bivar rates 1.2-2.4 mm panels; this plate is 3 mm:",
+    "  check retention on a sample; a drop of adhesive if loose.",
+    "PCB (385 x 40 mm) sits parallel behind the panel, centered; its component face is about 14.1-14.8 mm behind the",
+    "  panel rear face (Molex 73131 body height is not dimensioned: measure a sample).",
+    "Molex 73131-5005: 8.64 mm thread; nut and washer supplied with each jack. Tighten nuts before soldering the BNC pins.",
+    "ISOLATION: the 73131-5005 is NOT isolated; its shell, thread and nut are that channel's ground. The panel must be",
+    "  insulating (G10/FR4) or all channels are joined. Do not use aluminium.",
+    "Flat direction vs the PCB pins is not given on the Molex page: fit one jack in a sample hole before cutting all 16.",
+    "Use 01_panel_cut_only.dxf for waterjet/laser. Use 02_front_engraving_only.dxf for front engraving (single-stroke).",
+    "Requested cut-profile tolerance: +/-0.10 mm.",
+    "No countersinks. Full nominal 1U height; check clearance to adjacent rack panels.",
+    "The PCB is supported only by the 16 BNC nuts. No load/torsion qualification performed."
+  ],
+  "sources": [
+    "sources/Molex_73131_catalog_R-5.pdf"
+  ],
+  "leds": [
+    {
+      "ref": "DLA0",
+      "label": "ACT"
+    },
+    {
+      "ref": "DLG0",
+      "label": "GATE"
+    },
+    {
+      "ref": "DLA1",
+      "label": "ACT"
+    },
+    {
+      "ref": "DLG1",
+      "label": "GATE"
+    },
+    {
+      "ref": "DLA2",
+      "label": "ACT"
+    },
+    {
+      "ref": "DLG2",
+      "label": "GATE"
+    },
+    {
+      "ref": "DLA3",
+      "label": "ACT"
+    },
+    {
+      "ref": "DLG3",
+      "label": "GATE"
+    },
+    {
+      "ref": "DLA4",
+      "label": "ACT"
+    },
+    {
+      "ref": "DLG4",
+      "label": "GATE"
+    },
+    {
+      "ref": "DLA5",
+      "label": "ACT"
+    },
+    {
+      "ref": "DLG5",
+      "label": "GATE"
+    },
+    {
+      "ref": "DLA6",
+      "label": "ACT"
+    },
+    {
+      "ref": "DLG6",
+      "label": "GATE"
+    },
+    {
+      "ref": "DLA7",
+      "label": "ACT"
+    },
+    {
+      "ref": "DLG7",
+      "label": "GATE"
+    }
+  ],
+  "led_hole_d": 2.92,
+  "led_label_y": 7.0,
+  "led_label_h": 1.8
+}
