@@ -52,8 +52,13 @@ Requirements (Windows, PowerShell):
   `KICAD_BIN` to its `bin` folder. The build uses KiCad's own Python and
   `kicad-cli`.
 - **Python 3.12 environment:** with `tools/requirements-hardware.txt` installed
-  (ezdxf, cadquery, reportlab, pymupdf). Set `CAD_PYTHON` to its `python.exe`.
-  This is needed for the front plate only.
+  (ezdxf, cadquery, reportlab, pymupdf), needed for the front plate only. The build
+  uses the repository's `.venv-cad` (not committed), or `CAD_PYTHON` if set:
+
+  ```powershell
+  uv venv --python 3.12 .venv-cad
+  uv pip install --python .venv-cad/Scripts/python.exe -r tools/requirements-hardware.txt
+  ```
 
 ```powershell
 ./build.ps1                 # regenerate everything and validate

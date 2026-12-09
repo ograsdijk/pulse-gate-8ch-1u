@@ -7,3 +7,4 @@ __pycache__/
 fp-info-cache
 /fab/staging_*/
 /fab/*.new.*
+.venv-cad/

@@ -36,9 +36,12 @@ Run-Checked $python @($auditBase+(Join-Path $fab 'assembly_audit.json')+@('--ext
 if($RefreshParts){
     Run-Checked $python @($auditBase+(Join-Path $fab 'jlc_stock_audit.json')+@('--extra-assembly',$extra,'--refresh'))
 }
-# CAD python (ezdxf, cadquery, reportlab; tools/requirements-hardware.txt): $env:CAD_PYTHON,
-# else the shared ../tools/.venv-cad this project was developed with, else python on PATH
-$cadPython=if($env:CAD_PYTHON){$env:CAD_PYTHON}elseif(Test-Path (Join-Path $root '../tools/.venv-cad/Scripts/python.exe')){(Resolve-Path (Join-Path $root '../tools/.venv-cad/Scripts/python.exe')).Path}else{'python'}
+# CAD python for the front panel (cadquery, ezdxf, reportlab, pymupdf): $env:CAD_PYTHON,
+# else this repository's .venv-cad (see README.md)
+$cadPython=if($env:CAD_PYTHON){$env:CAD_PYTHON}else{Join-Path $root '.venv-cad/Scripts/python.exe'}
+if(!(Test-Path -LiteralPath $cadPython)){
+    throw "No CAD python at $cadPython. Create it: uv venv --python 3.12 .venv-cad; uv pip install --python .venv-cad/Scripts/python.exe -r tools/requirements-hardware.txt"
+}
 $panel=Join-Path $root 'mechanical/front_panel'
 Run-Checked $cadPython @((Join-Path $tools 'mechanical/front_panel.py'),$geometry,$panel,(Join-Path $root 'mechanical/front_panel_spec.json'))
 $panelFiles=@('01_panel_cut_only.dxf','02_front_engraving_only.dxf','03_panel_cut_and_engraving_layers.dxf','front_panel_3mm.step','front_panel_dimensioned.pdf','front_panel_preview.svg','inspection_coordinates.csv','README.md','validation_report.txt','manufacturing_manifest.sha256','sources')
