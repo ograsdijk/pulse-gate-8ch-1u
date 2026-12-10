@@ -1,10 +1,10 @@
 Front panel geometry validation
 ================================
-Panel envelope: PASS (482.600 x 44.450 x 3.000 mm)
+Panel envelope: PASS (482.600 x 44.450 x 3.175 mm)
 BNC feature count: PASS (16)
 BNC pitch: PASS (19.050 mm for all fifteen intervals)
-BNC cutout profile: PASS (fabrication D-cut, diameter 13.000 mm x height 12.140 mm, flat up)
-BNC fit clearance: PASS (0.100 mm outward per edge over manufacturer 12.800 x 11.940 mm recommended profile)
+BNC cutout profile: PASS (fabrication D-cut, diameter 13.030 mm x height 12.155 mm, flat up)
+BNC fit clearance: PASS (0.100 mm outward per edge over manufacturer 12.830 x 11.955 mm recommended profile)
 Rack slot count: PASS (4)
 Rack slot size: PASS (6.350 x 9.525 mm)
 Rack horizontal centers: PASS (465.125 mm)

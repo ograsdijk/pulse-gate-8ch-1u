@@ -22,7 +22,6 @@ ROOT = Path(sys.argv[2]).resolve()
 ROOT.mkdir(parents=True, exist_ok=True)
 PANEL_W = 482.6
 PANEL_H = 44.45
-PANEL_T = 3.0
 RACK_X = [8.7375, PANEL_W - 8.7375]
 RACK_Y = [6.35, PANEL_H - 6.35]
 RACK_OPENING = 450.85
@@ -44,6 +43,12 @@ PROFILES = {
     'Molex_73131-5005': dict(
         d=12.8, d_height=11.94, flat='up', description='Molex 73131-5005 nonisolated straight PCB '
         'bulkhead jack, catalog page R-5 diagram 1: 12.8 D-hole, 5.54 centre-to-flat (11.94 across)'),
+    # Molex sales drawing SD-73131-5003: isolated sibling (black PBT housing), same PCB pattern.
+    # Recommended hole 12.83 +0.13/0 dia, flat 5.54 +0.08/0 from centre; max panel 5.5 mm; 5 in-lb max.
+    'Molex_73131-5003': dict(
+        d=12.83, d_height=11.955, flat='up', description='Molex 73131-5003 isolated straight PCB '
+        'bulkhead jack, sales drawing SD-73131-5003: 12.83 D-hole, 5.54 centre-to-flat (11.955 across)',
+        max_panel=5.5),
 }
 
 NI_NOTES = [
@@ -77,6 +82,8 @@ NI_SPEC = {
                 'sources/Amphenol_BNC_catalog_612848.pdf'],
 }
 SPEC = json.loads(Path(sys.argv[3]).read_text(encoding='utf-8')) if len(sys.argv) > 3 else NI_SPEC
+PANEL_T = SPEC.get('panel_t', 3.0)
+STEP_NAME = SPEC.get('step_name', 'front_panel_3mm.step')
 
 PROFILE = PROFILES[SPEC['profile']]
 BNC_MFR_D = PROFILE['d']
@@ -332,7 +339,7 @@ def write_step() -> None:
         panel=panel.cut(cq.Workplane('XY').center(TIE_X,y).circle(TIE_D/2).extrude(PANEL_T+2,both=True))
     for x, y in zip(LED_X, LED_Y):
         panel=panel.cut(cq.Workplane('XY').center(x,y).circle(LED_D/2).extrude(PANEL_T+2,both=True))
-    exporters.export(panel, str(ROOT / "front_panel_3mm.step"))
+    exporters.export(panel, str(ROOT / STEP_NAME))
 
 
 def flat_word() -> str:
@@ -356,6 +363,7 @@ def write_inspection_csv() -> None:
 
 def validate() -> None:
     assert len(BNC_X) == len(SPEC['connectors']) >= 2
+    assert 0 < PANEL_T <= PROFILE.get('max_panel', math.inf), 'panel thicker than the jack allows'
     assert all(math.isclose(b-a, BNC_PITCH, abs_tol=1e-9) for a, b in zip(BNC_X, BNC_X[1:]))
     assert math.isclose(RACK_X[1] - RACK_X[0], 465.125, abs_tol=1e-9)
     assert min(BNC_X) - BNC_D/2 > RACK_X[0] + SLOT_W/2
@@ -376,7 +384,7 @@ def validate() -> None:
 
 def write_validation_report() -> None:
     import cadquery as cq
-    solid=cq.importers.importStep(str(ROOT/'front_panel_3mm.step')).val()
+    solid=cq.importers.importStep(str(ROOT/STEP_NAME)).val()
     assert solid.isValid() and len(solid.Solids())==1, 'Invalid panel STEP solid'
     step_status = 'PASS (STEP reimported, one valid solid)'
     dxf_status = "NOT AUDITED (run with ezdxf)"
@@ -429,7 +437,7 @@ DXF round-trip audit: {dxf_status}
 def write_manifest() -> None:
     names = [
         "01_panel_cut_only.dxf", "02_front_engraving_only.dxf",
-        "03_panel_cut_and_engraving_layers.dxf", "front_panel_3mm.step",
+        "03_panel_cut_and_engraving_layers.dxf", STEP_NAME,
         "front_panel_dimensioned.pdf", "front_panel_preview.svg",
         "inspection_coordinates.csv", "README.md", "validation_report.txt",
         "generate_front_panel.py", *SPEC.get('sources', []),

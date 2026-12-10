@@ -44,7 +44,8 @@ if(!(Test-Path -LiteralPath $cadPython)){
 }
 $panel=Join-Path $root 'mechanical/front_panel'
 Run-Checked $cadPython @((Join-Path $tools 'mechanical/front_panel.py'),$geometry,$panel,(Join-Path $root 'mechanical/front_panel_spec.json'))
-$panelFiles=@('01_panel_cut_only.dxf','02_front_engraving_only.dxf','03_panel_cut_and_engraving_layers.dxf','front_panel_3mm.step','front_panel_dimensioned.pdf','front_panel_preview.svg','inspection_coordinates.csv','README.md','validation_report.txt','manufacturing_manifest.sha256','sources')
+Run-Checked $cadPython @((Join-Path $root 'scripts/panel_marking_drawing.py'),$panel)
+$panelFiles=@('01_panel_cut_only.dxf','02_front_engraving_only.dxf','03_panel_cut_and_engraving_layers.dxf','front_panel.step','front_panel_dimensioned.pdf','front_panel_laser_marking.pdf','front_panel_preview.svg','inspection_coordinates.csv','README.md','validation_report.txt','manufacturing_manifest.sha256','sources')
 Compress-Archive -LiteralPath ($panelFiles | ForEach-Object { Join-Path $panel $_ }) -DestinationPath (Join-Path $panel 'front_panel_manufacturing.zip') -Force
 $release=Join-Path $tools 'kicad/export_release.ps1'
 if($SkipRender){ & $release -Project $root -Name $name -SkipRender } else { & $release -Project $root -Name $name }

@@ -6,11 +6,12 @@ board behind a bare 1U front plate.
 ![Back of the board](docs/img/pcb_bottom.png)
 
 - A single vertical board (385 × 40 mm, 4 layers) sits directly behind a bare 1U
-  plate, with no chassis. Sixteen straight bulkhead BNCs go through a G10/FR4
-  plate, and the Cmod and logic are on the back face. The board was laid out for
-  the isolated Amphenol 031-5539; the build uses the cheaper non-isolated Molex
-  73131-5005, which has the same pin pattern, and the insulating plate keeps the
-  channels apart.
+  plate, with no chassis. Sixteen straight bulkhead BNCs go through a red-anodised
+  1/8" aluminium plate, and the Cmod and logic are on the back face. The board was
+  laid out for the isolated Amphenol 031-5539; the build uses the isolated Molex
+  73131-5003, which has the same pin pattern, so the metal plate never joins the
+  channels. (Rev A was ordered assuming the non-isolated 73131-5005 and a G10
+  plate; that combination is superseded.)
 - **Every channel is galvanically isolated** with its own ISOW7721F, which is a
   digital isolator with a built-in isolated DC-DC converter. Only EN and PULSE
   cross the isolation barrier.
@@ -100,7 +101,8 @@ IDs differ between runs.
     orientation").
   - JLC also fits J1, J2 and the two Cmod socket strips, which are through-hole.
 - **Front plate:** `mechanical/front_panel/front_panel_manufacturing.zip`.
-- **Hand-fit** (`fab/hand_fit.csv`): the 16 Molex 73131-5005 BNCs (front side,
+- **Hand-fit** (`fab/hand_fit.csv`, which still names the rev A 73131-5005): the
+  16 isolated Molex 73131-5003 BNCs (front side,
   soldered after bolting to the plate) and the Cmod A7 module.
 - **Mouser:** everything JLC doesn't assemble (the hand-fit parts, light pipes,
   the 5 V plug, spare isolators). Upload `order_mouser.csv` (2 boards) to

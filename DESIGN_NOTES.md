@@ -94,8 +94,15 @@
     becomes that channel's ISO_GND through the jack. BNC_BODY connects only the
     two jacks of one channel, so no channels are joined. Its 10.3 mm centre pin
     sticks out behind the board: trim it after soldering.
-  - With the Molex jacks the shell, thread and nut are channel ground, so the
-    plate **must** be G10/FR4.
+  - With the 73131-5005 the shell, thread and nut are channel ground, so its
+    plate would have to be G10/FR4.
+  - **Build jack (2026-12-10): Molex 73131-5003**, the isolated member of the
+    same family (Molex sales drawing SD-73131-5003: black PBT housing between
+    shell and outer contact, same PCB holes, 12.83 / 5.54 panel D-hole, 5.5 mm
+    max panel, 5 in·lb max). Its posts and shell sit on BNC_BODY as the
+    031-5539's would, so the plate is now 1/8" aluminium (red Type II anodise,
+    white laser marking). Molex gives no isolation voltage: meter-check a sample.
+    The schematic still names the 73131-5005 (rev A as ordered).
 - **SOIC20W_DFM_ISOW7721:** built from TI's DFM0020A land pattern: 1.65 × 0.6 mm
   pads with 9.75 mm between row centres. KiCad's generic SOIC-20W uses 2.05 mm
   pads with 9.3 mm row spacing, so it isn't used. A rule area keeps all copper
@@ -190,14 +197,15 @@ front view.
 
 ## Open items before ordering
 
-1. **Molex sample:** measure the 73131-5005 body height (sets the light-pipe gap;
-   the catalog page doesn't dimension it) and check which way its thread flat
-   faces before cutting the plates.
+1. **Molex sample:** measure the 73131-5003 body height (sets the light-pipe gap;
+   the drawing doesn't dimension it), check which way its thread flat faces and
+   meter its shell-to-outer-contact isolation before cutting the plates.
 2. **Isolation level:** confirm the expected voltage between channels. The
    4.9 mm gap between islands assumes functional ground-loop breaking, not a
    safety rating.
 3. **Plate:** generated in `mechanical/front_panel/` (see its README): 16 D-holes,
-   flat up, Y = 33.225 mm, G10/FR4 only. Settle item 1 and fit one jack in a
+   flat up, Y = 33.225 mm, 1/8" aluminium, red anodise, white laser marking
+   (`front_panel_laser_marking.pdf`). Settle item 1 and fit one jack in a
    sample hole first.
 4. **Board length:** check JLC price and availability for 385 mm.
 5. **Placement review:** CPL rotations and origins are now corrected to JLC's
@@ -218,6 +226,8 @@ front view.
 8. **Isolator supply:** JLC had 19 ISOW7721F on 2026-10-27 and 67 on 2026-11-20
    (8 per board). Recheck with `./build.ps1 -RefreshParts`; if short, buy from
    DigiKey/Mouser and consign them.
-9. **Light pipes:** check PLP2-625 retention in the 3 mm plate on a sample hole.
+9. **Light pipes:** check PLP2-625 retention in the 1/8" plate on a sample hole.
+   Do not go thinner than about 3 mm: the fixed 15.9 mm pipe would move toward
+   the LEDs (only about 0.3 mm clearance at 3 mm).
 10. **Floating islands:** consider a do-not-fit bleed resistor footprint per
    island if static build-up on unplugged channels turns out to be a problem.

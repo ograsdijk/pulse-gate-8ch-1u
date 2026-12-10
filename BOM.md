@@ -9,7 +9,7 @@ same day). They are dated observations, not guarantees. Rerun before ordering.
 | Function | Refs (per board) | Part | LCSC | Stock 2026-10-26 | Notes |
 |---|---|---|---|---|---|
 | Isolator + isolated DC-DC | UI0–7 (8) | TI **ISOW7721FDFMR** | C5361954 | **19 at JLC** (Extended) | 1/1 channels, 100 Mbps, separate VIO/VDD, F = outputs default low. 19 is only about two boards: buy extra from DigiKey/Mouser or consign. |
-| BNC jack | JIN0–7, JOUT0–7 (16) | Molex **73131-5005** (footprint drawn for Amphenol 031-5539) | none | Mouser 740, $3.91 each / $3.14 at 25+ (2026-11-20; was 748 / $2.97 at 25+ on 2026-10-27). DigiKey: non-stock, 648 MOQ, 20 wk | 50 Ω, straight PCB through-hole, bulkhead; nut and washer included. **Not isolated**: the G10/FR4 plate provides channel-to-channel isolation. Same pin pattern as the 031-5539, chosen after the PCB order to save about $4 per jack. Hand-fitted. |
+| BNC jack | JIN0–7, JOUT0–7 (16) | Molex **73131-5003** (footprint drawn for Amphenol 031-5539) | none | DigiKey 0731315003: non-stock, about 10 wk factory lead time (2026-12-09); check Mouser. Alternative: Amphenol 031-5539, DigiKey about $7.14 at 10+ | 50 Ω, straight PCB through-hole, bulkhead; jam nut and lock washer included. **Isolated** (black PBT housing between shell and outer contact), so the plate can be aluminium. Same pin pattern as the 031-5539 and the 73131-5005. Hand-fitted. The rev A schematic, `fab/hand_fit.csv` and `docs/draft.net.xml` still name the non-isolated 73131-5005 chosen at order time (2026-10-27); it must **not** be fitted in a metal plate. |
 | Signal ESD | DIN0–7, DOUT0–7 (16) | TI **TPD1E10B06DPYR** | C48260 | 299,077 | 5.5 V working, about 12 pF, bidirectional. The SOD-523 variant C3013901 (TPD1E10B06DYARQ1) is easier to hand-solder. |
 | 5 V input header | J1 | Kangnex **WJ2EDGV-5.08-02P-14-00A** | C8461 | 50,004 | 2-pin 5.08 mm vertical pluggable header, 10 A / 300 V. Pin 1 = +5 V, pin 2 = 0 V. Through-hole: JLC can fit it, or solder it by hand. |
 | 5 V input plug | (loose, not on the board) | Phoenix Contact **MSTB 2,5/2-ST-5,08** (1757019) | none | Mouser/DigiKey | Screw plug, 12–24 AWG. The Kangnex header copies Phoenix's MSTBVA, so this is the standard mate, but try the first plug on a header before ordering more. |
@@ -68,15 +68,16 @@ when ordering.
 
 | Item | Qty / board | Part | Links | Notes |
 |---|---|---|---|---|
-| BNC jack | 16 | Molex **73131-5005** | [Mouser](https://www.mouser.com/ProductDetail/538-73131-5005) | Nut and washer included. Hand-soldered after bolting to the plate; trim the long centre pin. |
+| BNC jack | 16 | Molex **73131-5003** (isolated) | [Mouser](https://www.mouser.com/c/?q=73131-5003) · [DigiKey](https://www.digikey.com/en/products/detail/molex/0731315003/2755895) | Jam nut and lock washer included; 5 in·lb max. Hand-soldered after bolting to the plate; trim the long centre pin. Check one sample with a meter: shell/thread must not connect to the outer contact. |
 | FPGA module | 1 | Digilent **Cmod A7-35T** (410-328-35) | [Mouser](https://www.mouser.com/c/?q=410-328-35) · [DigiKey](https://www.digikey.com/en/products/result?keywords=410-328-35) | Plugs into the JLC-fitted sockets. |
-| Light pipe | 16 | Bivar **PLP2-625** | [Mouser](https://www.mouser.com/c/?q=PLP2-625) · [DigiKey](https://www.digikey.com/en/products/result?keywords=PLP2-625) | Press-fits from the front into the 2.92 mm plate holes. Bivar rates 1.2–2.4 mm panels and the plate is 3 mm, so check retention on a sample (a drop of adhesive if loose). |
+| Light pipe | 16 | Bivar **PLP2-625** | [Mouser](https://www.mouser.com/c/?q=PLP2-625) · [DigiKey](https://www.digikey.com/en/products/result?keywords=PLP2-625) | Press-fits from the front into the 2.92 mm plate holes. Bivar rates 1.2–2.4 mm panels and the plate is 1/8" (3.175 mm), kept that thick so the pipe tips clear the LEDs; check retention on a sample. |
 | 5 V screw plug | 1 | Phoenix Contact **MSTB 2,5/2-ST-5,08** (1757019) | [Mouser](https://www.mouser.com/c/?q=1757019) · [DigiKey](https://www.digikey.com/en/products/result?keywords=1757019) | Mates with J1. |
 | Spare isolators | 8 per board short | TI **ISOW7721FDFMR** | [Mouser](https://www.mouser.com/c/?q=ISOW7721FDFMR) · [DigiKey](https://www.digikey.com/en/products/result?keywords=ISOW7721FDFMR) | Only if JLC's stock (19) is short; send to JLC as consigned parts. Must be the **F** grade. |
 
 Not from a distributor: the front plate (`mechanical/front_panel/front_panel_manufacturing.zip`,
-482.6 × 44.45 × 3 mm, **G10/FR4 only** because the Molex jacks are not isolated,
-cut by a waterjet/laser shop) and the external 5 V supply.
+482.6 × 44.45 × 3.175 mm (1/8") aluminium, red Type II anodise, white laser marking per
+`front_panel_laser_marking.pdf`; aluminium only because the 73131-5003 jacks are isolated)
+and the external 5 V supply.
 
 ## Carried over from the 16ch board
 
